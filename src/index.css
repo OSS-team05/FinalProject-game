@@ -150,7 +150,7 @@ main {
   padding: 28px 24px 0;
 }
 .hero {
-  min-height: 266px;
+  min-height: 70px;
   position: relative;
   display: flex;
   align-items: center;
@@ -1272,3 +1272,37 @@ progress::-moz-progress-bar {
   color: #c9dabe;
   text-underline-offset: 2px;
 }
+
+main.start-screen {
+  width: 100%;
+  max-width: none;
+  min-height: 100svh;
+  margin: 0;
+  padding: clamp(24px, 8vw, 128px);
+  display: grid;
+  align-items: center;
+  background: linear-gradient(90deg, #0b160fee, #101c14b8 55%, #101c142e), url('./forest.webp') center / cover;
+}
+.start-menu { width: min(100%, 500px); }
+.start-brand { color: var(--mint); font: 700 18px var(--mono); letter-spacing: .12em; }
+.start-menu h1 { margin: 16px 0 8px; font-size: clamp(42px, 7vw, 78px); line-height: 1.15; letter-spacing: -.07em; }
+.start-menu h1 em { color: var(--mint); font-style: normal; }
+.start-menu p { color: #d8e1d5; }
+.start-action {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin: 36px 0 12px;
+  padding: 16px 22px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--mint);
+  color: #162219;
+  font-size: 20px;
+  font-weight: 800;
+}
+.start-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(82px, 1fr)); gap: 8px; }
+.start-links button { padding: 10px 4px; border: 1px solid #697963; border-radius: 6px; background: #18241df2; }
+.start-links button span { display: block; color: var(--mint); }
+.start-links button:enabled:hover { border-color: var(--mint); }
+.start-menu small { display: block; margin-top: 12px; color: #d4dfd1; }

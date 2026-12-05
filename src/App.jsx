@@ -101,7 +101,7 @@ function App() {
   })
   const [legacyGame] = useState(hasLegacyGame)
   const [retry, setRetry] = useState(0)
-  const [tab, setTab] = useState('field')
+  const [tab, setTab] = useState('home')
   const [choice, setChoice] = useState(starters[0])
   const [notice, setNotice] = useState('')
   const [saveError, setSaveError] = useState('')
@@ -870,14 +870,37 @@ function App() {
       </section>
     )
 
+  if (tab === 'home') {
+    return (
+      <main className="start-screen">
+        <section className="start-menu" aria-labelledby="start-title">
+          <span className="start-brand" lang="en">⚄ DICE WILD</span>
+          <h1 id="start-title">다이스 <em>와일드</em></h1>
+          <p>주사위를 굴리고, 야생의 동료를 만나세요.</p>
+          <button className="start-action" onClick={() => setTab('field')}>탐험 시작 <span aria-hidden="true">→</span></button>
+          <nav className="start-links" aria-label="게임 세부 메뉴">
+            {tabs.slice(1).map(([id, icon, name]) => (
+              <button key={id} disabled={!active && !['dex', 'classic'].includes(id)} onClick={() => setTab(id)}>
+                <span aria-hidden="true">{icon}</span>{name}
+              </button>
+            ))}
+          </nav>
+          {!active && <small>첫 동료를 선택하면 팀 관리, 체육관, 상점이 열려요.</small>}
+        </section>
+      </main>
+    )
+  }
+
   return (
     <div className="app">
       <header className="topbar">
         <div className="topbar-inner">
           <button
             className="brand"
+            aria-label="시작 화면으로"
+            title="시작 화면으로"
             onClick={() => {
-              setTab('field')
+              setTab('home')
               setNotice('')
             }}
           >
