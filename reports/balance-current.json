@@ -1,0 +1,5003 @@
+{
+  "generatedAt": "2026-11-30T06:50:19.466Z",
+  "source": "live-api",
+  "approvedChangesOnly": true,
+  "requests": [
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/awakened-tree",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/awakened-shrub",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/goblin",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/orc",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/griffon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/harpy",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/kobold",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/owlbear",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/troll",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/treant",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/shambling-mound",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/adult-green-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/earth-elemental",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/gargoyle",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/basilisk",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/rust-monster",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/darkmantle",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/mimic",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/stone-golem",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/magma-mephit",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/young-blue-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/clay-golem",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/iron-golem",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/adult-blue-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/magmin",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/hell-hound",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/red-dragon-wyrmling",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/imp",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/salamander",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/fire-elemental",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/wyvern",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/steam-mephit",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/young-red-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/efreeti",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/adult-red-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/ancient-red-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/hydra",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/merrow",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/sea-hag",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/sahuagin",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/water-elemental",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/aboleth",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/white-dragon-wyrmling",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/winter-wolf",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/air-elemental",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/ice-mephit",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/dragon-turtle",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/kraken",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/zombie",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/skeleton",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/frost-giant",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/remorhaz",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/young-white-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/adult-white-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/shadow",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/specter",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/mummy",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/flesh-golem",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/wight",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/ghost",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/wraith",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/young-black-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/chimera",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/ancient-black-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/adult-black-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/ancient-gold-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/tarrasque",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/lich",
+      "status": 200
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.978&current=temperature_2m%2Cweather_code&timezone=Asia%2FSeoul&temperature_unit=celsius",
+      "status": 200
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=36.9845&longitude=128.3655&current=temperature_2m%2Cweather_code&timezone=Asia%2FSeoul&temperature_unit=celsius",
+      "status": 200
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=33.4996&longitude=126.5312&current=temperature_2m%2Cweather_code&timezone=Asia%2FSeoul&temperature_unit=celsius",
+      "status": 200
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=37.6771&longitude=128.7183&current=temperature_2m%2Cweather_code&timezone=Asia%2FSeoul&temperature_unit=celsius",
+      "status": 200
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=33.3617&longitude=126.5292&current=temperature_2m%2Cweather_code&timezone=Asia%2FSeoul&temperature_unit=celsius",
+      "status": 200
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=35.8562&longitude=129.2248&current=temperature_2m%2Cweather_code&timezone=Asia%2FSeoul&temperature_unit=celsius",
+      "status": 200
+    }
+  ],
+  "weather": [
+    {
+      "region": "forest",
+      "data": {
+        "label": "맑음",
+        "icon": "☀",
+        "type": "fire",
+        "temperature": 14.1,
+        "time": "15:45"
+      }
+    },
+    {
+      "region": "cave",
+      "data": {
+        "label": "맑음",
+        "icon": "☀",
+        "type": "fire",
+        "temperature": 13.6,
+        "time": "15:45"
+      }
+    },
+    {
+      "region": "sea",
+      "data": {
+        "label": "맑음",
+        "icon": "☀",
+        "type": "fire",
+        "temperature": 18.1,
+        "time": "15:45"
+      }
+    },
+    {
+      "region": "snow",
+      "data": {
+        "label": "맑음",
+        "icon": "☀",
+        "type": "fire",
+        "temperature": 7.6,
+        "time": "15:45"
+      }
+    },
+    {
+      "region": "volcano",
+      "data": {
+        "label": "구름",
+        "icon": "☁",
+        "type": null,
+        "temperature": 4,
+        "time": "15:45"
+      }
+    },
+    {
+      "region": "ruins",
+      "data": {
+        "label": "맑음",
+        "icon": "☀",
+        "type": "fire",
+        "temperature": 16.1,
+        "time": "15:45"
+      }
+    }
+  ],
+  "chart": {
+    "leaf": {
+      "water": 2,
+      "ground": 2,
+      "stone": 2,
+      "fire": 0.5,
+      "leaf": 0.5,
+      "poison": 0.5
+    },
+    "fire": {
+      "leaf": 2,
+      "ice": 2,
+      "water": 0.5,
+      "stone": 0.5,
+      "fire": 0.5
+    },
+    "water": {
+      "fire": 2,
+      "stone": 2,
+      "ground": 2,
+      "leaf": 0.5,
+      "water": 0.5
+    },
+    "stone": {
+      "fire": 2,
+      "wind": 2,
+      "stone": 0.5
+    },
+    "ground": {
+      "fire": 2,
+      "stone": 2,
+      "lightning": 2,
+      "wind": 0.5,
+      "leaf": 0.5
+    },
+    "ice": {
+      "leaf": 2,
+      "ground": 2,
+      "wind": 2,
+      "fire": 0.5,
+      "water": 0.5,
+      "ice": 0.5
+    },
+    "lightning": {
+      "water": 2,
+      "wind": 2,
+      "ground": 0,
+      "lightning": 0.5,
+      "leaf": 0.5
+    },
+    "undead": {
+      "light": 0.5,
+      "dark": 0.5
+    },
+    "dark": {
+      "light": 2,
+      "undead": 0.5,
+      "dark": 0.5
+    },
+    "light": {
+      "undead": 2,
+      "dark": 2,
+      "light": 0.5
+    },
+    "wind": {
+      "leaf": 2,
+      "poison": 2,
+      "stone": 0.5
+    },
+    "poison": {
+      "leaf": 2,
+      "undead": 0.5,
+      "stone": 0.5,
+      "poison": 0.5
+    },
+    "normal": {
+      "stone": 0.5
+    }
+  },
+  "dex": {
+    "goblin": {
+      "id": "goblin",
+      "name": "고블린",
+      "originalName": "Goblin",
+      "kind": "humanoid",
+      "rawHp": 7,
+      "cr": 0.25,
+      "hp": 25,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "normal"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "moves": [
+        {
+          "id": "scimitar",
+          "name": "Scimitar",
+          "damage": [
+            {
+              "min": 3,
+              "max": 8,
+              "dice": "1d6+2",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 3,
+          "rawMax": 8,
+          "min": 3,
+          "max": 8,
+          "maxPp": 10,
+          "unlockLevel": 1
+        },
+        {
+          "id": "shortbow",
+          "name": "Shortbow",
+          "damage": [
+            {
+              "min": 3,
+              "max": 8,
+              "dice": "1d6+2",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 3,
+          "rawMax": 8,
+          "min": 4,
+          "max": 8,
+          "maxPp": 7,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/goblin.png",
+      "art": "art/srd/goblin.png"
+    },
+    "orc": {
+      "id": "orc",
+      "name": "오크",
+      "originalName": "Orc",
+      "kind": "humanoid",
+      "rawHp": 15,
+      "cr": 0.5,
+      "hp": 28,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "normal"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "moves": [
+        {
+          "id": "javelin",
+          "name": "Javelin",
+          "damage": [
+            {
+              "min": 4,
+              "max": 9,
+              "dice": "1d6+3",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 4,
+          "rawMax": 9,
+          "min": 4,
+          "max": 9,
+          "maxPp": 9,
+          "unlockLevel": 1
+        },
+        {
+          "id": "greataxe",
+          "name": "Greataxe",
+          "damage": [
+            {
+              "min": 4,
+              "max": 15,
+              "dice": "1d12+3",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 4,
+          "rawMax": 15,
+          "min": 3,
+          "max": 12,
+          "maxPp": 6,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/orc.png",
+      "art": "art/srd/orc.png"
+    },
+    "awakened-shrub": {
+      "id": "awakened-shrub",
+      "name": "깨어난 관목",
+      "originalName": "Awakened Shrub",
+      "kind": "plant",
+      "rawHp": 10,
+      "cr": 0,
+      "hp": 26,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "leaf"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "moves": [
+        {
+          "id": "rake",
+          "name": "Rake",
+          "damage": [
+            {
+              "min": 0,
+              "max": 3,
+              "dice": "1d4-1",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "leaf",
+          "rawMin": 0,
+          "rawMax": 3,
+          "min": 1,
+          "max": 3,
+          "maxPp": 13,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/awakened-shrub.png",
+      "art": "art/srd/awakened-shrub.png"
+    },
+    "harpy": {
+      "id": "harpy",
+      "name": "하피",
+      "originalName": "Harpy",
+      "kind": "monstrosity",
+      "rawHp": 38,
+      "cr": 1,
+      "hp": 34,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "wind"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "moves": [
+        {
+          "id": "club",
+          "name": "Club",
+          "damage": [
+            {
+              "min": 2,
+              "max": 5,
+              "dice": "1d4+1",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 2,
+          "rawMax": 5,
+          "min": 2,
+          "max": 5,
+          "maxPp": 12,
+          "unlockLevel": 1
+        },
+        {
+          "id": "claws",
+          "name": "Claws",
+          "damage": [
+            {
+              "min": 3,
+              "max": 9,
+              "dice": "2d4+1",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 3,
+          "rawMax": 9,
+          "min": 3,
+          "max": 9,
+          "maxPp": 7,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/harpy.png",
+      "art": "art/srd/harpy.png"
+    },
+    "awakened-tree": {
+      "id": "awakened-tree",
+      "name": "깨어난 나무",
+      "originalName": "Awakened Tree",
+      "kind": "plant",
+      "rawHp": 59,
+      "cr": 2,
+      "hp": 45,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "leaf"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "moves": [
+        {
+          "id": "slam",
+          "name": "Slam",
+          "damage": [
+            {
+              "min": 7,
+              "max": 22,
+              "dice": "3d6+4",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "leaf",
+          "rawMin": 7,
+          "rawMax": 22,
+          "min": 5,
+          "max": 15,
+          "maxPp": 5,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/awakened-tree.png",
+      "art": "art/srd/awakened-tree.png"
+    },
+    "griffon": {
+      "id": "griffon",
+      "name": "그리폰",
+      "originalName": "Griffon",
+      "kind": "monstrosity",
+      "rawHp": 59,
+      "cr": 2,
+      "hp": 45,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "wind"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "moves": [
+        {
+          "id": "beak",
+          "name": "Beak",
+          "damage": [
+            {
+              "min": 5,
+              "max": 12,
+              "dice": "1d8+4",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 5,
+          "rawMax": 12,
+          "min": 5,
+          "max": 12,
+          "maxPp": 7,
+          "unlockLevel": 1
+        },
+        {
+          "id": "claws",
+          "name": "Claws",
+          "damage": [
+            {
+              "min": 6,
+              "max": 16,
+              "dice": "2d6+4",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 6,
+          "rawMax": 16,
+          "min": 6,
+          "max": 15,
+          "maxPp": 3,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/griffon.png",
+      "art": "art/srd/griffon.png"
+    },
+    "owlbear": {
+      "id": "owlbear",
+      "name": "아울베어",
+      "originalName": "Owlbear",
+      "kind": "monstrosity",
+      "rawHp": 59,
+      "cr": 3,
+      "hp": 45,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "normal"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "moves": [
+        {
+          "id": "beak",
+          "name": "Beak",
+          "damage": [
+            {
+              "min": 6,
+              "max": 15,
+              "dice": "1d10+5",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 6,
+          "rawMax": 15,
+          "min": 6,
+          "max": 15,
+          "maxPp": 5,
+          "unlockLevel": 1
+        },
+        {
+          "id": "claws",
+          "name": "Claws",
+          "damage": [
+            {
+              "min": 7,
+              "max": 21,
+              "dice": "2d8+5",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 7,
+          "rawMax": 21,
+          "min": 7,
+          "max": 15,
+          "maxPp": 3,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/owlbear.png",
+      "art": "art/srd/owlbear.png"
+    },
+    "troll": {
+      "id": "troll",
+      "name": "트롤",
+      "originalName": "Troll",
+      "kind": "giant",
+      "rawHp": 84,
+      "cr": 5,
+      "hp": 47,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "leaf"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "moves": [
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 5,
+              "max": 10,
+              "dice": "1d6+4",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 5,
+          "rawMax": 10,
+          "min": 5,
+          "max": 10,
+          "maxPp": 8,
+          "unlockLevel": 1
+        },
+        {
+          "id": "claw",
+          "name": "Claw",
+          "damage": [
+            {
+              "min": 6,
+              "max": 16,
+              "dice": "2d6+4",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 6,
+          "rawMax": 16,
+          "min": 6,
+          "max": 15,
+          "maxPp": 3,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/troll.png",
+      "art": "art/srd/troll.png"
+    },
+    "shambling-mound": {
+      "id": "shambling-mound",
+      "name": "섐블링 마운드",
+      "originalName": "Shambling Mound",
+      "kind": "plant",
+      "rawHp": 136,
+      "cr": 5,
+      "hp": 51,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "leaf"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "moves": [
+        {
+          "id": "slam",
+          "name": "Slam",
+          "damage": [
+            {
+              "min": 6,
+              "max": 20,
+              "dice": "2d8+4",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "leaf",
+          "rawMin": 6,
+          "rawMax": 20,
+          "min": 5,
+          "max": 15,
+          "maxPp": 5,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/shambling-mound.png",
+      "art": "art/srd/shambling-mound.png"
+    },
+    "treant": {
+      "id": "treant",
+      "name": "트리앤트",
+      "originalName": "Treant",
+      "kind": "plant",
+      "rawHp": 138,
+      "cr": 9,
+      "hp": 65,
+      "rarity": "heroic",
+      "unlockBadges": 2,
+      "types": [
+        "leaf"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "moves": [
+        {
+          "id": "slam",
+          "name": "Slam",
+          "damage": [
+            {
+              "min": 9,
+              "max": 24,
+              "dice": "3d6+6",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "leaf",
+          "rawMin": 9,
+          "rawMax": 24,
+          "min": 7,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 1
+        },
+        {
+          "id": "rock",
+          "name": "Rock",
+          "damage": [
+            {
+              "min": 10,
+              "max": 46,
+              "dice": "4d10+6",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "leaf",
+          "rawMin": 10,
+          "rawMax": 46,
+          "min": 8,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/treant.png",
+      "art": "art/srd/treant.png"
+    },
+    "adult-green-dragon": {
+      "id": "adult-green-dragon",
+      "name": "성체 그린 드래곤",
+      "originalName": "Adult Green Dragon",
+      "kind": "dragon",
+      "rawHp": 207,
+      "cr": 15,
+      "hp": 85,
+      "rarity": "legendary",
+      "unlockBadges": 3,
+      "types": [
+        "poison"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "moves": [
+        {
+          "id": "claw",
+          "name": "Claw",
+          "damage": [
+            {
+              "min": 8,
+              "max": 18,
+              "dice": "2d6+6",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 8,
+          "rawMax": 18,
+          "min": 8,
+          "max": 18,
+          "maxPp": 3,
+          "unlockLevel": 1
+        },
+        {
+          "id": "tail",
+          "name": "Tail",
+          "damage": [
+            {
+              "min": 8,
+              "max": 22,
+              "dice": "2d8+6",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 8,
+          "rawMax": 22,
+          "min": 8,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 8,
+              "max": 26,
+              "dice": "2d10+6",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 2,
+              "max": 12,
+              "dice": "2d6",
+              "kind": "poison",
+              "name": "Poison"
+            }
+          ],
+          "type": "poison",
+          "rawMin": 10,
+          "rawMax": 38,
+          "min": 6,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 5
+        },
+        {
+          "id": "poison breath",
+          "name": "Poison Breath",
+          "damage": [
+            {
+              "min": 16,
+              "max": 96,
+              "dice": "16d6",
+              "kind": "poison",
+              "name": "Poison"
+            }
+          ],
+          "type": "poison",
+          "rawMin": 16,
+          "rawMax": 96,
+          "min": 7,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 8
+        }
+      ],
+      "apiImage": "/api/images/monsters/adult-green-dragon.png",
+      "art": "art/srd/adult-green-dragon.png"
+    },
+    "kobold": {
+      "id": "kobold",
+      "name": "코볼트",
+      "originalName": "Kobold",
+      "kind": "humanoid",
+      "rawHp": 5,
+      "cr": 0.125,
+      "hp": 24,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "normal"
+      ],
+      "habitats": [
+        "cave"
+      ],
+      "moves": [
+        {
+          "id": "dagger",
+          "name": "Dagger",
+          "damage": [
+            {
+              "min": 3,
+              "max": 6,
+              "dice": "1d4+2",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 3,
+          "rawMax": 6,
+          "min": 3,
+          "max": 6,
+          "maxPp": 11,
+          "unlockLevel": 1
+        },
+        {
+          "id": "sling",
+          "name": "Sling",
+          "damage": [
+            {
+              "min": 3,
+              "max": 6,
+              "dice": "1d4+2",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 3,
+          "rawMax": 6,
+          "min": 4,
+          "max": 6,
+          "maxPp": 8,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/kobold.png",
+      "art": "art/srd/kobold.png"
+    },
+    "darkmantle": {
+      "id": "darkmantle",
+      "name": "다크맨틀",
+      "originalName": "Darkmantle",
+      "kind": "monstrosity",
+      "rawHp": 22,
+      "cr": 0.5,
+      "hp": 30,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "dark"
+      ],
+      "habitats": [
+        "cave",
+        "ruins"
+      ],
+      "moves": [
+        {
+          "id": "crush",
+          "name": "Crush",
+          "damage": [
+            {
+              "min": 4,
+              "max": 9,
+              "dice": "1d6+3",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 4,
+          "rawMax": 9,
+          "min": 4,
+          "max": 9,
+          "maxPp": 9,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/darkmantle.png",
+      "art": "art/srd/darkmantle.png"
+    },
+    "rust-monster": {
+      "id": "rust-monster",
+      "name": "러스트 몬스터",
+      "originalName": "Rust Monster",
+      "kind": "monstrosity",
+      "rawHp": 27,
+      "cr": 0.5,
+      "hp": 31,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "normal"
+      ],
+      "habitats": [
+        "cave"
+      ],
+      "moves": [
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 2,
+              "max": 9,
+              "dice": "1d8+1",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 2,
+          "rawMax": 9,
+          "min": 2,
+          "max": 9,
+          "maxPp": 10,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/rust-monster.png",
+      "art": "art/srd/rust-monster.png"
+    },
+    "mimic": {
+      "id": "mimic",
+      "name": "미믹",
+      "originalName": "Mimic",
+      "kind": "monstrosity",
+      "rawHp": 58,
+      "cr": 2,
+      "hp": 45,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "dark"
+      ],
+      "habitats": [
+        "cave"
+      ],
+      "moves": [
+        {
+          "id": "pseudopod",
+          "name": "Pseudopod",
+          "damage": [
+            {
+              "min": 4,
+              "max": 11,
+              "dice": "1d8+3",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 4,
+          "rawMax": 11,
+          "min": 4,
+          "max": 11,
+          "maxPp": 8,
+          "unlockLevel": 1
+        },
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 4,
+              "max": 11,
+              "dice": "1d8+3",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 1,
+              "max": 8,
+              "dice": "1d8",
+              "kind": "acid",
+              "name": "Acid"
+            }
+          ],
+          "type": "poison",
+          "rawMin": 5,
+          "rawMax": 19,
+          "min": 4,
+          "max": 15,
+          "maxPp": 4,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/mimic.png",
+      "art": "art/srd/mimic.png"
+    },
+    "gargoyle": {
+      "id": "gargoyle",
+      "name": "가고일",
+      "originalName": "Gargoyle",
+      "kind": "elemental",
+      "rawHp": 52,
+      "cr": 2,
+      "hp": 45,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "stone"
+      ],
+      "habitats": [
+        "cave"
+      ],
+      "moves": [
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 3,
+              "max": 8,
+              "dice": "1d6+2",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "stone",
+          "rawMin": 3,
+          "rawMax": 8,
+          "min": 3,
+          "max": 8,
+          "maxPp": 10,
+          "unlockLevel": 1
+        },
+        {
+          "id": "claws",
+          "name": "Claws",
+          "damage": [
+            {
+              "min": 3,
+              "max": 8,
+              "dice": "1d6+2",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "stone",
+          "rawMin": 3,
+          "rawMax": 8,
+          "min": 4,
+          "max": 8,
+          "maxPp": 7,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/gargoyle.png",
+      "art": "art/srd/gargoyle.png"
+    },
+    "basilisk": {
+      "id": "basilisk",
+      "name": "바실리스크",
+      "originalName": "Basilisk",
+      "kind": "monstrosity",
+      "rawHp": 52,
+      "cr": 3,
+      "hp": 45,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "poison"
+      ],
+      "habitats": [
+        "cave"
+      ],
+      "moves": [
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 5,
+              "max": 15,
+              "dice": "2d6+3",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 2,
+              "max": 12,
+              "dice": "2d6",
+              "kind": "poison",
+              "name": "Poison"
+            }
+          ],
+          "type": "poison",
+          "rawMin": 7,
+          "rawMax": 27,
+          "min": 4,
+          "max": 15,
+          "maxPp": 6,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/basilisk.png",
+      "art": "art/srd/basilisk.png"
+    },
+    "earth-elemental": {
+      "id": "earth-elemental",
+      "name": "대지의 정령",
+      "originalName": "Earth Elemental",
+      "kind": "elemental",
+      "rawHp": 126,
+      "cr": 5,
+      "hp": 50,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "ground"
+      ],
+      "habitats": [
+        "cave"
+      ],
+      "moves": [
+        {
+          "id": "slam",
+          "name": "Slam",
+          "damage": [
+            {
+              "min": 7,
+              "max": 21,
+              "dice": "2d8+5",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "ground",
+          "rawMin": 7,
+          "rawMax": 21,
+          "min": 5,
+          "max": 15,
+          "maxPp": 5,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/earth-elemental.png",
+      "art": "art/srd/earth-elemental.png"
+    },
+    "clay-golem": {
+      "id": "clay-golem",
+      "name": "점토 골렘",
+      "originalName": "Clay Golem",
+      "kind": "construct",
+      "rawHp": 133,
+      "cr": 9,
+      "hp": 65,
+      "rarity": "heroic",
+      "unlockBadges": 2,
+      "types": [
+        "ground",
+        "stone"
+      ],
+      "habitats": [
+        "cave"
+      ],
+      "moves": [
+        {
+          "id": "slam",
+          "name": "Slam",
+          "damage": [
+            {
+              "min": 7,
+              "max": 25,
+              "dice": "2d10+5",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 7,
+          "rawMax": 25,
+          "min": 5,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/clay-golem.png",
+      "art": "art/srd/clay-golem.png"
+    },
+    "stone-golem": {
+      "id": "stone-golem",
+      "name": "돌 골렘",
+      "originalName": "Stone Golem",
+      "kind": "construct",
+      "rawHp": 178,
+      "cr": 10,
+      "hp": 68,
+      "rarity": "heroic",
+      "unlockBadges": 2,
+      "types": [
+        "stone"
+      ],
+      "habitats": [
+        "cave"
+      ],
+      "moves": [
+        {
+          "id": "slam",
+          "name": "Slam",
+          "damage": [
+            {
+              "min": 9,
+              "max": 30,
+              "dice": "3d8+6",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 9,
+          "rawMax": 30,
+          "min": 6,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/stone-golem.png",
+      "art": "art/srd/stone-golem.png"
+    },
+    "young-blue-dragon": {
+      "id": "young-blue-dragon",
+      "name": "유년 블루 드래곤",
+      "originalName": "Young Blue Dragon",
+      "kind": "dragon",
+      "rawHp": 152,
+      "cr": 9,
+      "hp": 66,
+      "rarity": "heroic",
+      "unlockBadges": 2,
+      "types": [
+        "lightning"
+      ],
+      "habitats": [
+        "cave"
+      ],
+      "moves": [
+        {
+          "id": "claw",
+          "name": "Claw",
+          "damage": [
+            {
+              "min": 7,
+              "max": 17,
+              "dice": "2d6+5",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 7,
+          "rawMax": 17,
+          "min": 7,
+          "max": 17,
+          "maxPp": 3,
+          "unlockLevel": 1
+        },
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 7,
+              "max": 25,
+              "dice": "2d10+5",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 1,
+              "max": 10,
+              "dice": "1d10",
+              "kind": "lightning",
+              "name": "Lightning"
+            }
+          ],
+          "type": "lightning",
+          "rawMin": 8,
+          "rawMax": 35,
+          "min": 4,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "lightning breath",
+          "name": "Lightning Breath",
+          "damage": [
+            {
+              "min": 10,
+              "max": 100,
+              "dice": "10d10",
+              "kind": "lightning",
+              "name": "Lightning"
+            }
+          ],
+          "type": "lightning",
+          "rawMin": 10,
+          "rawMax": 100,
+          "min": 5,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 5
+        }
+      ],
+      "apiImage": "/api/images/monsters/young-blue-dragon.png",
+      "art": "art/srd/young-blue-dragon.png"
+    },
+    "iron-golem": {
+      "id": "iron-golem",
+      "name": "철 골렘",
+      "originalName": "Iron Golem",
+      "kind": "construct",
+      "rawHp": 210,
+      "cr": 16,
+      "hp": 85,
+      "rarity": "legendary",
+      "unlockBadges": 3,
+      "types": [
+        "stone"
+      ],
+      "habitats": [
+        "cave"
+      ],
+      "moves": [
+        {
+          "id": "slam",
+          "name": "Slam",
+          "damage": [
+            {
+              "min": 10,
+              "max": 31,
+              "dice": "3d8+7",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 10,
+          "rawMax": 31,
+          "min": 7,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 1
+        },
+        {
+          "id": "sword",
+          "name": "Sword",
+          "damage": [
+            {
+              "min": 10,
+              "max": 37,
+              "dice": "3d10+7",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 10,
+          "rawMax": 37,
+          "min": 8,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "poison breath",
+          "name": "Poison Breath",
+          "damage": [
+            {
+              "min": 10,
+              "max": 80,
+              "dice": "10d8",
+              "kind": "poison",
+              "name": "Poison"
+            }
+          ],
+          "type": "poison",
+          "rawMin": 10,
+          "rawMax": 80,
+          "min": 3,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 5
+        }
+      ],
+      "apiImage": "/api/images/monsters/iron-golem.png",
+      "art": "art/srd/iron-golem.png"
+    },
+    "adult-blue-dragon": {
+      "id": "adult-blue-dragon",
+      "name": "성체 블루 드래곤",
+      "originalName": "Adult Blue Dragon",
+      "kind": "dragon",
+      "rawHp": 225,
+      "cr": 16,
+      "hp": 85,
+      "rarity": "legendary",
+      "unlockBadges": 3,
+      "types": [
+        "lightning"
+      ],
+      "habitats": [
+        "cave"
+      ],
+      "moves": [
+        {
+          "id": "claw",
+          "name": "Claw",
+          "damage": [
+            {
+              "min": 9,
+              "max": 19,
+              "dice": "2d6+7",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 9,
+          "rawMax": 19,
+          "min": 9,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 1
+        },
+        {
+          "id": "tail",
+          "name": "Tail",
+          "damage": [
+            {
+              "min": 9,
+              "max": 23,
+              "dice": "2d8+7",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 9,
+          "rawMax": 23,
+          "min": 9,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 9,
+              "max": 27,
+              "dice": "2d10+7",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 1,
+              "max": 10,
+              "dice": "1d10",
+              "kind": "lightning",
+              "name": "Lightning"
+            }
+          ],
+          "type": "lightning",
+          "rawMin": 10,
+          "rawMax": 37,
+          "min": 6,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 5
+        },
+        {
+          "id": "lightning breath",
+          "name": "Lightning Breath",
+          "damage": [
+            {
+              "min": 12,
+              "max": 120,
+              "dice": "12d10",
+              "kind": "lightning",
+              "name": "Lightning"
+            }
+          ],
+          "type": "lightning",
+          "rawMin": 12,
+          "rawMax": 120,
+          "min": 7,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 8
+        }
+      ],
+      "apiImage": "/api/images/monsters/adult-blue-dragon.png",
+      "art": "art/srd/adult-blue-dragon.png"
+    },
+    "magma-mephit": {
+      "id": "magma-mephit",
+      "name": "마그마 메피트",
+      "originalName": "Magma Mephit",
+      "kind": "elemental",
+      "rawHp": 22,
+      "cr": 0.5,
+      "hp": 30,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "fire"
+      ],
+      "habitats": [
+        "volcano",
+        "cave"
+      ],
+      "moves": [
+        {
+          "id": "claws",
+          "name": "Claws",
+          "damage": [
+            {
+              "min": 2,
+              "max": 5,
+              "dice": "1d4+1",
+              "kind": "slashing",
+              "name": "Slashing"
+            },
+            {
+              "min": 1,
+              "max": 4,
+              "dice": "1d4",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 3,
+          "rawMax": 9,
+          "min": 3,
+          "max": 9,
+          "maxPp": 9,
+          "unlockLevel": 1
+        },
+        {
+          "id": "fire breath",
+          "name": "Fire Breath",
+          "damage": [
+            {
+              "min": 2,
+              "max": 12,
+              "dice": "2d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 2,
+          "rawMax": 12,
+          "min": 2,
+          "max": 12,
+          "maxPp": 6,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/magma-mephit.png",
+      "art": "art/srd/magma-mephit.png"
+    },
+    "magmin": {
+      "id": "magmin",
+      "name": "마그민",
+      "originalName": "Magmin",
+      "kind": "elemental",
+      "rawHp": 9,
+      "cr": 0.5,
+      "hp": 26,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "fire"
+      ],
+      "habitats": [
+        "volcano"
+      ],
+      "moves": [
+        {
+          "id": "touch",
+          "name": "Touch",
+          "damage": [
+            {
+              "min": 2,
+              "max": 12,
+              "dice": "2d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 2,
+          "rawMax": 12,
+          "min": 2,
+          "max": 12,
+          "maxPp": 8,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/magmin.png",
+      "art": "art/srd/magmin.png"
+    },
+    "imp": {
+      "id": "imp",
+      "name": "임프",
+      "originalName": "Imp",
+      "kind": "fiend",
+      "rawHp": 10,
+      "cr": 1,
+      "hp": 26,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "dark"
+      ],
+      "habitats": [
+        "volcano"
+      ],
+      "moves": [
+        {
+          "id": "sting (bite in beast form)",
+          "name": "Sting (Bite in Beast Form)",
+          "damage": [
+            {
+              "min": 4,
+              "max": 7,
+              "dice": "1d4+3",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 4,
+          "rawMax": 7,
+          "min": 4,
+          "max": 7,
+          "maxPp": 10,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/imp.png",
+      "art": "art/srd/imp.png"
+    },
+    "hell-hound": {
+      "id": "hell-hound",
+      "name": "헬하운드",
+      "originalName": "Hell Hound",
+      "kind": "fiend",
+      "rawHp": 45,
+      "cr": 3,
+      "hp": 44,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "fire",
+        "dark"
+      ],
+      "habitats": [
+        "volcano"
+      ],
+      "moves": [
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 4,
+              "max": 11,
+              "dice": "1d8+3",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 2,
+              "max": 12,
+              "dice": "2d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 6,
+          "rawMax": 23,
+          "min": 4,
+          "max": 15,
+          "maxPp": 6,
+          "unlockLevel": 1
+        },
+        {
+          "id": "fire breath",
+          "name": "Fire Breath",
+          "damage": [
+            {
+              "min": 6,
+              "max": 36,
+              "dice": "6d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 6,
+          "rawMax": 36,
+          "min": 5,
+          "max": 15,
+          "maxPp": 4,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/hell-hound.png",
+      "art": "art/srd/hell-hound.png"
+    },
+    "red-dragon-wyrmling": {
+      "id": "red-dragon-wyrmling",
+      "name": "레드 드래곤 새끼",
+      "originalName": "Red Dragon Wyrmling",
+      "kind": "dragon",
+      "rawHp": 75,
+      "cr": 4,
+      "hp": 47,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "fire"
+      ],
+      "habitats": [
+        "volcano"
+      ],
+      "moves": [
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 5,
+              "max": 14,
+              "dice": "1d10+4",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 1,
+              "max": 6,
+              "dice": "1d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 6,
+          "rawMax": 20,
+          "min": 5,
+          "max": 15,
+          "maxPp": 5,
+          "unlockLevel": 1
+        },
+        {
+          "id": "fire breath",
+          "name": "Fire Breath",
+          "damage": [
+            {
+              "min": 7,
+              "max": 42,
+              "dice": "7d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 7,
+          "rawMax": 42,
+          "min": 6,
+          "max": 15,
+          "maxPp": 4,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/red-dragon-wyrmling.png",
+      "art": "art/srd/red-dragon-wyrmling.png"
+    },
+    "fire-elemental": {
+      "id": "fire-elemental",
+      "name": "불의 정령",
+      "originalName": "Fire Elemental",
+      "kind": "elemental",
+      "rawHp": 102,
+      "cr": 5,
+      "hp": 49,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "fire"
+      ],
+      "habitats": [
+        "volcano"
+      ],
+      "moves": [
+        {
+          "id": "touch",
+          "name": "Touch",
+          "damage": [
+            {
+              "min": 5,
+              "max": 15,
+              "dice": "2d6+3",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 5,
+          "rawMax": 15,
+          "min": 5,
+          "max": 15,
+          "maxPp": 5,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/fire-elemental.png",
+      "art": "art/srd/fire-elemental.png"
+    },
+    "salamander": {
+      "id": "salamander",
+      "name": "살라맨더",
+      "originalName": "Salamander",
+      "kind": "elemental",
+      "rawHp": 90,
+      "cr": 5,
+      "hp": 48,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "fire"
+      ],
+      "habitats": [
+        "volcano"
+      ],
+      "moves": [
+        {
+          "id": "spear",
+          "name": "Spear",
+          "damage": [
+            {
+              "min": 6,
+              "max": 16,
+              "dice": "2d6+4",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 1,
+              "max": 6,
+              "dice": "1d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 7,
+          "rawMax": 22,
+          "min": 5,
+          "max": 15,
+          "maxPp": 5,
+          "unlockLevel": 1
+        },
+        {
+          "id": "tail",
+          "name": "Tail",
+          "damage": [
+            {
+              "min": 6,
+              "max": 16,
+              "dice": "2d6+4",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            },
+            {
+              "min": 2,
+              "max": 12,
+              "dice": "2d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 8,
+          "rawMax": 28,
+          "min": 6,
+          "max": 15,
+          "maxPp": 4,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/salamander.png",
+      "art": "art/srd/salamander.png"
+    },
+    "wyvern": {
+      "id": "wyvern",
+      "name": "와이번",
+      "originalName": "Wyvern",
+      "kind": "dragon",
+      "rawHp": 110,
+      "cr": 6,
+      "hp": 64,
+      "rarity": "heroic",
+      "unlockBadges": 2,
+      "types": [
+        "poison"
+      ],
+      "habitats": [
+        "volcano"
+      ],
+      "moves": [
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 6,
+              "max": 16,
+              "dice": "2d6+4",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 6,
+          "rawMax": 16,
+          "min": 6,
+          "max": 16,
+          "maxPp": 4,
+          "unlockLevel": 1
+        },
+        {
+          "id": "stinger",
+          "name": "Stinger",
+          "damage": [
+            {
+              "min": 6,
+              "max": 16,
+              "dice": "2d6+4",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 6,
+          "rawMax": 16,
+          "min": 7,
+          "max": 16,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "claws",
+          "name": "Claws",
+          "damage": [
+            {
+              "min": 6,
+              "max": 20,
+              "dice": "2d8+4",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 6,
+          "rawMax": 20,
+          "min": 6,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 5
+        }
+      ],
+      "apiImage": "/api/images/monsters/wyvern.png",
+      "art": "art/srd/wyvern.png"
+    },
+    "young-red-dragon": {
+      "id": "young-red-dragon",
+      "name": "유년 레드 드래곤",
+      "originalName": "Young Red Dragon",
+      "kind": "dragon",
+      "rawHp": 178,
+      "cr": 10,
+      "hp": 68,
+      "rarity": "heroic",
+      "unlockBadges": 2,
+      "types": [
+        "fire"
+      ],
+      "habitats": [
+        "volcano"
+      ],
+      "moves": [
+        {
+          "id": "claw",
+          "name": "Claw",
+          "damage": [
+            {
+              "min": 8,
+              "max": 18,
+              "dice": "2d6+6",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 8,
+          "rawMax": 18,
+          "min": 8,
+          "max": 18,
+          "maxPp": 3,
+          "unlockLevel": 1
+        },
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 8,
+              "max": 26,
+              "dice": "2d10+6",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 1,
+              "max": 6,
+              "dice": "1d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 9,
+          "rawMax": 32,
+          "min": 5,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "fire breath",
+          "name": "Fire Breath",
+          "damage": [
+            {
+              "min": 16,
+              "max": 96,
+              "dice": "16d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 16,
+          "rawMax": 96,
+          "min": 6,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 5
+        }
+      ],
+      "apiImage": "/api/images/monsters/young-red-dragon.png",
+      "art": "art/srd/young-red-dragon.png"
+    },
+    "efreeti": {
+      "id": "efreeti",
+      "name": "이프리티",
+      "originalName": "Efreeti",
+      "kind": "elemental",
+      "rawHp": 200,
+      "cr": 11,
+      "hp": 84,
+      "rarity": "legendary",
+      "unlockBadges": 3,
+      "types": [
+        "fire"
+      ],
+      "habitats": [
+        "volcano"
+      ],
+      "moves": [
+        {
+          "id": "hurl flame",
+          "name": "Hurl Flame",
+          "damage": [
+            {
+              "min": 5,
+              "max": 30,
+              "dice": "5d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 5,
+          "rawMax": 30,
+          "min": 4,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 1
+        },
+        {
+          "id": "scimitar",
+          "name": "Scimitar",
+          "damage": [
+            {
+              "min": 8,
+              "max": 18,
+              "dice": "2d6+6",
+              "kind": "slashing",
+              "name": "Slashing"
+            },
+            {
+              "min": 2,
+              "max": 12,
+              "dice": "2d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 10,
+          "rawMax": 30,
+          "min": 7,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/efreeti.png",
+      "art": "art/srd/efreeti.png"
+    },
+    "adult-red-dragon": {
+      "id": "adult-red-dragon",
+      "name": "성체 레드 드래곤",
+      "originalName": "Adult Red Dragon",
+      "kind": "dragon",
+      "rawHp": 256,
+      "cr": 17,
+      "hp": 86,
+      "rarity": "legendary",
+      "unlockBadges": 3,
+      "types": [
+        "fire"
+      ],
+      "habitats": [
+        "volcano"
+      ],
+      "moves": [
+        {
+          "id": "claw",
+          "name": "Claw",
+          "damage": [
+            {
+              "min": 10,
+              "max": 20,
+              "dice": "2d6+8",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 10,
+          "rawMax": 20,
+          "min": 10,
+          "max": 20,
+          "maxPp": 3,
+          "unlockLevel": 1
+        },
+        {
+          "id": "tail",
+          "name": "Tail",
+          "damage": [
+            {
+              "min": 10,
+              "max": 24,
+              "dice": "2d8+8",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 10,
+          "rawMax": 24,
+          "min": 9,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 10,
+              "max": 28,
+              "dice": "2d10+8",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 2,
+              "max": 12,
+              "dice": "2d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 12,
+          "rawMax": 40,
+          "min": 7,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 5
+        },
+        {
+          "id": "fire breath",
+          "name": "Fire Breath",
+          "damage": [
+            {
+              "min": 18,
+              "max": 108,
+              "dice": "18d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 18,
+          "rawMax": 108,
+          "min": 8,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 8
+        }
+      ],
+      "apiImage": "/api/images/monsters/adult-red-dragon.png",
+      "art": "art/srd/adult-red-dragon.png"
+    },
+    "ancient-red-dragon": {
+      "id": "ancient-red-dragon",
+      "name": "고대 레드 드래곤",
+      "originalName": "Ancient Red Dragon",
+      "kind": "dragon",
+      "rawHp": 546,
+      "cr": 24,
+      "hp": 117,
+      "rarity": "boss",
+      "unlockBadges": 3,
+      "types": [
+        "fire"
+      ],
+      "habitats": [
+        "volcano"
+      ],
+      "moves": [
+        {
+          "id": "claw",
+          "name": "Claw",
+          "damage": [
+            {
+              "min": 12,
+              "max": 22,
+              "dice": "2d6+10",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 12,
+          "rawMax": 22,
+          "min": 12,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 1
+        },
+        {
+          "id": "tail",
+          "name": "Tail",
+          "damage": [
+            {
+              "min": 12,
+              "max": 26,
+              "dice": "2d8+10",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 12,
+          "rawMax": 26,
+          "min": 12,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 12,
+              "max": 30,
+              "dice": "2d10+10",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 4,
+              "max": 24,
+              "dice": "4d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 16,
+          "rawMax": 54,
+          "min": 8,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 5
+        },
+        {
+          "id": "fire breath",
+          "name": "Fire Breath",
+          "damage": [
+            {
+              "min": 26,
+              "max": 156,
+              "dice": "26d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 26,
+          "rawMax": 156,
+          "min": 9,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 8
+        }
+      ],
+      "apiImage": "/api/images/monsters/ancient-red-dragon.png",
+      "art": "art/srd/ancient-red-dragon.png"
+    },
+    "steam-mephit": {
+      "id": "steam-mephit",
+      "name": "증기 메피트",
+      "originalName": "Steam Mephit",
+      "kind": "elemental",
+      "rawHp": 21,
+      "cr": 0.25,
+      "hp": 30,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "water"
+      ],
+      "habitats": [
+        "sea"
+      ],
+      "moves": [
+        {
+          "id": "claws",
+          "name": "Claws",
+          "damage": [
+            {
+              "min": 1,
+              "max": 4,
+              "dice": "1d4",
+              "kind": "slashing",
+              "name": "Slashing"
+            },
+            {
+              "min": 1,
+              "max": 4,
+              "dice": "1d4",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 2,
+          "rawMax": 8,
+          "min": 2,
+          "max": 8,
+          "maxPp": 10,
+          "unlockLevel": 1
+        },
+        {
+          "id": "steam breath",
+          "name": "Steam Breath",
+          "damage": [
+            {
+              "min": 1,
+              "max": 8,
+              "dice": "1d8",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 1,
+          "rawMax": 8,
+          "min": 3,
+          "max": 8,
+          "maxPp": 9,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/steam-mephit.png",
+      "art": "art/srd/steam-mephit.png"
+    },
+    "sahuagin": {
+      "id": "sahuagin",
+      "name": "사후아긴",
+      "originalName": "Sahuagin",
+      "kind": "humanoid",
+      "rawHp": 22,
+      "cr": 0.5,
+      "hp": 30,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "water"
+      ],
+      "habitats": [
+        "sea"
+      ],
+      "moves": [
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 2,
+              "max": 5,
+              "dice": "1d4+1",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 2,
+          "rawMax": 5,
+          "min": 2,
+          "max": 5,
+          "maxPp": 12,
+          "unlockLevel": 1
+        },
+        {
+          "id": "claws",
+          "name": "Claws",
+          "damage": [
+            {
+              "min": 2,
+              "max": 5,
+              "dice": "1d4+1",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 2,
+          "rawMax": 5,
+          "min": 3,
+          "max": 5,
+          "maxPp": 9,
+          "unlockLevel": 3
+        },
+        {
+          "id": "spear",
+          "name": "Spear",
+          "damage": [
+            {
+              "min": 2,
+              "max": 7,
+              "dice": "1d6+1",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 2,
+          "rawMax": 7,
+          "min": 2,
+          "max": 7,
+          "maxPp": 7,
+          "unlockLevel": 5
+        }
+      ],
+      "apiImage": "/api/images/monsters/sahuagin.png",
+      "art": "art/srd/sahuagin.png"
+    },
+    "sea-hag": {
+      "id": "sea-hag",
+      "name": "바다 노파",
+      "originalName": "Sea Hag",
+      "kind": "fey",
+      "rawHp": 52,
+      "cr": 2,
+      "hp": 45,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "water"
+      ],
+      "habitats": [
+        "sea"
+      ],
+      "moves": [
+        {
+          "id": "claws",
+          "name": "Claws",
+          "damage": [
+            {
+              "min": 5,
+              "max": 15,
+              "dice": "2d6+3",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 5,
+          "rawMax": 15,
+          "min": 5,
+          "max": 15,
+          "maxPp": 5,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/sea-hag.png",
+      "art": "art/srd/sea-hag.png"
+    },
+    "merrow": {
+      "id": "merrow",
+      "name": "메로우",
+      "originalName": "Merrow",
+      "kind": "monstrosity",
+      "rawHp": 45,
+      "cr": 2,
+      "hp": 44,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "water"
+      ],
+      "habitats": [
+        "sea"
+      ],
+      "moves": [
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 5,
+              "max": 12,
+              "dice": "1d8+4",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 5,
+          "rawMax": 12,
+          "min": 5,
+          "max": 12,
+          "maxPp": 7,
+          "unlockLevel": 1
+        },
+        {
+          "id": "claws",
+          "name": "Claws",
+          "damage": [
+            {
+              "min": 6,
+              "max": 12,
+              "dice": "2d4+4",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 6,
+          "rawMax": 12,
+          "min": 6,
+          "max": 12,
+          "maxPp": 4,
+          "unlockLevel": 3
+        },
+        {
+          "id": "harpoon",
+          "name": "Harpoon",
+          "damage": [
+            {
+              "min": 6,
+              "max": 16,
+              "dice": "2d6+4",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 6,
+          "rawMax": 16,
+          "min": 6,
+          "max": 15,
+          "maxPp": 3,
+          "unlockLevel": 5
+        }
+      ],
+      "apiImage": "/api/images/monsters/merrow.png",
+      "art": "art/srd/merrow.png"
+    },
+    "water-elemental": {
+      "id": "water-elemental",
+      "name": "물의 정령",
+      "originalName": "Water Elemental",
+      "kind": "elemental",
+      "rawHp": 114,
+      "cr": 5,
+      "hp": 49,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "water"
+      ],
+      "habitats": [
+        "sea"
+      ],
+      "moves": [
+        {
+          "id": "slam",
+          "name": "Slam",
+          "damage": [
+            {
+              "min": 6,
+              "max": 20,
+              "dice": "2d8+4",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "water",
+          "rawMin": 6,
+          "rawMax": 20,
+          "min": 5,
+          "max": 15,
+          "maxPp": 5,
+          "unlockLevel": 1
+        },
+        {
+          "id": "whelm",
+          "name": "Whelm",
+          "damage": [
+            {
+              "min": 6,
+              "max": 20,
+              "dice": "2d8+4",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "water",
+          "rawMin": 6,
+          "rawMax": 20,
+          "min": 6,
+          "max": 15,
+          "maxPp": 3,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/water-elemental.png",
+      "art": "art/srd/water-elemental.png"
+    },
+    "hydra": {
+      "id": "hydra",
+      "name": "히드라",
+      "originalName": "Hydra",
+      "kind": "monstrosity",
+      "rawHp": 172,
+      "cr": 8,
+      "hp": 67,
+      "rarity": "heroic",
+      "unlockBadges": 2,
+      "types": [
+        "water"
+      ],
+      "habitats": [
+        "sea",
+        "ruins"
+      ],
+      "moves": [
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 6,
+              "max": 15,
+              "dice": "1d10+5",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 6,
+          "rawMax": 15,
+          "min": 6,
+          "max": 15,
+          "maxPp": 5,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/hydra.png",
+      "art": "art/srd/hydra.png"
+    },
+    "aboleth": {
+      "id": "aboleth",
+      "name": "아볼레스",
+      "originalName": "Aboleth",
+      "kind": "aberration",
+      "rawHp": 135,
+      "cr": 10,
+      "hp": 65,
+      "rarity": "heroic",
+      "unlockBadges": 2,
+      "types": [
+        "water"
+      ],
+      "habitats": [
+        "sea"
+      ],
+      "moves": [
+        {
+          "id": "psychic drain (costs 2 actions)",
+          "name": "Psychic Drain (Costs 2 Actions)",
+          "damage": [
+            {
+              "min": 3,
+              "max": 18,
+              "dice": "3d6",
+              "kind": "psychic",
+              "name": "Psychic"
+            }
+          ],
+          "type": "dark",
+          "rawMin": 3,
+          "rawMax": 18,
+          "min": 3,
+          "max": 18,
+          "maxPp": 5,
+          "unlockLevel": 1
+        },
+        {
+          "id": "tail",
+          "name": "Tail",
+          "damage": [
+            {
+              "min": 8,
+              "max": 23,
+              "dice": "3d6+5",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 8,
+          "rawMax": 23,
+          "min": 7,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "tentacle",
+          "name": "Tentacle",
+          "damage": [
+            {
+              "min": 7,
+              "max": 17,
+              "dice": "2d6+5",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            },
+            {
+              "min": 1,
+              "max": 12,
+              "dice": "1d12",
+              "kind": "acid",
+              "name": "Acid"
+            }
+          ],
+          "type": "poison",
+          "rawMin": 8,
+          "rawMax": 29,
+          "min": 5,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 5
+        }
+      ],
+      "apiImage": "/api/images/monsters/aboleth.png",
+      "art": "art/srd/aboleth.png"
+    },
+    "dragon-turtle": {
+      "id": "dragon-turtle",
+      "name": "드래곤 터틀",
+      "originalName": "Dragon Turtle",
+      "kind": "dragon",
+      "rawHp": 341,
+      "cr": 17,
+      "hp": 89,
+      "rarity": "legendary",
+      "unlockBadges": 3,
+      "types": [
+        "water"
+      ],
+      "habitats": [
+        "sea"
+      ],
+      "moves": [
+        {
+          "id": "claw",
+          "name": "Claw",
+          "damage": [
+            {
+              "min": 9,
+              "max": 23,
+              "dice": "2d8+7",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 9,
+          "rawMax": 23,
+          "min": 9,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 1
+        },
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 10,
+              "max": 43,
+              "dice": "3d12+7",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 10,
+          "rawMax": 43,
+          "min": 10,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "tail",
+          "name": "Tail",
+          "damage": [
+            {
+              "min": 10,
+              "max": 43,
+              "dice": "3d12+7",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 10,
+          "rawMax": 43,
+          "min": 10,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 5
+        },
+        {
+          "id": "steam breath",
+          "name": "Steam Breath",
+          "damage": [
+            {
+              "min": 15,
+              "max": 90,
+              "dice": "15d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 15,
+          "rawMax": 90,
+          "min": 4,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 8
+        }
+      ],
+      "apiImage": "/api/images/monsters/dragon-turtle.png",
+      "art": "art/srd/dragon-turtle.png"
+    },
+    "kraken": {
+      "id": "kraken",
+      "name": "크라켄",
+      "originalName": "Kraken",
+      "kind": "monstrosity",
+      "rawHp": 472,
+      "cr": 23,
+      "hp": 115,
+      "rarity": "boss",
+      "unlockBadges": 3,
+      "types": [
+        "water"
+      ],
+      "habitats": [
+        "sea"
+      ],
+      "moves": [
+        {
+          "id": "tentacle",
+          "name": "Tentacle",
+          "damage": [
+            {
+              "min": 13,
+              "max": 28,
+              "dice": "3d6+10",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 13,
+          "rawMax": 28,
+          "min": 12,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 1
+        },
+        {
+          "id": "ink cloud (costs 3 actions)",
+          "name": "Ink Cloud (Costs 3 Actions)",
+          "damage": [
+            {
+              "min": 3,
+              "max": 30,
+              "dice": "3d10",
+              "kind": "poison",
+              "name": "Poison"
+            }
+          ],
+          "type": "poison",
+          "rawMin": 3,
+          "rawMax": 30,
+          "min": 3,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 13,
+              "max": 34,
+              "dice": "3d8+10",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 13,
+          "rawMax": 34,
+          "min": 13,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 5
+        },
+        {
+          "id": "lightning storm",
+          "name": "Lightning Storm",
+          "damage": [
+            {
+              "min": 4,
+              "max": 40,
+              "dice": "4d10",
+              "kind": "lightning",
+              "name": "Lightning"
+            }
+          ],
+          "type": "lightning",
+          "rawMin": 4,
+          "rawMax": 40,
+          "min": 4,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 8
+        }
+      ],
+      "apiImage": "/api/images/monsters/kraken.png",
+      "art": "art/srd/kraken.png"
+    },
+    "ice-mephit": {
+      "id": "ice-mephit",
+      "name": "얼음 메피트",
+      "originalName": "Ice Mephit",
+      "kind": "elemental",
+      "rawHp": 21,
+      "cr": 0.5,
+      "hp": 30,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "ice"
+      ],
+      "habitats": [
+        "snow",
+        "forest"
+      ],
+      "moves": [
+        {
+          "id": "frost breath",
+          "name": "Frost Breath",
+          "damage": [
+            {
+              "min": 2,
+              "max": 8,
+              "dice": "2d4",
+              "kind": "cold",
+              "name": "Cold"
+            }
+          ],
+          "type": "ice",
+          "rawMin": 2,
+          "rawMax": 8,
+          "min": 2,
+          "max": 8,
+          "maxPp": 10,
+          "unlockLevel": 1
+        },
+        {
+          "id": "claws",
+          "name": "Claws",
+          "damage": [
+            {
+              "min": 2,
+              "max": 5,
+              "dice": "1d4+1",
+              "kind": "slashing",
+              "name": "Slashing"
+            },
+            {
+              "min": 1,
+              "max": 4,
+              "dice": "1d4",
+              "kind": "cold",
+              "name": "Cold"
+            }
+          ],
+          "type": "ice",
+          "rawMin": 3,
+          "rawMax": 9,
+          "min": 3,
+          "max": 9,
+          "maxPp": 7,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/ice-mephit.png",
+      "art": "art/srd/ice-mephit.png"
+    },
+    "air-elemental": {
+      "id": "air-elemental",
+      "name": "바람의 정령",
+      "originalName": "Air Elemental",
+      "kind": "elemental",
+      "rawHp": 90,
+      "cr": 5,
+      "hp": 48,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "wind"
+      ],
+      "habitats": [
+        "snow",
+        "forest"
+      ],
+      "moves": [
+        {
+          "id": "slam",
+          "name": "Slam",
+          "damage": [
+            {
+              "min": 7,
+              "max": 21,
+              "dice": "2d8+5",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "wind",
+          "rawMin": 7,
+          "rawMax": 21,
+          "min": 5,
+          "max": 15,
+          "maxPp": 5,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/air-elemental.png",
+      "art": "art/srd/air-elemental.png"
+    },
+    "white-dragon-wyrmling": {
+      "id": "white-dragon-wyrmling",
+      "name": "화이트 드래곤 새끼",
+      "originalName": "White Dragon Wyrmling",
+      "kind": "dragon",
+      "rawHp": 32,
+      "cr": 2,
+      "hp": 43,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "ice"
+      ],
+      "habitats": [
+        "snow"
+      ],
+      "moves": [
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 3,
+              "max": 12,
+              "dice": "1d10+2",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 1,
+              "max": 4,
+              "dice": "1d4",
+              "kind": "cold",
+              "name": "Cold"
+            }
+          ],
+          "type": "ice",
+          "rawMin": 4,
+          "rawMax": 16,
+          "min": 4,
+          "max": 15,
+          "maxPp": 6,
+          "unlockLevel": 1
+        },
+        {
+          "id": "cold breath",
+          "name": "Cold Breath",
+          "damage": [
+            {
+              "min": 5,
+              "max": 40,
+              "dice": "5d8",
+              "kind": "cold",
+              "name": "Cold"
+            }
+          ],
+          "type": "ice",
+          "rawMin": 5,
+          "rawMax": 40,
+          "min": 5,
+          "max": 15,
+          "maxPp": 5,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/white-dragon-wyrmling.png",
+      "art": "art/srd/white-dragon-wyrmling.png"
+    },
+    "winter-wolf": {
+      "id": "winter-wolf",
+      "name": "겨울 늑대",
+      "originalName": "Winter Wolf",
+      "kind": "monstrosity",
+      "rawHp": 75,
+      "cr": 3,
+      "hp": 47,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "ice"
+      ],
+      "habitats": [
+        "snow"
+      ],
+      "moves": [
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 6,
+              "max": 16,
+              "dice": "2d6+4",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 6,
+          "rawMax": 16,
+          "min": 6,
+          "max": 15,
+          "maxPp": 5,
+          "unlockLevel": 1
+        },
+        {
+          "id": "cold breath",
+          "name": "Cold Breath",
+          "damage": [
+            {
+              "min": 4,
+              "max": 32,
+              "dice": "4d8",
+              "kind": "cold",
+              "name": "Cold"
+            }
+          ],
+          "type": "ice",
+          "rawMin": 4,
+          "rawMax": 32,
+          "min": 2,
+          "max": 15,
+          "maxPp": 5,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/winter-wolf.png",
+      "art": "art/srd/winter-wolf.png"
+    },
+    "young-white-dragon": {
+      "id": "young-white-dragon",
+      "name": "유년 화이트 드래곤",
+      "originalName": "Young White Dragon",
+      "kind": "dragon",
+      "rawHp": 133,
+      "cr": 6,
+      "hp": 65,
+      "rarity": "heroic",
+      "unlockBadges": 2,
+      "types": [
+        "ice"
+      ],
+      "habitats": [
+        "snow"
+      ],
+      "moves": [
+        {
+          "id": "claw",
+          "name": "Claw",
+          "damage": [
+            {
+              "min": 6,
+              "max": 16,
+              "dice": "2d6+4",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 6,
+          "rawMax": 16,
+          "min": 6,
+          "max": 16,
+          "maxPp": 4,
+          "unlockLevel": 1
+        },
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 6,
+              "max": 24,
+              "dice": "2d10+4",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 1,
+              "max": 8,
+              "dice": "1d8",
+              "kind": "cold",
+              "name": "Cold"
+            }
+          ],
+          "type": "ice",
+          "rawMin": 7,
+          "rawMax": 32,
+          "min": 4,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "cold breath",
+          "name": "Cold Breath",
+          "damage": [
+            {
+              "min": 10,
+              "max": 80,
+              "dice": "10d8",
+              "kind": "cold",
+              "name": "Cold"
+            }
+          ],
+          "type": "ice",
+          "rawMin": 10,
+          "rawMax": 80,
+          "min": 5,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 5
+        }
+      ],
+      "apiImage": "/api/images/monsters/young-white-dragon.png",
+      "art": "art/srd/young-white-dragon.png"
+    },
+    "frost-giant": {
+      "id": "frost-giant",
+      "name": "서리 거인",
+      "originalName": "Frost Giant",
+      "kind": "giant",
+      "rawHp": 138,
+      "cr": 8,
+      "hp": 65,
+      "rarity": "heroic",
+      "unlockBadges": 2,
+      "types": [
+        "ice"
+      ],
+      "habitats": [
+        "snow"
+      ],
+      "moves": [
+        {
+          "id": "greataxe",
+          "name": "Greataxe",
+          "damage": [
+            {
+              "min": 9,
+              "max": 42,
+              "dice": "3d12+6",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 9,
+          "rawMax": 42,
+          "min": 4,
+          "max": 19,
+          "maxPp": 4,
+          "unlockLevel": 1
+        },
+        {
+          "id": "rock",
+          "name": "Rock",
+          "damage": [
+            {
+              "min": 10,
+              "max": 46,
+              "dice": "4d10+6",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 10,
+          "rawMax": 46,
+          "min": 5,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/frost-giant.png",
+      "art": "art/srd/frost-giant.png"
+    },
+    "remorhaz": {
+      "id": "remorhaz",
+      "name": "레모라즈",
+      "originalName": "Remorhaz",
+      "kind": "monstrosity",
+      "rawHp": 195,
+      "cr": 11,
+      "hp": 84,
+      "rarity": "legendary",
+      "unlockBadges": 3,
+      "types": [
+        "fire"
+      ],
+      "habitats": [
+        "snow"
+      ],
+      "moves": [
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 13,
+              "max": 67,
+              "dice": "6d10+7",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 3,
+              "max": 18,
+              "dice": "3d6",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 16,
+          "rawMax": 85,
+          "min": 4,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/remorhaz.png",
+      "art": "art/srd/remorhaz.png"
+    },
+    "adult-white-dragon": {
+      "id": "adult-white-dragon",
+      "name": "성체 화이트 드래곤",
+      "originalName": "Adult White Dragon",
+      "kind": "dragon",
+      "rawHp": 200,
+      "cr": 13,
+      "hp": 84,
+      "rarity": "legendary",
+      "unlockBadges": 3,
+      "types": [
+        "ice"
+      ],
+      "habitats": [
+        "snow"
+      ],
+      "moves": [
+        {
+          "id": "claw",
+          "name": "Claw",
+          "damage": [
+            {
+              "min": 8,
+              "max": 18,
+              "dice": "2d6+6",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 8,
+          "rawMax": 18,
+          "min": 8,
+          "max": 18,
+          "maxPp": 3,
+          "unlockLevel": 1
+        },
+        {
+          "id": "tail",
+          "name": "Tail",
+          "damage": [
+            {
+              "min": 8,
+              "max": 22,
+              "dice": "2d8+6",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 8,
+          "rawMax": 22,
+          "min": 8,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 8,
+              "max": 26,
+              "dice": "2d10+6",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 1,
+              "max": 8,
+              "dice": "1d8",
+              "kind": "cold",
+              "name": "Cold"
+            }
+          ],
+          "type": "ice",
+          "rawMin": 9,
+          "rawMax": 34,
+          "min": 6,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 5
+        },
+        {
+          "id": "cold breath",
+          "name": "Cold Breath",
+          "damage": [
+            {
+              "min": 12,
+              "max": 96,
+              "dice": "12d8",
+              "kind": "cold",
+              "name": "Cold"
+            }
+          ],
+          "type": "ice",
+          "rawMin": 12,
+          "rawMax": 96,
+          "min": 7,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 8
+        }
+      ],
+      "apiImage": "/api/images/monsters/adult-white-dragon.png",
+      "art": "art/srd/adult-white-dragon.png"
+    },
+    "skeleton": {
+      "id": "skeleton",
+      "name": "스켈레톤",
+      "originalName": "Skeleton",
+      "kind": "undead",
+      "rawHp": 13,
+      "cr": 0.25,
+      "hp": 27,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "undead"
+      ],
+      "habitats": [
+        "ruins",
+        "cave"
+      ],
+      "moves": [
+        {
+          "id": "shortbow",
+          "name": "Shortbow",
+          "damage": [
+            {
+              "min": 3,
+              "max": 8,
+              "dice": "1d6+2",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 3,
+          "rawMax": 8,
+          "min": 3,
+          "max": 8,
+          "maxPp": 10,
+          "unlockLevel": 1
+        },
+        {
+          "id": "shortsword",
+          "name": "Shortsword",
+          "damage": [
+            {
+              "min": 3,
+              "max": 8,
+              "dice": "1d6+2",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 3,
+          "rawMax": 8,
+          "min": 4,
+          "max": 8,
+          "maxPp": 7,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/skeleton.png",
+      "art": "art/srd/skeleton.png"
+    },
+    "zombie": {
+      "id": "zombie",
+      "name": "좀비",
+      "originalName": "Zombie",
+      "kind": "undead",
+      "rawHp": 22,
+      "cr": 0.25,
+      "hp": 30,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "undead"
+      ],
+      "habitats": [
+        "ruins"
+      ],
+      "moves": [
+        {
+          "id": "slam",
+          "name": "Slam",
+          "damage": [
+            {
+              "min": 2,
+              "max": 7,
+              "dice": "1d6+1",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 2,
+          "rawMax": 7,
+          "min": 2,
+          "max": 7,
+          "maxPp": 11,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/zombie.png",
+      "art": "art/srd/zombie.png"
+    },
+    "shadow": {
+      "id": "shadow",
+      "name": "그림자",
+      "originalName": "Shadow",
+      "kind": "undead",
+      "rawHp": 16,
+      "cr": 0.5,
+      "hp": 28,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "undead"
+      ],
+      "habitats": [
+        "ruins"
+      ],
+      "moves": [
+        {
+          "id": "strength drain",
+          "name": "Strength Drain",
+          "damage": [
+            {
+              "min": 4,
+              "max": 14,
+              "dice": "2d6+2",
+              "kind": "necrotic",
+              "name": "Necrotic"
+            }
+          ],
+          "type": "dark",
+          "rawMin": 4,
+          "rawMax": 14,
+          "min": 3,
+          "max": 12,
+          "maxPp": 8,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/shadow.png",
+      "art": "art/srd/shadow.png"
+    },
+    "specter": {
+      "id": "specter",
+      "name": "스펙터",
+      "originalName": "Specter",
+      "kind": "undead",
+      "rawHp": 22,
+      "cr": 1,
+      "hp": 30,
+      "rarity": "common",
+      "unlockBadges": 0,
+      "types": [
+        "undead"
+      ],
+      "habitats": [
+        "ruins"
+      ],
+      "moves": [
+        {
+          "id": "life drain",
+          "name": "Life Drain",
+          "damage": [
+            {
+              "min": 3,
+              "max": 18,
+              "dice": "3d6",
+              "kind": "necrotic",
+              "name": "Necrotic"
+            }
+          ],
+          "type": "dark",
+          "rawMin": 3,
+          "rawMax": 18,
+          "min": 2,
+          "max": 12,
+          "maxPp": 8,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/specter.png",
+      "art": "art/srd/specter.png"
+    },
+    "wight": {
+      "id": "wight",
+      "name": "와이트",
+      "originalName": "Wight",
+      "kind": "undead",
+      "rawHp": 45,
+      "cr": 3,
+      "hp": 44,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "undead"
+      ],
+      "habitats": [
+        "ruins"
+      ],
+      "moves": [
+        {
+          "id": "life drain",
+          "name": "Life Drain",
+          "damage": [
+            {
+              "min": 3,
+              "max": 8,
+              "dice": "1d6+2",
+              "kind": "necrotic",
+              "name": "Necrotic"
+            }
+          ],
+          "type": "dark",
+          "rawMin": 3,
+          "rawMax": 8,
+          "min": 3,
+          "max": 8,
+          "maxPp": 10,
+          "unlockLevel": 1
+        },
+        {
+          "id": "longbow",
+          "name": "Longbow",
+          "damage": [
+            {
+              "min": 3,
+              "max": 10,
+              "dice": "1d8+2",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 3,
+          "rawMax": 10,
+          "min": 3,
+          "max": 10,
+          "maxPp": 7,
+          "unlockLevel": 3
+        },
+        {
+          "id": "longsword",
+          "name": "Longsword",
+          "damage": [
+            {
+              "min": 3,
+              "max": 10,
+              "dice": "1d8+2",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 3,
+          "rawMax": 10,
+          "min": 4,
+          "max": 10,
+          "maxPp": 4,
+          "unlockLevel": 5
+        }
+      ],
+      "apiImage": "/api/images/monsters/wight.png",
+      "art": "art/srd/wight.png"
+    },
+    "ghost": {
+      "id": "ghost",
+      "name": "유령",
+      "originalName": "Ghost",
+      "kind": "undead",
+      "rawHp": 45,
+      "cr": 4,
+      "hp": 44,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "undead"
+      ],
+      "habitats": [
+        "ruins"
+      ],
+      "moves": [
+        {
+          "id": "withering touch",
+          "name": "Withering Touch",
+          "damage": [
+            {
+              "min": 7,
+              "max": 27,
+              "dice": "4d6+3",
+              "kind": "necrotic",
+              "name": "Necrotic"
+            }
+          ],
+          "type": "dark",
+          "rawMin": 7,
+          "rawMax": 27,
+          "min": 4,
+          "max": 15,
+          "maxPp": 6,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/ghost.png",
+      "art": "art/srd/ghost.png"
+    },
+    "mummy": {
+      "id": "mummy",
+      "name": "미라",
+      "originalName": "Mummy",
+      "kind": "undead",
+      "rawHp": 58,
+      "cr": 3,
+      "hp": 45,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "undead"
+      ],
+      "habitats": [
+        "ruins"
+      ],
+      "moves": [
+        {
+          "id": "rotting fist",
+          "name": "Rotting Fist",
+          "damage": [
+            {
+              "min": 5,
+              "max": 15,
+              "dice": "2d6+3",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            },
+            {
+              "min": 3,
+              "max": 18,
+              "dice": "3d6",
+              "kind": "necrotic",
+              "name": "Necrotic"
+            }
+          ],
+          "type": "dark",
+          "rawMin": 8,
+          "rawMax": 33,
+          "min": 4,
+          "max": 15,
+          "maxPp": 6,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/mummy.png",
+      "art": "art/srd/mummy.png"
+    },
+    "flesh-golem": {
+      "id": "flesh-golem",
+      "name": "살점 골렘",
+      "originalName": "Flesh Golem",
+      "kind": "construct",
+      "rawHp": 93,
+      "cr": 5,
+      "hp": 48,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "lightning",
+        "stone"
+      ],
+      "habitats": [
+        "ruins"
+      ],
+      "moves": [
+        {
+          "id": "slam",
+          "name": "Slam",
+          "damage": [
+            {
+              "min": 6,
+              "max": 20,
+              "dice": "2d8+4",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 6,
+          "rawMax": 20,
+          "min": 5,
+          "max": 15,
+          "maxPp": 5,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/flesh-golem.png",
+      "art": "art/srd/flesh-golem.png"
+    },
+    "wraith": {
+      "id": "wraith",
+      "name": "레이스",
+      "originalName": "Wraith",
+      "kind": "undead",
+      "rawHp": 67,
+      "cr": 5,
+      "hp": 46,
+      "rarity": "rare",
+      "unlockBadges": 1,
+      "types": [
+        "undead"
+      ],
+      "habitats": [
+        "ruins"
+      ],
+      "moves": [
+        {
+          "id": "life drain",
+          "name": "Life Drain",
+          "damage": [
+            {
+              "min": 7,
+              "max": 35,
+              "dice": "4d8+3",
+              "kind": "necrotic",
+              "name": "Necrotic"
+            }
+          ],
+          "type": "dark",
+          "rawMin": 7,
+          "rawMax": 35,
+          "min": 3,
+          "max": 15,
+          "maxPp": 6,
+          "unlockLevel": 1
+        }
+      ],
+      "apiImage": "/api/images/monsters/wraith.png",
+      "art": "art/srd/wraith.png"
+    },
+    "chimera": {
+      "id": "chimera",
+      "name": "키메라",
+      "originalName": "Chimera",
+      "kind": "monstrosity",
+      "rawHp": 114,
+      "cr": 6,
+      "hp": 64,
+      "rarity": "heroic",
+      "unlockBadges": 2,
+      "types": [
+        "fire"
+      ],
+      "habitats": [
+        "ruins",
+        "volcano"
+      ],
+      "moves": [
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 6,
+              "max": 16,
+              "dice": "2d6+4",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 6,
+          "rawMax": 16,
+          "min": 6,
+          "max": 16,
+          "maxPp": 4,
+          "unlockLevel": 1
+        },
+        {
+          "id": "claws",
+          "name": "Claws",
+          "damage": [
+            {
+              "min": 6,
+              "max": 16,
+              "dice": "2d6+4",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 6,
+          "rawMax": 16,
+          "min": 7,
+          "max": 16,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "horns",
+          "name": "Horns",
+          "damage": [
+            {
+              "min": 5,
+              "max": 16,
+              "dice": "1d12+4",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 5,
+          "rawMax": 16,
+          "min": 8,
+          "max": 16,
+          "maxPp": 3,
+          "unlockLevel": 5
+        },
+        {
+          "id": "fire breath",
+          "name": "Fire Breath",
+          "damage": [
+            {
+              "min": 7,
+              "max": 56,
+              "dice": "7d8",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 7,
+          "rawMax": 56,
+          "min": 2,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 8
+        }
+      ],
+      "apiImage": "/api/images/monsters/chimera.png",
+      "art": "art/srd/chimera.png"
+    },
+    "young-black-dragon": {
+      "id": "young-black-dragon",
+      "name": "유년 블랙 드래곤",
+      "originalName": "Young Black Dragon",
+      "kind": "dragon",
+      "rawHp": 127,
+      "cr": 7,
+      "hp": 65,
+      "rarity": "heroic",
+      "unlockBadges": 2,
+      "types": [
+        "poison"
+      ],
+      "habitats": [
+        "ruins"
+      ],
+      "moves": [
+        {
+          "id": "claw",
+          "name": "Claw",
+          "damage": [
+            {
+              "min": 6,
+              "max": 16,
+              "dice": "2d6+4",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 6,
+          "rawMax": 16,
+          "min": 6,
+          "max": 16,
+          "maxPp": 4,
+          "unlockLevel": 1
+        },
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 6,
+              "max": 24,
+              "dice": "2d10+4",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 1,
+              "max": 8,
+              "dice": "1d8",
+              "kind": "acid",
+              "name": "Acid"
+            }
+          ],
+          "type": "poison",
+          "rawMin": 7,
+          "rawMax": 32,
+          "min": 4,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "acid breath",
+          "name": "Acid Breath",
+          "damage": [
+            {
+              "min": 11,
+              "max": 88,
+              "dice": "11d8",
+              "kind": "acid",
+              "name": "Acid"
+            }
+          ],
+          "type": "poison",
+          "rawMin": 11,
+          "rawMax": 88,
+          "min": 5,
+          "max": 19,
+          "maxPp": 3,
+          "unlockLevel": 5
+        }
+      ],
+      "apiImage": "/api/images/monsters/young-black-dragon.png",
+      "art": "art/srd/young-black-dragon.png"
+    },
+    "adult-black-dragon": {
+      "id": "adult-black-dragon",
+      "name": "성체 블랙 드래곤",
+      "originalName": "Adult Black Dragon",
+      "kind": "dragon",
+      "rawHp": 195,
+      "cr": 14,
+      "hp": 84,
+      "rarity": "legendary",
+      "unlockBadges": 3,
+      "types": [
+        "poison"
+      ],
+      "habitats": [
+        "ruins"
+      ],
+      "moves": [
+        {
+          "id": "claw",
+          "name": "Claw",
+          "damage": [
+            {
+              "min": 8,
+              "max": 18,
+              "dice": "2d6+6",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 8,
+          "rawMax": 18,
+          "min": 8,
+          "max": 18,
+          "maxPp": 3,
+          "unlockLevel": 1
+        },
+        {
+          "id": "tail",
+          "name": "Tail",
+          "damage": [
+            {
+              "min": 8,
+              "max": 22,
+              "dice": "2d8+6",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 8,
+          "rawMax": 22,
+          "min": 8,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 8,
+              "max": 26,
+              "dice": "2d10+6",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 1,
+              "max": 8,
+              "dice": "1d8",
+              "kind": "acid",
+              "name": "Acid"
+            }
+          ],
+          "type": "poison",
+          "rawMin": 9,
+          "rawMax": 34,
+          "min": 6,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 5
+        },
+        {
+          "id": "acid breath",
+          "name": "Acid Breath",
+          "damage": [
+            {
+              "min": 12,
+              "max": 96,
+              "dice": "12d8",
+              "kind": "acid",
+              "name": "Acid"
+            }
+          ],
+          "type": "poison",
+          "rawMin": 12,
+          "rawMax": 96,
+          "min": 7,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 8
+        }
+      ],
+      "apiImage": "/api/images/monsters/adult-black-dragon.png",
+      "art": "art/srd/adult-black-dragon.png"
+    },
+    "ancient-black-dragon": {
+      "id": "ancient-black-dragon",
+      "name": "고대 블랙 드래곤",
+      "originalName": "Ancient Black Dragon",
+      "kind": "dragon",
+      "rawHp": 367,
+      "cr": 21,
+      "hp": 112,
+      "rarity": "boss",
+      "unlockBadges": 3,
+      "types": [
+        "poison"
+      ],
+      "habitats": [
+        "ruins"
+      ],
+      "moves": [
+        {
+          "id": "claw",
+          "name": "Claw",
+          "damage": [
+            {
+              "min": 10,
+              "max": 20,
+              "dice": "2d6+8",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 10,
+          "rawMax": 20,
+          "min": 10,
+          "max": 20,
+          "maxPp": 3,
+          "unlockLevel": 1
+        },
+        {
+          "id": "tail",
+          "name": "Tail",
+          "damage": [
+            {
+              "min": 10,
+              "max": 24,
+              "dice": "2d8+8",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 10,
+          "rawMax": 24,
+          "min": 10,
+          "max": 24,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 10,
+              "max": 28,
+              "dice": "2d10+8",
+              "kind": "piercing",
+              "name": "Piercing"
+            },
+            {
+              "min": 2,
+              "max": 16,
+              "dice": "2d8",
+              "kind": "acid",
+              "name": "Acid"
+            }
+          ],
+          "type": "poison",
+          "rawMin": 12,
+          "rawMax": 44,
+          "min": 7,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 5
+        },
+        {
+          "id": "acid breath",
+          "name": "Acid Breath",
+          "damage": [
+            {
+              "min": 15,
+              "max": 120,
+              "dice": "15d8",
+              "kind": "acid",
+              "name": "Acid"
+            }
+          ],
+          "type": "poison",
+          "rawMin": 15,
+          "rawMax": 120,
+          "min": 8,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 8
+        }
+      ],
+      "apiImage": "/api/images/monsters/ancient-black-dragon.png",
+      "art": "art/srd/ancient-black-dragon.png"
+    },
+    "ancient-gold-dragon": {
+      "id": "ancient-gold-dragon",
+      "name": "고대 골드 드래곤",
+      "originalName": "Ancient Gold Dragon",
+      "kind": "dragon",
+      "rawHp": 546,
+      "cr": 24,
+      "hp": 117,
+      "rarity": "boss",
+      "unlockBadges": 3,
+      "types": [
+        "light"
+      ],
+      "habitats": [
+        "ruins"
+      ],
+      "moves": [
+        {
+          "id": "claw",
+          "name": "Claw",
+          "damage": [
+            {
+              "min": 12,
+              "max": 22,
+              "dice": "2d6+10",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 12,
+          "rawMax": 22,
+          "min": 12,
+          "max": 22,
+          "maxPp": 3,
+          "unlockLevel": 1
+        },
+        {
+          "id": "tail",
+          "name": "Tail",
+          "damage": [
+            {
+              "min": 12,
+              "max": 26,
+              "dice": "2d8+10",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 12,
+          "rawMax": 26,
+          "min": 12,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 12,
+              "max": 30,
+              "dice": "2d10+10",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 12,
+          "rawMax": 30,
+          "min": 13,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 5
+        },
+        {
+          "id": "fire breath",
+          "name": "Fire Breath",
+          "damage": [
+            {
+              "min": 13,
+              "max": 130,
+              "dice": "13d10",
+              "kind": "fire",
+              "name": "Fire"
+            }
+          ],
+          "type": "fire",
+          "rawMin": 13,
+          "rawMax": 130,
+          "min": 3,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 8
+        }
+      ],
+      "apiImage": "/api/images/monsters/ancient-gold-dragon.png",
+      "art": "art/srd/ancient-gold-dragon.png"
+    },
+    "lich": {
+      "id": "lich",
+      "name": "리치",
+      "originalName": "Lich",
+      "kind": "undead",
+      "rawHp": 135,
+      "cr": 21,
+      "hp": 102,
+      "rarity": "boss",
+      "unlockBadges": 3,
+      "types": [
+        "undead"
+      ],
+      "habitats": [
+        "ruins"
+      ],
+      "moves": [
+        {
+          "id": "paralyzing touch",
+          "name": "Paralyzing Touch",
+          "damage": [
+            {
+              "min": 3,
+              "max": 18,
+              "dice": "3d6",
+              "kind": "cold",
+              "name": "Cold"
+            }
+          ],
+          "type": "ice",
+          "rawMin": 3,
+          "rawMax": 18,
+          "min": 3,
+          "max": 18,
+          "maxPp": 5,
+          "unlockLevel": 1
+        },
+        {
+          "id": "disrupt life (costs 3 actions)",
+          "name": "Disrupt Life (Costs 3 Actions)",
+          "damage": [
+            {
+              "min": 6,
+              "max": 36,
+              "dice": "6d6",
+              "kind": "necrotic",
+              "name": "Necrotic"
+            }
+          ],
+          "type": "dark",
+          "rawMin": 6,
+          "rawMax": 36,
+          "min": 4,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 3
+        }
+      ],
+      "apiImage": "/api/images/monsters/lich.png",
+      "art": "art/srd/lich.png"
+    },
+    "tarrasque": {
+      "id": "tarrasque",
+      "name": "타라스크",
+      "originalName": "Tarrasque",
+      "kind": "monstrosity",
+      "rawHp": 676,
+      "cr": 30,
+      "hp": 120,
+      "rarity": "boss",
+      "unlockBadges": 3,
+      "types": [
+        "ground"
+      ],
+      "habitats": [
+        "ruins"
+      ],
+      "moves": [
+        {
+          "id": "tail",
+          "name": "Tail",
+          "damage": [
+            {
+              "min": 14,
+              "max": 34,
+              "dice": "4d6+10",
+              "kind": "bludgeoning",
+              "name": "Bludgeoning"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 14,
+          "rawMax": 34,
+          "min": 11,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 1
+        },
+        {
+          "id": "claw",
+          "name": "Claw",
+          "damage": [
+            {
+              "min": 14,
+              "max": 42,
+              "dice": "4d8+10",
+              "kind": "slashing",
+              "name": "Slashing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 14,
+          "rawMax": 42,
+          "min": 12,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 3
+        },
+        {
+          "id": "horns",
+          "name": "Horns",
+          "damage": [
+            {
+              "min": 14,
+              "max": 50,
+              "dice": "4d10+10",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 14,
+          "rawMax": 50,
+          "min": 12,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 5
+        },
+        {
+          "id": "bite",
+          "name": "Bite",
+          "damage": [
+            {
+              "min": 14,
+              "max": 58,
+              "dice": "4d12+10",
+              "kind": "piercing",
+              "name": "Piercing"
+            }
+          ],
+          "type": "normal",
+          "rawMin": 14,
+          "rawMax": 58,
+          "min": 12,
+          "max": 26,
+          "maxPp": 3,
+          "unlockLevel": 8
+        }
+      ],
+      "apiImage": "/api/images/monsters/tarrasque.png",
+      "art": "art/srd/tarrasque.png"
+    }
+  }
+}

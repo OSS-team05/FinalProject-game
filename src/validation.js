@@ -1,6 +1,7 @@
 import { bosses, gyms, items, rarities, starters, types } from './game.js'
 import { roster } from './srdRoster.js'
 import { regions } from './weather.js'
+import { validNickname } from './party.js'
 
 export const isObject = (value) => value !== null && typeof value === 'object' && !Array.isArray(value)
 const text = (value) => typeof value === 'string' && value.trim().length > 0
@@ -14,13 +15,22 @@ function validMonster(monster) {
     integer(monster.level, 1) && Number.isSafeInteger(monster.level * 12) &&
     integer(monster.xp) && monster.xp < monster.level * 12 && integer(monster.hp) &&
     monster.hp <= 120 + (monster.level - 1) * 4 && isObject(monster.pp) &&
-    Object.entries(monster.pp).every(([id, pp]) => text(id) && integer(pp))
+    Object.entries(monster.pp).every(([id, pp]) => text(id) && integer(pp)) &&
+    (monster.nickname === undefined || validNickname(monster.nickname))
 }
 
 export function validateGame(game) {
   if (!isObject(game)) return '저장 내용이 객체가 아닙니다.'
   if (!Array.isArray(game.team) || !game.team.every(validMonster) || !unique(game.team.map((m) => m.uid)))
     return '보유 몬스터의 ID, 레벨, 경험치, HP 또는 PP가 올바르지 않습니다.'
+  if (game.schemaVersion !== 3 || !Array.isArray(game.party) || game.party.length > 6 || !unique(game.party) ||
+    !game.party.every((uid) => game.team.some((member) => member.uid === uid)) ||
+    (game.team.length > 0 && (!game.party.length || !game.party.includes(game.active)))) return '전투 팀 편성 정보가 올바르지 않습니다.'
+  if (!Array.isArray(game.history) || game.history.length > 20 || !game.history.every((entry) =>
+    isObject(entry) && text(entry.at) && Number.isFinite(Date.parse(entry.at)) &&
+    ['victory', 'captured', 'defeat', 'fled', 'retreated'].includes(entry.result) &&
+    Object.hasOwn(roster, entry.species) && integer(entry.turns) && Array.isArray(entry.log) && entry.log.length <= 200 &&
+    entry.log.every((line) => typeof line === 'string'))) return '전투 기록이 올바르지 않습니다.'
   if (!integer(game.coins) || !isObject(game.bag) || !Object.keys(items).every((id) => integer(game.bag[id])))
     return '코인 또는 아이템 수량이 올바르지 않습니다.'
   if (![0, 3].includes(game.boost) || !Object.hasOwn(regions, game.region)) return '강화 또는 지역 정보가 올바르지 않습니다.'
@@ -38,9 +48,12 @@ export function validateGame(game) {
     if (!isObject(battle) || !validMonster(battle.foe) || !integer(battle.stage) ||
       !Array.isArray(battle.log) || !battle.log.every((line) => typeof line === 'string') ||
       ![undefined, false, true].includes(battle.ended) ||
-      ![undefined, null, 'arrival'].includes(battle.phase) ||
+      ![undefined, null, 'arrival', 'switch'].includes(battle.phase) ||
+      !(battle.turn === undefined || integer(battle.turn)) ||
       ![undefined, null, 'victory', 'captured', 'defeat', 'fled', 'retreated'].includes(battle.result) ||
       !(battle.lastRoll == null || integer(battle.lastRoll, 1))) return '전투 기록 구조가 올바르지 않습니다.'
+    if (battle.phase === 'switch' && (battle.ended || game.team.find((m) => m.uid === game.active)?.hp !== 0 ||
+      !game.team.some((m) => game.party.includes(m.uid) && m.hp > 0))) return '강제 교체 상태가 올바르지 않습니다.'
     if (battle.gymIndex !== null) {
       if (!integer(battle.gymIndex) || !gyms[battle.gymIndex] || battle.bossId !== null ||
         gyms[battle.gymIndex].foes[battle.stage] !== battle.foe.species) return '체육관 전투 정보가 일치하지 않습니다.'

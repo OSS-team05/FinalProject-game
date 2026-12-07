@@ -1,23 +1,10 @@
-import { marks, types } from './game'
-import { regions } from './weather'
-
-export default function WeatherPanel({ region, weather, badges, onRegion, onRetry }) {
+export default function WeatherPanel({ region, weather }) {
   const forecast = weather?.data
 
   return (
-    <section className="panel weather-panel">
-      <h2>지역 날씨</h2>
-      <div className="weather-location">
-        <label htmlFor="weather-region">탐험 지역</label>
-        <select id="weather-region" value={region.id} onChange={(event) => onRegion(event.target.value)}>
-          {Object.values(regions).map((area) => (
-            <option key={area.id} value={area.id} disabled={area.badges > badges}>
-              {area.name} · {area.city}
-              {area.badges > badges && ` (배지 ${area.badges}개 필요)`}
-            </option>
-          ))}
-        </select>
-      </div>
+    <aside className="region-weather">
+      <h3>{region.name} 날씨</h3>
+      <p>{region.city} · 현재 날씨</p>
       <div className="weather-readout" aria-live="polite" aria-atomic="true">
         {forecast ? (
           <>
@@ -28,35 +15,20 @@ export default function WeatherPanel({ region, weather, badges, onRegion, onRetr
               <strong>{forecast.label}</strong>
               <span className="temperature">{forecast.temperature} °C</span>
             </div>
-            <p className="weather-effect">
-              {forecast.type ? (
-                <>
-                  {marks[forecast.type]} {types[forecast.type]} 타입의 등장 가중치 2배
-                </>
-              ) : (
-                '기본 등장 확률 적용 중'
-              )}
-            </p>
             <p className="weather-time">한국시간 {forecast.time} 기준</p>
           </>
         ) : (
           <>
             <p>{weather?.failed ? '날씨를 불러오지 못했습니다.' : '날씨를 불러오는 중…'}</p>
-            {weather?.message && <p>{weather.message}</p>}
-            <p className="weather-effect">기본 등장 확률 적용 중</p>
+            {weather?.message && <details><summary>오류 상세</summary><p>{weather.message}</p></details>}
           </>
         )}
       </div>
-      {weather?.failed && (
-        <button className="weather-retry" onClick={onRetry}>
-          날씨 다시 불러오기
-        </button>
-      )}
+      <p className="key-guide">참고용 · 등장 확률에 영향 없음</p>
       <p className="weather-credit">
         날씨 데이터 <a href="https://open-meteo.com/">Open-Meteo</a> ·{' '}
         <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
-        <span>날씨 코드를 번역하고 게임 타입으로 분류했습니다.</span>
       </p>
-    </section>
+    </aside>
   )
 }

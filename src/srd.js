@@ -2,6 +2,7 @@ import { roster } from './srdRoster.js'
 import { apiError, requestJson } from './api.js'
 import { isObject, validCatalogMonster } from './validation.js'
 import { backupCorrupt } from './storage.js'
+import { applyMoveBalance, balanceVersion } from './balanceRules.js'
 
 export const monstersUrl = 'https://www.dnd5eapi.co/api/2014/monsters'
 export const monsterCount = Object.keys(roster).length
@@ -151,7 +152,7 @@ export function normalizeMonster(id, raw) {
     unlockBadges: badges,
     types,
     habitats: selection.habitats,
-    moves,
+    moves: applyMoveBalance(id, moves),
     apiImage: typeof raw.image === 'string' ? raw.image : null,
     art: `art/srd/${id}.png`,
   }
@@ -166,10 +167,13 @@ export function readCatalogCache() {
     if (!isObject(saved) || !Number.isFinite(saved.savedAt) || saved.savedAt < 0 || !isObject(saved.dex))
       throw new Error('도감 캐시의 저장 시각 또는 구조가 올바르지 않습니다.')
     const dex = Object.fromEntries(
-      Object.entries(saved.dex).filter(([id, monster]) => validCatalogMonster(id, monster)),
+      Object.entries(saved.dex).filter(([id, monster]) => validCatalogMonster(id, monster))
+        .map(([id, monster]) => [id, { ...monster, moves: applyMoveBalance(id, monster.moves) }]),
     )
     const damaged = Object.keys(dex).length !== Object.keys(saved.dex).length
-    return { dex, savedAt: damaged ? 0 : saved.savedAt,
+    const oldRules = saved.balanceVersion !== balanceVersion
+    return { dex, savedAt: damaged || oldRules ? 0 : saved.savedAt,
+      rawBeforeRules: oldRules ? raw : null,
       warning: damaged ? '손상된 도감 항목을 제외했습니다. 원문을 보존하고 API에서 다시 확인합니다.' : '',
       corruptRaw: damaged ? raw : null }
   } catch (error) {
@@ -238,8 +242,11 @@ export async function fetchCatalog(cache, signal) {
         const backup = backupCorrupt(cacheKey, existing.corruptRaw)
         if (backup.error) throw new Error(backup.error)
         cacheWarning = `손상된 도감 원문 백업: ${backup.key}`
+      } else if (existing?.rawBeforeRules) {
+        const backup = backupCorrupt(cacheKey, existing.rawBeforeRules, localStorage, 'before-balance-v1')
+        if (backup.error) throw new Error(backup.error)
       }
-      localStorage.setItem(cacheKey, JSON.stringify({ savedAt, dex }))
+      localStorage.setItem(cacheKey, JSON.stringify({ savedAt, balanceVersion, dex }))
     } catch (error) {
       cacheWarning = `도감 저장 실패 · 이번 실행에서는 수신 데이터를 사용합니다. ${error.message}`
     }

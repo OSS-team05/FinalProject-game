@@ -50,21 +50,22 @@ export const items = {
   pp: { name: '기력 열매', icon: '✦', price: 16, description: '모든 기술의 PP를 5 회복합니다.' },
   power: { name: '파워 씨앗', icon: '↟', price: 22, description: '다음 공격의 주사위에 +3을 더합니다.' },
   capsule: { name: '포획 캡슐', icon: '◎', price: 14, description: '야생 몬스터 포획 확률을 높입니다.' },
+  growth: { name: '성장의 결정', icon: '◆', price: 120, description: '전투 밖에서 현재 출전 동료의 레벨을 1 올립니다.' },
 }
 const chart = {
   leaf: { water: 2, ground: 2, stone: 2, fire: 0.5, leaf: 0.5, poison: 0.5 },
   fire: { leaf: 2, ice: 2, water: 0.5, stone: 0.5, fire: 0.5 },
   water: { fire: 2, stone: 2, ground: 2, leaf: 0.5, water: 0.5 },
   stone: { fire: 2, wind: 2, stone: 0.5 },
-  ground: { fire: 2, stone: 2, lightning: 2, wind: 0, leaf: 0.5 },
+  ground: { fire: 2, stone: 2, lightning: 2, wind: 0.5, leaf: 0.5 },
   ice: { leaf: 2, ground: 2, wind: 2, fire: 0.5, water: 0.5, ice: 0.5 },
   lightning: { water: 2, wind: 2, ground: 0, lightning: 0.5, leaf: 0.5 },
   undead: { light: 0.5, dark: 0.5 },
   dark: { light: 2, undead: 0.5, dark: 0.5 },
   light: { undead: 2, dark: 2, light: 0.5 },
   wind: { leaf: 2, poison: 2, stone: 0.5 },
-  poison: { leaf: 2, undead: 0, stone: 0.5, poison: 0.5 },
-  normal: { stone: 0 },
+  poison: { leaf: 2, undead: 0.5, stone: 0.5, poison: 0.5 },
+  normal: { stone: 0.5 },
 }
 const rarityWeights = { common: 88, rare: 9, heroic: 2, legendary: 1 }
 const difficulty = { common: 0, rare: 1, heroic: 2, legendary: 3 }
@@ -81,7 +82,7 @@ export const maxHp = (species, level) => species.hp + (level - 1) * 4
 export const neededXp = (level) => level * 12
 export const encounterLevel = (species, badges) => roll(1, 2) + badges * 2 + difficulty[species.rarity]
 
-export function pickWild(dex, region, badges, weatherType) {
+export function pickWild(dex, region, badges) {
   const unlocked = Object.values(dex).filter(
     (species) => species.rarity !== 'boss' && species.unlockBadges <= badges && species.habitats.includes(region),
   )
@@ -90,10 +91,7 @@ export function pickWild(dex, region, badges, weatherType) {
   )
   if (!rarityTickets.length) return null
   const rarity = rarityTickets[roll(0, rarityTickets.length - 1)]
-  // Weather doubles a matching monster's weight after the rarity has been drawn.
-  const speciesTickets = unlocked
-    .filter((species) => species.rarity === rarity)
-    .flatMap((species) => (species.types.includes(weatherType) ? [species, species] : [species]))
+  const speciesTickets = unlocked.filter((species) => species.rarity === rarity)
   return speciesTickets[roll(0, speciesTickets.length - 1)]
 }
 

@@ -1,0 +1,318 @@
+.adventure-shell {
+  --sage: #dce8d6;
+  --paper: #f8f3e4;
+  --ink: #25372c;
+  --subtle-ink: #526455;
+  --frame: #aabd9f;
+  --action: #37664b;
+  min-height: 100vh;
+  background: var(--sage);
+}
+
+.adventure-shell .topbar {
+  background: #edf3e7;
+  color: var(--ink);
+  border-color: var(--frame);
+}
+.adventure-shell .brand small,
+.adventure-shell .brand > span:nth-child(2) > span,
+.adventure-shell .topbar nav button {
+  color: var(--action);
+}
+.adventure-shell .topbar nav button.current,
+.adventure-shell .topbar nav button:not(:disabled):hover {
+  background: #cadfc5;
+  color: #264434;
+  border-color: var(--frame);
+}
+.adventure-shell .game-main > footer,
+.adventure-shell .game-main > .source-credit summary,
+.adventure-shell .game-main > .source-credit a {
+  color: var(--ink);
+}
+.adventure-shell .game-main > .source-credit {
+  color: var(--subtle-ink);
+}
+.adventure-shell .game-main {
+  width: min(1500px, calc(100% - 32px));
+}
+.adventure-shell[data-mode="team"] { --sage: #e4eddf; --paper: #fbfaf0; --mode-card: #eef3e7; }
+.adventure-shell[data-mode="dex"] { --sage: #e3ecf3; --paper: #f4f8fc; --mode-card: #e9f1f8; }
+.adventure-shell[data-mode="gyms"] { --sage: #eee8df; --paper: #faf6ee; --mode-card: #f0e7db; }
+.adventure-shell[data-mode="shop"] { --sage: #f0ebd8; --paper: #fffaf0; --mode-card: #f9efd7; }
+.adventure-shell[data-mode="classic"] { --sage: #e9e6f2; --paper: #fcf9ff; --mode-card: #eee8fa; }
+.adventure-shell .topbar-inner { max-width: 1500px; }
+.adventure-shell .topbar kbd {
+  display: inline-block;
+  margin-inline-start: 5px;
+  min-width: 17px;
+  padding-inline: 2px;
+  border: 1px solid var(--frame);
+  border-radius: 4px;
+  text-align: center;
+  font: 600 11px var(--mono);
+}
+.adventure-shell .layout-with-log {
+  grid-template-columns: minmax(0, 1fr) minmax(248px, 29%);
+  align-items: start;
+}
+.adventure-shell .layout-with-log > .battle-sidebar {
+  min-height: auto;
+  background: var(--paper);
+  border-color: var(--frame);
+  color: var(--ink);
+  padding: 15px;
+}
+.adventure-shell .battle-sidebar h2 { font-size: 18px; }
+.adventure-shell .battle-sidebar .source-credit summary { color: var(--action); }
+.adventure-shell .battle-sidebar .source-credit,
+.adventure-shell .battle-feed-empty { color: var(--subtle-ink); }
+.adventure-shell .battle-feed {
+  height: clamp(245px, 45vh, 475px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  margin-top: 10px;
+  padding: 8px 10px;
+  border-radius: 7px;
+  background: #fffaf0;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+.adventure-shell .battle-feed p + p { margin-top: 7px; }
+.adventure-shell .battle-feed-empty { margin-top: 7px; }
+.adventure-shell .layout > .content-panel,
+.adventure-shell .layout > .starter,
+.adventure-shell .layout > .classic {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--frame);
+  --muted: var(--subtle-ink);
+}
+.adventure-shell .layout :is(.team-card, .row-card, .dex-card) {
+  background: var(--mode-card, #eef3e7);
+  border-color: var(--frame);
+  color: var(--ink);
+}
+.adventure-shell .layout :is(.team-card, .row-card) :is(p, small),
+.adventure-shell .layout .team-card .health div,
+.adventure-shell .layout .dex-card details { color: var(--subtle-ink); }
+.adventure-shell .layout :is(.dex-card h4, .dex-card summary, .dex-group-title, .dex-registered) { color: var(--ink); }
+.adventure-shell .layout .dex-section.legendary :is(.dex-group-title h3, .dex-registered) { color: #795319; }
+.adventure-shell .layout .dex-section.legendary .dex-card { background: #fff5dc; }
+.adventure-shell .layout :is(.dex-search input, .dex-search select, .dex-search-field input, .dex-filters button) {
+  background: #fffdf7;
+  color: var(--ink);
+  border: 1px solid var(--frame);
+  color-scheme: light;
+}
+.adventure-shell .layout .dex-filters button[aria-pressed='true'] { background: var(--action); color: white; }
+.adventure-shell .layout .section-title > .coins { color: #77551b; }
+.adventure-shell .layout .starter-card { color: white; }
+.adventure-shell .field-panel,
+.adventure-shell .region-weather {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--frame);
+  --muted: var(--subtle-ink);
+}
+.adventure-shell .field-panel .source-credit summary,
+.adventure-shell .weather-credit a {
+  color: var(--action);
+}
+.adventure-shell .game-command {
+  padding: 7px 10px;
+  min-height: 44px;
+  background: #fffaf0;
+  border: 1px solid var(--frame);
+  border-radius: 7px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.adventure-shell .game-command:not(:disabled):hover {
+  background: #e4eedc;
+}
+.adventure-shell .game-command:focus-visible,
+.adventure-shell .region-option:focus-visible {
+  outline: 3px solid #346eaa;
+  outline-offset: 2px;
+}
+.adventure-shell .command-primary,
+.adventure-shell .command-primary:not(:disabled):hover {
+  background: var(--action);
+  color: white;
+}
+.adventure-shell .field-heading {
+  flex-wrap: wrap;
+}
+.adventure-shell .region-stage,
+.adventure-shell .region-arrival .legend-encounter,
+.adventure-shell .region-thumb,
+.adventure-shell .layout .gym-scene {
+  background-image: linear-gradient(#142b1733, #14221940), var(--region-image), var(--region-fallback);
+  background-size: cover;
+  background-position: center;
+  background-color: #34433d;
+}
+.adventure-shell .layout .gym-scene {
+  min-height: 108px;
+  background-image: linear-gradient(90deg, #f8f3e4f0 0%, #f8f3e4d9 42%, #f8f3e47a 100%), var(--region-image), var(--region-fallback);
+}
+.adventure-shell .region-stage {
+  color: #fbf8ed;
+  min-height: clamp(250px, 39vw, 370px);
+  isolation: isolate;
+}
+.adventure-shell .region-stage .combatant {
+  width: min(235px, 40%);
+}
+.adventure-shell .region-stage.field-ready .combatant { width: min(235px, 100%); }
+.adventure-shell .region-stage .combat-name,
+.adventure-shell .region-stage .type-list,
+.adventure-shell .region-stage .health {
+  background: #16251ce8;
+  margin: 0;
+  padding: 3px 8px;
+}
+.adventure-shell .region-stage .combat-name {
+  border-radius: 7px 7px 0 0;
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
+}
+.adventure-shell .region-stage .health { border-radius: 0 0 7px 7px; }
+.adventure-shell .region-stage .combat-art {
+  width: clamp(87px, 17vw, 158px);
+  height: clamp(79px, 15vw, 141px);
+}
+.adventure-shell .region-stage .battle-die {
+  top: 53%;
+}
+.adventure-shell .field-ready .battle-die { position: static; }
+.adventure-shell .region-arrival .legend-encounter { color: #fbf8ed; }
+
+.adventure-shell .combat-dock {
+  margin-top: 12px;
+}
+.adventure-shell .combat-command-panel {
+  min-width: 0;
+  background: #f2ebd7;
+  border: 1px solid var(--frame);
+  border-radius: 9px;
+  padding: 10px;
+}
+.adventure-shell .combat-command-grid,
+.adventure-shell .region-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.adventure-shell .combat-command-grid { margin: 7px 0; }
+.adventure-shell .combat-command-grid small {
+  display: block;
+  font-size: 11px;
+}
+.adventure-shell .key-guide {
+  color: var(--subtle-ink);
+  font-size: 12px;
+}
+.adventure-shell .region-picker {
+  border: 1px solid var(--frame);
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 15px;
+  width: min(710px, calc(100% - 28px));
+  max-height: calc(100dvh - 28px);
+}
+.adventure-shell .region-picker::backdrop { background: #132319b0; }
+.adventure-shell .region-picker-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.adventure-shell .region-grid { padding: 10px 3px 3px; }
+.adventure-shell .region-picker-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(132px, 28%);
+  gap: 12px;
+  align-items: start;
+}
+.adventure-shell .region-weather {
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid var(--frame);
+  border-radius: 8px;
+  background: #fffbef;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.adventure-shell .region-weather .weather-current { flex-wrap: wrap; }
+.adventure-shell .region-weather .weather-time { font-size: 11px; }
+.adventure-shell .region-option {
+  background: #fffbef;
+  color: var(--ink);
+  padding: 5px 5px 8px;
+  border: 1px solid var(--frame);
+  border-radius: 8px;
+  display: grid;
+  gap: 4px;
+  text-align: left;
+  min-width: 0;
+}
+.adventure-shell .region-option[aria-current="location"] { border-color: var(--action); }
+.adventure-shell .region-option span:last-child { font-size: 12px; }
+.adventure-shell .region-option:disabled { opacity: 0.68; }
+.adventure-shell .region-thumb { border-radius: 5px; height: clamp(44px, 12vw, 82px); }
+.adventure-shell .region-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: black;
+  color: white;
+  font-weight: 700;
+  transition: opacity 180ms ease;
+}
+.adventure-shell .region-transition.loading { opacity: 0.72; }
+.adventure-shell .region-transition.reveal { opacity: 0; }
+.adventure-shell .capture-badge {
+  position: absolute;
+  z-index: 2;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 5px 10px;
+  border: 1px solid #dcc47a;
+  border-radius: 8px;
+  background: #fff5d2;
+  color: #623f10;
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.adventure-shell .capture-sparkles { position: absolute; inset: 4px 10px; pointer-events: none; }
+.adventure-shell .capture-sparkles span { opacity: 0; position: absolute; left: 50%; color: #fff190; text-shadow: 0 1px 4px #6a4d13; }
+@media (prefers-reduced-motion: no-preference) {
+  .adventure-shell .capture-sparkles span { animation: capture-twinkle 760ms ease-out both; --burst-x: -40px; }
+  .adventure-shell .capture-sparkles span:nth-child(2) { --burst-x: 0px; animation-delay: 80ms; }
+  .adventure-shell .capture-sparkles span:nth-child(3) { --burst-x: 40px; animation-delay: 140ms; }
+}
+@keyframes capture-twinkle {
+  15% { opacity: 1; }
+  78% { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--burst-x), 29px) rotate(28deg); }
+}
+@media (max-width: 880px) {
+  .adventure-shell .layout-with-log { grid-template-columns: minmax(0, 1fr); }
+  .adventure-shell .battle-feed { height: 155px; }
+}
+@media (max-width: 560px) {
+  .adventure-shell .region-picker-body { grid-template-columns: minmax(0, 1fr); }
+  .adventure-shell .topbar kbd { display: none; }
+  .adventure-shell .field-panel { padding: 11px; }
+  .adventure-shell .region-stage { padding: 8px; }
+  .adventure-shell .region-stage .combat-name { font-size: 12px; }
+}

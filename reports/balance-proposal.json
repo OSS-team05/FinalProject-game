@@ -1,0 +1,4621 @@
+{
+  "status": "approved",
+  "approvedAt": "2026-11-30",
+  "sourceGeneratedAt": "2026-11-30T02:03:45.431Z",
+  "immuneBefore": 26,
+  "immuneAfter": 0,
+  "changes": [
+    {
+      "id": "owlbear",
+      "monster": "아울베어",
+      "before": {
+        "id": "claws",
+        "name": "Claws",
+        "damage": [
+          {
+            "min": 7,
+            "max": 21,
+            "dice": "2d8+5",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 7,
+        "rawMax": 21,
+        "min": 5,
+        "max": 15,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "after": {
+        "id": "claws",
+        "name": "Claws",
+        "damage": [
+          {
+            "min": 7,
+            "max": 21,
+            "dice": "2d8+5",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 7,
+        "rawMax": 21,
+        "min": 7,
+        "max": 15,
+        "maxPp": 3,
+        "unlockLevel": 3
+      }
+    },
+    {
+      "id": "treant",
+      "monster": "트리앤트",
+      "before": {
+        "id": "rock",
+        "name": "Rock",
+        "damage": [
+          {
+            "min": 10,
+            "max": 46,
+            "dice": "4d10+6",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "leaf",
+        "rawMin": 10,
+        "rawMax": 46,
+        "min": 4,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "after": {
+        "id": "rock",
+        "name": "Rock",
+        "damage": [
+          {
+            "min": 10,
+            "max": 46,
+            "dice": "4d10+6",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "leaf",
+        "rawMin": 10,
+        "rawMax": 46,
+        "min": 8,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 3
+      }
+    },
+    {
+      "id": "adult-green-dragon",
+      "monster": "성체 그린 드래곤",
+      "before": {
+        "id": "poison breath",
+        "name": "Poison Breath",
+        "damage": [
+          {
+            "min": 16,
+            "max": 96,
+            "dice": "16d6",
+            "kind": "poison",
+            "name": "Poison"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 16,
+        "rawMax": 96,
+        "min": 4,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "after": {
+        "id": "poison breath",
+        "name": "Poison Breath",
+        "damage": [
+          {
+            "min": 16,
+            "max": 96,
+            "dice": "16d6",
+            "kind": "poison",
+            "name": "Poison"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 16,
+        "rawMax": 96,
+        "min": 7,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      }
+    },
+    {
+      "id": "young-blue-dragon",
+      "monster": "유년 블루 드래곤",
+      "before": {
+        "id": "lightning breath",
+        "name": "Lightning Breath",
+        "damage": [
+          {
+            "min": 10,
+            "max": 100,
+            "dice": "10d10",
+            "kind": "lightning",
+            "name": "Lightning"
+          }
+        ],
+        "type": "lightning",
+        "rawMin": 10,
+        "rawMax": 100,
+        "min": 2,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "after": {
+        "id": "lightning breath",
+        "name": "Lightning Breath",
+        "damage": [
+          {
+            "min": 10,
+            "max": 100,
+            "dice": "10d10",
+            "kind": "lightning",
+            "name": "Lightning"
+          }
+        ],
+        "type": "lightning",
+        "rawMin": 10,
+        "rawMax": 100,
+        "min": 5,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      }
+    },
+    {
+      "id": "iron-golem",
+      "monster": "철 골렘",
+      "before": {
+        "id": "sword",
+        "name": "Sword",
+        "damage": [
+          {
+            "min": 10,
+            "max": 37,
+            "dice": "3d10+7",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 37,
+        "min": 6,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "after": {
+        "id": "sword",
+        "name": "Sword",
+        "damage": [
+          {
+            "min": 10,
+            "max": 37,
+            "dice": "3d10+7",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 37,
+        "min": 8,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      }
+    },
+    {
+      "id": "adult-blue-dragon",
+      "monster": "성체 블루 드래곤",
+      "before": {
+        "id": "lightning breath",
+        "name": "Lightning Breath",
+        "damage": [
+          {
+            "min": 12,
+            "max": 120,
+            "dice": "12d10",
+            "kind": "lightning",
+            "name": "Lightning"
+          }
+        ],
+        "type": "lightning",
+        "rawMin": 12,
+        "rawMax": 120,
+        "min": 2,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "after": {
+        "id": "lightning breath",
+        "name": "Lightning Breath",
+        "damage": [
+          {
+            "min": 12,
+            "max": 120,
+            "dice": "12d10",
+            "kind": "lightning",
+            "name": "Lightning"
+          }
+        ],
+        "type": "lightning",
+        "rawMin": 12,
+        "rawMax": 120,
+        "min": 7,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      }
+    },
+    {
+      "id": "hell-hound",
+      "monster": "헬하운드",
+      "before": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 6,
+            "max": 36,
+            "dice": "6d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 6,
+        "rawMax": 36,
+        "min": 3,
+        "max": 15,
+        "maxPp": 4,
+        "unlockLevel": 3
+      },
+      "after": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 6,
+            "max": 36,
+            "dice": "6d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 6,
+        "rawMax": 36,
+        "min": 5,
+        "max": 15,
+        "maxPp": 4,
+        "unlockLevel": 3
+      }
+    },
+    {
+      "id": "red-dragon-wyrmling",
+      "monster": "레드 드래곤 새끼",
+      "before": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 7,
+            "max": 42,
+            "dice": "7d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 7,
+        "rawMax": 42,
+        "min": 3,
+        "max": 15,
+        "maxPp": 4,
+        "unlockLevel": 3
+      },
+      "after": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 7,
+            "max": 42,
+            "dice": "7d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 7,
+        "rawMax": 42,
+        "min": 6,
+        "max": 15,
+        "maxPp": 4,
+        "unlockLevel": 3
+      }
+    },
+    {
+      "id": "salamander",
+      "monster": "살라맨더",
+      "before": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 6,
+            "max": 16,
+            "dice": "2d6+4",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          },
+          {
+            "min": 2,
+            "max": 12,
+            "dice": "2d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 8,
+        "rawMax": 28,
+        "min": 4,
+        "max": 15,
+        "maxPp": 4,
+        "unlockLevel": 3
+      },
+      "after": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 6,
+            "max": 16,
+            "dice": "2d6+4",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          },
+          {
+            "min": 2,
+            "max": 12,
+            "dice": "2d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 8,
+        "rawMax": 28,
+        "min": 6,
+        "max": 15,
+        "maxPp": 4,
+        "unlockLevel": 3
+      }
+    },
+    {
+      "id": "young-red-dragon",
+      "monster": "유년 레드 드래곤",
+      "before": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 16,
+            "max": 96,
+            "dice": "16d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 16,
+        "rawMax": 96,
+        "min": 3,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "after": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 16,
+            "max": 96,
+            "dice": "16d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 16,
+        "rawMax": 96,
+        "min": 6,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      }
+    },
+    {
+      "id": "adult-red-dragon",
+      "monster": "성체 레드 드래곤",
+      "before": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 18,
+            "max": 108,
+            "dice": "18d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 18,
+        "rawMax": 108,
+        "min": 4,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "after": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 18,
+            "max": 108,
+            "dice": "18d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 18,
+        "rawMax": 108,
+        "min": 8,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      }
+    },
+    {
+      "id": "ancient-red-dragon",
+      "monster": "고대 레드 드래곤",
+      "before": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 26,
+            "max": 156,
+            "dice": "26d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 26,
+        "rawMax": 156,
+        "min": 4,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "after": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 26,
+            "max": 156,
+            "dice": "26d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 26,
+        "rawMax": 156,
+        "min": 9,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      }
+    },
+    {
+      "id": "steam-mephit",
+      "monster": "증기 메피트",
+      "before": {
+        "id": "steam breath",
+        "name": "Steam Breath",
+        "damage": [
+          {
+            "min": 1,
+            "max": 8,
+            "dice": "1d8",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 1,
+        "rawMax": 8,
+        "min": 1,
+        "max": 8,
+        "maxPp": 9,
+        "unlockLevel": 3
+      },
+      "after": {
+        "id": "steam breath",
+        "name": "Steam Breath",
+        "damage": [
+          {
+            "min": 1,
+            "max": 8,
+            "dice": "1d8",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 1,
+        "rawMax": 8,
+        "min": 3,
+        "max": 8,
+        "maxPp": 9,
+        "unlockLevel": 3
+      }
+    },
+    {
+      "id": "dragon-turtle",
+      "monster": "드래곤 터틀",
+      "before": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 10,
+            "max": 43,
+            "dice": "3d12+7",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 43,
+        "min": 5,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "after": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 10,
+            "max": 43,
+            "dice": "3d12+7",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 43,
+        "min": 10,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      }
+    },
+    {
+      "id": "dragon-turtle",
+      "monster": "드래곤 터틀",
+      "before": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 10,
+            "max": 43,
+            "dice": "3d12+7",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 43,
+        "min": 6,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "after": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 10,
+            "max": 43,
+            "dice": "3d12+7",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 43,
+        "min": 10,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      }
+    },
+    {
+      "id": "kraken",
+      "monster": "크라켄",
+      "before": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 13,
+            "max": 34,
+            "dice": "3d8+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 13,
+        "rawMax": 34,
+        "min": 10,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "after": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 13,
+            "max": 34,
+            "dice": "3d8+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 13,
+        "rawMax": 34,
+        "min": 13,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      }
+    },
+    {
+      "id": "white-dragon-wyrmling",
+      "monster": "화이트 드래곤 새끼",
+      "before": {
+        "id": "cold breath",
+        "name": "Cold Breath",
+        "damage": [
+          {
+            "min": 5,
+            "max": 40,
+            "dice": "5d8",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 5,
+        "rawMax": 40,
+        "min": 2,
+        "max": 15,
+        "maxPp": 5,
+        "unlockLevel": 3
+      },
+      "after": {
+        "id": "cold breath",
+        "name": "Cold Breath",
+        "damage": [
+          {
+            "min": 5,
+            "max": 40,
+            "dice": "5d8",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 5,
+        "rawMax": 40,
+        "min": 5,
+        "max": 15,
+        "maxPp": 5,
+        "unlockLevel": 3
+      }
+    },
+    {
+      "id": "young-white-dragon",
+      "monster": "유년 화이트 드래곤",
+      "before": {
+        "id": "cold breath",
+        "name": "Cold Breath",
+        "damage": [
+          {
+            "min": 10,
+            "max": 80,
+            "dice": "10d8",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 10,
+        "rawMax": 80,
+        "min": 2,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "after": {
+        "id": "cold breath",
+        "name": "Cold Breath",
+        "damage": [
+          {
+            "min": 10,
+            "max": 80,
+            "dice": "10d8",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 10,
+        "rawMax": 80,
+        "min": 5,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      }
+    },
+    {
+      "id": "adult-white-dragon",
+      "monster": "성체 화이트 드래곤",
+      "before": {
+        "id": "cold breath",
+        "name": "Cold Breath",
+        "damage": [
+          {
+            "min": 12,
+            "max": 96,
+            "dice": "12d8",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 12,
+        "rawMax": 96,
+        "min": 3,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "after": {
+        "id": "cold breath",
+        "name": "Cold Breath",
+        "damage": [
+          {
+            "min": 12,
+            "max": 96,
+            "dice": "12d8",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 12,
+        "rawMax": 96,
+        "min": 7,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      }
+    },
+    {
+      "id": "chimera",
+      "monster": "키메라",
+      "before": {
+        "id": "horns",
+        "name": "Horns",
+        "damage": [
+          {
+            "min": 5,
+            "max": 16,
+            "dice": "1d12+4",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 5,
+        "rawMax": 16,
+        "min": 5,
+        "max": 16,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "after": {
+        "id": "horns",
+        "name": "Horns",
+        "damage": [
+          {
+            "min": 5,
+            "max": 16,
+            "dice": "1d12+4",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 5,
+        "rawMax": 16,
+        "min": 8,
+        "max": 16,
+        "maxPp": 3,
+        "unlockLevel": 5
+      }
+    },
+    {
+      "id": "young-black-dragon",
+      "monster": "유년 블랙 드래곤",
+      "before": {
+        "id": "acid breath",
+        "name": "Acid Breath",
+        "damage": [
+          {
+            "min": 11,
+            "max": 88,
+            "dice": "11d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 11,
+        "rawMax": 88,
+        "min": 2,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "after": {
+        "id": "acid breath",
+        "name": "Acid Breath",
+        "damage": [
+          {
+            "min": 11,
+            "max": 88,
+            "dice": "11d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 11,
+        "rawMax": 88,
+        "min": 5,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      }
+    },
+    {
+      "id": "adult-black-dragon",
+      "monster": "성체 블랙 드래곤",
+      "before": {
+        "id": "acid breath",
+        "name": "Acid Breath",
+        "damage": [
+          {
+            "min": 12,
+            "max": 96,
+            "dice": "12d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 12,
+        "rawMax": 96,
+        "min": 3,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "after": {
+        "id": "acid breath",
+        "name": "Acid Breath",
+        "damage": [
+          {
+            "min": 12,
+            "max": 96,
+            "dice": "12d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 12,
+        "rawMax": 96,
+        "min": 7,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      }
+    },
+    {
+      "id": "ancient-black-dragon",
+      "monster": "고대 블랙 드래곤",
+      "before": {
+        "id": "acid breath",
+        "name": "Acid Breath",
+        "damage": [
+          {
+            "min": 15,
+            "max": 120,
+            "dice": "15d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 15,
+        "rawMax": 120,
+        "min": 3,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "after": {
+        "id": "acid breath",
+        "name": "Acid Breath",
+        "damage": [
+          {
+            "min": 15,
+            "max": 120,
+            "dice": "15d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 15,
+        "rawMax": 120,
+        "min": 8,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      }
+    },
+    {
+      "id": "ancient-gold-dragon",
+      "monster": "고대 골드 드래곤",
+      "before": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 12,
+            "max": 30,
+            "dice": "2d10+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 12,
+        "rawMax": 30,
+        "min": 10,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "after": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 12,
+            "max": 30,
+            "dice": "2d10+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 12,
+        "rawMax": 30,
+        "min": 13,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      }
+    },
+    {
+      "id": "tarrasque",
+      "monster": "타라스크",
+      "before": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 14,
+            "max": 42,
+            "dice": "4d8+10",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 42,
+        "min": 9,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "after": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 14,
+            "max": 42,
+            "dice": "4d8+10",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 42,
+        "min": 12,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 3
+      }
+    },
+    {
+      "id": "tarrasque",
+      "monster": "타라스크",
+      "before": {
+        "id": "horns",
+        "name": "Horns",
+        "damage": [
+          {
+            "min": 14,
+            "max": 50,
+            "dice": "4d10+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 50,
+        "min": 7,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "after": {
+        "id": "horns",
+        "name": "Horns",
+        "damage": [
+          {
+            "min": 14,
+            "max": 50,
+            "dice": "4d10+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 50,
+        "min": 12,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      }
+    },
+    {
+      "id": "tarrasque",
+      "monster": "타라스크",
+      "before": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 14,
+            "max": 58,
+            "dice": "4d12+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 58,
+        "min": 6,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "after": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 14,
+            "max": 58,
+            "dice": "4d12+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 58,
+        "min": 12,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "monster": "아울베어",
+      "earlier": {
+        "id": "beak",
+        "name": "Beak",
+        "damage": [
+          {
+            "min": 6,
+            "max": 15,
+            "dice": "1d10+5",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 6,
+        "rawMax": 15,
+        "min": 6,
+        "max": 15,
+        "maxPp": 5,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "claws",
+        "name": "Claws",
+        "damage": [
+          {
+            "min": 7,
+            "max": 21,
+            "dice": "2d8+5",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 7,
+        "rawMax": 21,
+        "min": 5,
+        "max": 15,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "트리앤트",
+      "earlier": {
+        "id": "slam",
+        "name": "Slam",
+        "damage": [
+          {
+            "min": 9,
+            "max": 24,
+            "dice": "3d6+6",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "leaf",
+        "rawMin": 9,
+        "rawMax": 24,
+        "min": 7,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "rock",
+        "name": "Rock",
+        "damage": [
+          {
+            "min": 10,
+            "max": 46,
+            "dice": "4d10+6",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "leaf",
+        "rawMin": 10,
+        "rawMax": 46,
+        "min": 4,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "성체 그린 드래곤",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 8,
+            "max": 22,
+            "dice": "2d8+6",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 8,
+        "rawMax": 22,
+        "min": 8,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 8,
+            "max": 26,
+            "dice": "2d10+6",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 2,
+            "max": 12,
+            "dice": "2d6",
+            "kind": "poison",
+            "name": "Poison"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 10,
+        "rawMax": 38,
+        "min": 6,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "성체 그린 드래곤",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 8,
+            "max": 22,
+            "dice": "2d8+6",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 8,
+        "rawMax": 22,
+        "min": 8,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "poison breath",
+        "name": "Poison Breath",
+        "damage": [
+          {
+            "min": 16,
+            "max": 96,
+            "dice": "16d6",
+            "kind": "poison",
+            "name": "Poison"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 16,
+        "rawMax": 96,
+        "min": 4,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "성체 그린 드래곤",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 8,
+            "max": 26,
+            "dice": "2d10+6",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 2,
+            "max": 12,
+            "dice": "2d6",
+            "kind": "poison",
+            "name": "Poison"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 10,
+        "rawMax": 38,
+        "min": 6,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "later": {
+        "id": "poison breath",
+        "name": "Poison Breath",
+        "damage": [
+          {
+            "min": 16,
+            "max": 96,
+            "dice": "16d6",
+            "kind": "poison",
+            "name": "Poison"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 16,
+        "rawMax": 96,
+        "min": 4,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "유년 블루 드래곤",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 7,
+            "max": 17,
+            "dice": "2d6+5",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 7,
+        "rawMax": 17,
+        "min": 7,
+        "max": 17,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 7,
+            "max": 25,
+            "dice": "2d10+5",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 1,
+            "max": 10,
+            "dice": "1d10",
+            "kind": "lightning",
+            "name": "Lightning"
+          }
+        ],
+        "type": "lightning",
+        "rawMin": 8,
+        "rawMax": 35,
+        "min": 4,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "유년 블루 드래곤",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 7,
+            "max": 17,
+            "dice": "2d6+5",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 7,
+        "rawMax": 17,
+        "min": 7,
+        "max": 17,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "lightning breath",
+        "name": "Lightning Breath",
+        "damage": [
+          {
+            "min": 10,
+            "max": 100,
+            "dice": "10d10",
+            "kind": "lightning",
+            "name": "Lightning"
+          }
+        ],
+        "type": "lightning",
+        "rawMin": 10,
+        "rawMax": 100,
+        "min": 2,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "유년 블루 드래곤",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 7,
+            "max": 25,
+            "dice": "2d10+5",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 1,
+            "max": 10,
+            "dice": "1d10",
+            "kind": "lightning",
+            "name": "Lightning"
+          }
+        ],
+        "type": "lightning",
+        "rawMin": 8,
+        "rawMax": 35,
+        "min": 4,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "lightning breath",
+        "name": "Lightning Breath",
+        "damage": [
+          {
+            "min": 10,
+            "max": 100,
+            "dice": "10d10",
+            "kind": "lightning",
+            "name": "Lightning"
+          }
+        ],
+        "type": "lightning",
+        "rawMin": 10,
+        "rawMax": 100,
+        "min": 2,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "철 골렘",
+      "earlier": {
+        "id": "slam",
+        "name": "Slam",
+        "damage": [
+          {
+            "min": 10,
+            "max": 31,
+            "dice": "3d8+7",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 31,
+        "min": 7,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "sword",
+        "name": "Sword",
+        "damage": [
+          {
+            "min": 10,
+            "max": 37,
+            "dice": "3d10+7",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 37,
+        "min": 6,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "철 골렘",
+      "earlier": {
+        "id": "slam",
+        "name": "Slam",
+        "damage": [
+          {
+            "min": 10,
+            "max": 31,
+            "dice": "3d8+7",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 31,
+        "min": 7,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "poison breath",
+        "name": "Poison Breath",
+        "damage": [
+          {
+            "min": 10,
+            "max": 80,
+            "dice": "10d8",
+            "kind": "poison",
+            "name": "Poison"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 10,
+        "rawMax": 80,
+        "min": 3,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "철 골렘",
+      "earlier": {
+        "id": "sword",
+        "name": "Sword",
+        "damage": [
+          {
+            "min": 10,
+            "max": 37,
+            "dice": "3d10+7",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 37,
+        "min": 6,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "poison breath",
+        "name": "Poison Breath",
+        "damage": [
+          {
+            "min": 10,
+            "max": 80,
+            "dice": "10d8",
+            "kind": "poison",
+            "name": "Poison"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 10,
+        "rawMax": 80,
+        "min": 3,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "성체 블루 드래곤",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 9,
+            "max": 23,
+            "dice": "2d8+7",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 9,
+        "rawMax": 23,
+        "min": 9,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 9,
+            "max": 27,
+            "dice": "2d10+7",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 1,
+            "max": 10,
+            "dice": "1d10",
+            "kind": "lightning",
+            "name": "Lightning"
+          }
+        ],
+        "type": "lightning",
+        "rawMin": 10,
+        "rawMax": 37,
+        "min": 6,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "성체 블루 드래곤",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 9,
+            "max": 19,
+            "dice": "2d6+7",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 9,
+        "rawMax": 19,
+        "min": 9,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "lightning breath",
+        "name": "Lightning Breath",
+        "damage": [
+          {
+            "min": 12,
+            "max": 120,
+            "dice": "12d10",
+            "kind": "lightning",
+            "name": "Lightning"
+          }
+        ],
+        "type": "lightning",
+        "rawMin": 12,
+        "rawMax": 120,
+        "min": 2,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "성체 블루 드래곤",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 9,
+            "max": 23,
+            "dice": "2d8+7",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 9,
+        "rawMax": 23,
+        "min": 9,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "lightning breath",
+        "name": "Lightning Breath",
+        "damage": [
+          {
+            "min": 12,
+            "max": 120,
+            "dice": "12d10",
+            "kind": "lightning",
+            "name": "Lightning"
+          }
+        ],
+        "type": "lightning",
+        "rawMin": 12,
+        "rawMax": 120,
+        "min": 2,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "성체 블루 드래곤",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 9,
+            "max": 27,
+            "dice": "2d10+7",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 1,
+            "max": 10,
+            "dice": "1d10",
+            "kind": "lightning",
+            "name": "Lightning"
+          }
+        ],
+        "type": "lightning",
+        "rawMin": 10,
+        "rawMax": 37,
+        "min": 6,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "later": {
+        "id": "lightning breath",
+        "name": "Lightning Breath",
+        "damage": [
+          {
+            "min": 12,
+            "max": 120,
+            "dice": "12d10",
+            "kind": "lightning",
+            "name": "Lightning"
+          }
+        ],
+        "type": "lightning",
+        "rawMin": 12,
+        "rawMax": 120,
+        "min": 2,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "헬하운드",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 4,
+            "max": 11,
+            "dice": "1d8+3",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 2,
+            "max": 12,
+            "dice": "2d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 6,
+        "rawMax": 23,
+        "min": 4,
+        "max": 15,
+        "maxPp": 6,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 6,
+            "max": 36,
+            "dice": "6d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 6,
+        "rawMax": 36,
+        "min": 3,
+        "max": 15,
+        "maxPp": 4,
+        "unlockLevel": 3
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "레드 드래곤 새끼",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 5,
+            "max": 14,
+            "dice": "1d10+4",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 1,
+            "max": 6,
+            "dice": "1d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 6,
+        "rawMax": 20,
+        "min": 5,
+        "max": 15,
+        "maxPp": 5,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 7,
+            "max": 42,
+            "dice": "7d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 7,
+        "rawMax": 42,
+        "min": 3,
+        "max": 15,
+        "maxPp": 4,
+        "unlockLevel": 3
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "살라맨더",
+      "earlier": {
+        "id": "spear",
+        "name": "Spear",
+        "damage": [
+          {
+            "min": 6,
+            "max": 16,
+            "dice": "2d6+4",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 1,
+            "max": 6,
+            "dice": "1d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 7,
+        "rawMax": 22,
+        "min": 5,
+        "max": 15,
+        "maxPp": 5,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 6,
+            "max": 16,
+            "dice": "2d6+4",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          },
+          {
+            "min": 2,
+            "max": 12,
+            "dice": "2d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 8,
+        "rawMax": 28,
+        "min": 4,
+        "max": 15,
+        "maxPp": 4,
+        "unlockLevel": 3
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "유년 레드 드래곤",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 8,
+            "max": 18,
+            "dice": "2d6+6",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 8,
+        "rawMax": 18,
+        "min": 8,
+        "max": 18,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 8,
+            "max": 26,
+            "dice": "2d10+6",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 1,
+            "max": 6,
+            "dice": "1d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 9,
+        "rawMax": 32,
+        "min": 5,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "유년 레드 드래곤",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 8,
+            "max": 18,
+            "dice": "2d6+6",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 8,
+        "rawMax": 18,
+        "min": 8,
+        "max": 18,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 16,
+            "max": 96,
+            "dice": "16d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 16,
+        "rawMax": 96,
+        "min": 3,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "유년 레드 드래곤",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 8,
+            "max": 26,
+            "dice": "2d10+6",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 1,
+            "max": 6,
+            "dice": "1d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 9,
+        "rawMax": 32,
+        "min": 5,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 16,
+            "max": 96,
+            "dice": "16d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 16,
+        "rawMax": 96,
+        "min": 3,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "성체 레드 드래곤",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 10,
+            "max": 20,
+            "dice": "2d6+8",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 20,
+        "min": 10,
+        "max": 20,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 10,
+            "max": 28,
+            "dice": "2d10+8",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 2,
+            "max": 12,
+            "dice": "2d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 12,
+        "rawMax": 40,
+        "min": 7,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "성체 레드 드래곤",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 10,
+            "max": 24,
+            "dice": "2d8+8",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 24,
+        "min": 9,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 10,
+            "max": 28,
+            "dice": "2d10+8",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 2,
+            "max": 12,
+            "dice": "2d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 12,
+        "rawMax": 40,
+        "min": 7,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "성체 레드 드래곤",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 10,
+            "max": 20,
+            "dice": "2d6+8",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 20,
+        "min": 10,
+        "max": 20,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 18,
+            "max": 108,
+            "dice": "18d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 18,
+        "rawMax": 108,
+        "min": 4,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "성체 레드 드래곤",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 10,
+            "max": 24,
+            "dice": "2d8+8",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 24,
+        "min": 9,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 18,
+            "max": 108,
+            "dice": "18d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 18,
+        "rawMax": 108,
+        "min": 4,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "성체 레드 드래곤",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 10,
+            "max": 28,
+            "dice": "2d10+8",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 2,
+            "max": 12,
+            "dice": "2d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 12,
+        "rawMax": 40,
+        "min": 7,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "later": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 18,
+            "max": 108,
+            "dice": "18d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 18,
+        "rawMax": 108,
+        "min": 4,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "고대 레드 드래곤",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 12,
+            "max": 26,
+            "dice": "2d8+10",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 12,
+        "rawMax": 26,
+        "min": 12,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 12,
+            "max": 30,
+            "dice": "2d10+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 4,
+            "max": 24,
+            "dice": "4d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 16,
+        "rawMax": 54,
+        "min": 8,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "고대 레드 드래곤",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 12,
+            "max": 22,
+            "dice": "2d6+10",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 12,
+        "rawMax": 22,
+        "min": 12,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 26,
+            "max": 156,
+            "dice": "26d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 26,
+        "rawMax": 156,
+        "min": 4,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "고대 레드 드래곤",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 12,
+            "max": 26,
+            "dice": "2d8+10",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 12,
+        "rawMax": 26,
+        "min": 12,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 26,
+            "max": 156,
+            "dice": "26d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 26,
+        "rawMax": 156,
+        "min": 4,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "고대 레드 드래곤",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 12,
+            "max": 30,
+            "dice": "2d10+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 4,
+            "max": 24,
+            "dice": "4d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 16,
+        "rawMax": 54,
+        "min": 8,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "later": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 26,
+            "max": 156,
+            "dice": "26d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 26,
+        "rawMax": 156,
+        "min": 4,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "증기 메피트",
+      "earlier": {
+        "id": "claws",
+        "name": "Claws",
+        "damage": [
+          {
+            "min": 1,
+            "max": 4,
+            "dice": "1d4",
+            "kind": "slashing",
+            "name": "Slashing"
+          },
+          {
+            "min": 1,
+            "max": 4,
+            "dice": "1d4",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 2,
+        "rawMax": 8,
+        "min": 2,
+        "max": 8,
+        "maxPp": 10,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "steam breath",
+        "name": "Steam Breath",
+        "damage": [
+          {
+            "min": 1,
+            "max": 8,
+            "dice": "1d8",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 1,
+        "rawMax": 8,
+        "min": 1,
+        "max": 8,
+        "maxPp": 9,
+        "unlockLevel": 3
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "아볼레스",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 8,
+            "max": 23,
+            "dice": "3d6+5",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 8,
+        "rawMax": 23,
+        "min": 7,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "tentacle",
+        "name": "Tentacle",
+        "damage": [
+          {
+            "min": 7,
+            "max": 17,
+            "dice": "2d6+5",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          },
+          {
+            "min": 1,
+            "max": 12,
+            "dice": "1d12",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 8,
+        "rawMax": 29,
+        "min": 5,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "드래곤 터틀",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 9,
+            "max": 23,
+            "dice": "2d8+7",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 9,
+        "rawMax": 23,
+        "min": 9,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 10,
+            "max": 43,
+            "dice": "3d12+7",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 43,
+        "min": 5,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "드래곤 터틀",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 9,
+            "max": 23,
+            "dice": "2d8+7",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 9,
+        "rawMax": 23,
+        "min": 9,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 10,
+            "max": 43,
+            "dice": "3d12+7",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 43,
+        "min": 6,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "드래곤 터틀",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 9,
+            "max": 23,
+            "dice": "2d8+7",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 9,
+        "rawMax": 23,
+        "min": 9,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "steam breath",
+        "name": "Steam Breath",
+        "damage": [
+          {
+            "min": 15,
+            "max": 90,
+            "dice": "15d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 15,
+        "rawMax": 90,
+        "min": 4,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "드래곤 터틀",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 10,
+            "max": 43,
+            "dice": "3d12+7",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 43,
+        "min": 5,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "steam breath",
+        "name": "Steam Breath",
+        "damage": [
+          {
+            "min": 15,
+            "max": 90,
+            "dice": "15d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 15,
+        "rawMax": 90,
+        "min": 4,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "드래곤 터틀",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 10,
+            "max": 43,
+            "dice": "3d12+7",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 43,
+        "min": 6,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "later": {
+        "id": "steam breath",
+        "name": "Steam Breath",
+        "damage": [
+          {
+            "min": 15,
+            "max": 90,
+            "dice": "15d6",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 15,
+        "rawMax": 90,
+        "min": 4,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "크라켄",
+      "earlier": {
+        "id": "tentacle",
+        "name": "Tentacle",
+        "damage": [
+          {
+            "min": 13,
+            "max": 28,
+            "dice": "3d6+10",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 13,
+        "rawMax": 28,
+        "min": 12,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "ink cloud (costs 3 actions)",
+        "name": "Ink Cloud (Costs 3 Actions)",
+        "damage": [
+          {
+            "min": 3,
+            "max": 30,
+            "dice": "3d10",
+            "kind": "poison",
+            "name": "Poison"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 3,
+        "rawMax": 30,
+        "min": 3,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "크라켄",
+      "earlier": {
+        "id": "tentacle",
+        "name": "Tentacle",
+        "damage": [
+          {
+            "min": 13,
+            "max": 28,
+            "dice": "3d6+10",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 13,
+        "rawMax": 28,
+        "min": 12,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 13,
+            "max": 34,
+            "dice": "3d8+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 13,
+        "rawMax": 34,
+        "min": 10,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "크라켄",
+      "earlier": {
+        "id": "tentacle",
+        "name": "Tentacle",
+        "damage": [
+          {
+            "min": 13,
+            "max": 28,
+            "dice": "3d6+10",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 13,
+        "rawMax": 28,
+        "min": 12,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "lightning storm",
+        "name": "Lightning Storm",
+        "damage": [
+          {
+            "min": 4,
+            "max": 40,
+            "dice": "4d10",
+            "kind": "lightning",
+            "name": "Lightning"
+          }
+        ],
+        "type": "lightning",
+        "rawMin": 4,
+        "rawMax": 40,
+        "min": 4,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "크라켄",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 13,
+            "max": 34,
+            "dice": "3d8+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 13,
+        "rawMax": 34,
+        "min": 10,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "later": {
+        "id": "lightning storm",
+        "name": "Lightning Storm",
+        "damage": [
+          {
+            "min": 4,
+            "max": 40,
+            "dice": "4d10",
+            "kind": "lightning",
+            "name": "Lightning"
+          }
+        ],
+        "type": "lightning",
+        "rawMin": 4,
+        "rawMax": 40,
+        "min": 4,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "화이트 드래곤 새끼",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 3,
+            "max": 12,
+            "dice": "1d10+2",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 1,
+            "max": 4,
+            "dice": "1d4",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 4,
+        "rawMax": 16,
+        "min": 4,
+        "max": 15,
+        "maxPp": 6,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "cold breath",
+        "name": "Cold Breath",
+        "damage": [
+          {
+            "min": 5,
+            "max": 40,
+            "dice": "5d8",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 5,
+        "rawMax": 40,
+        "min": 2,
+        "max": 15,
+        "maxPp": 5,
+        "unlockLevel": 3
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "겨울 늑대",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 6,
+            "max": 16,
+            "dice": "2d6+4",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 6,
+        "rawMax": 16,
+        "min": 6,
+        "max": 15,
+        "maxPp": 5,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "cold breath",
+        "name": "Cold Breath",
+        "damage": [
+          {
+            "min": 4,
+            "max": 32,
+            "dice": "4d8",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 4,
+        "rawMax": 32,
+        "min": 2,
+        "max": 15,
+        "maxPp": 5,
+        "unlockLevel": 3
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "유년 화이트 드래곤",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 6,
+            "max": 16,
+            "dice": "2d6+4",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 6,
+        "rawMax": 16,
+        "min": 6,
+        "max": 16,
+        "maxPp": 4,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "cold breath",
+        "name": "Cold Breath",
+        "damage": [
+          {
+            "min": 10,
+            "max": 80,
+            "dice": "10d8",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 10,
+        "rawMax": 80,
+        "min": 2,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "유년 화이트 드래곤",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 6,
+            "max": 24,
+            "dice": "2d10+4",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 1,
+            "max": 8,
+            "dice": "1d8",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 7,
+        "rawMax": 32,
+        "min": 4,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "cold breath",
+        "name": "Cold Breath",
+        "damage": [
+          {
+            "min": 10,
+            "max": 80,
+            "dice": "10d8",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 10,
+        "rawMax": 80,
+        "min": 2,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "성체 화이트 드래곤",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 8,
+            "max": 22,
+            "dice": "2d8+6",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 8,
+        "rawMax": 22,
+        "min": 8,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 8,
+            "max": 26,
+            "dice": "2d10+6",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 1,
+            "max": 8,
+            "dice": "1d8",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 9,
+        "rawMax": 34,
+        "min": 6,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "성체 화이트 드래곤",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 8,
+            "max": 18,
+            "dice": "2d6+6",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 8,
+        "rawMax": 18,
+        "min": 8,
+        "max": 18,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "cold breath",
+        "name": "Cold Breath",
+        "damage": [
+          {
+            "min": 12,
+            "max": 96,
+            "dice": "12d8",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 12,
+        "rawMax": 96,
+        "min": 3,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "성체 화이트 드래곤",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 8,
+            "max": 22,
+            "dice": "2d8+6",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 8,
+        "rawMax": 22,
+        "min": 8,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "cold breath",
+        "name": "Cold Breath",
+        "damage": [
+          {
+            "min": 12,
+            "max": 96,
+            "dice": "12d8",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 12,
+        "rawMax": 96,
+        "min": 3,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "성체 화이트 드래곤",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 8,
+            "max": 26,
+            "dice": "2d10+6",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 1,
+            "max": 8,
+            "dice": "1d8",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 9,
+        "rawMax": 34,
+        "min": 6,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "later": {
+        "id": "cold breath",
+        "name": "Cold Breath",
+        "damage": [
+          {
+            "min": 12,
+            "max": 96,
+            "dice": "12d8",
+            "kind": "cold",
+            "name": "Cold"
+          }
+        ],
+        "type": "ice",
+        "rawMin": 12,
+        "rawMax": 96,
+        "min": 3,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "키메라",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 6,
+            "max": 16,
+            "dice": "2d6+4",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 6,
+        "rawMax": 16,
+        "min": 6,
+        "max": 16,
+        "maxPp": 4,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "horns",
+        "name": "Horns",
+        "damage": [
+          {
+            "min": 5,
+            "max": 16,
+            "dice": "1d12+4",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 5,
+        "rawMax": 16,
+        "min": 5,
+        "max": 16,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "키메라",
+      "earlier": {
+        "id": "claws",
+        "name": "Claws",
+        "damage": [
+          {
+            "min": 6,
+            "max": 16,
+            "dice": "2d6+4",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 6,
+        "rawMax": 16,
+        "min": 7,
+        "max": 16,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "horns",
+        "name": "Horns",
+        "damage": [
+          {
+            "min": 5,
+            "max": 16,
+            "dice": "1d12+4",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 5,
+        "rawMax": 16,
+        "min": 5,
+        "max": 16,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "키메라",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 6,
+            "max": 16,
+            "dice": "2d6+4",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 6,
+        "rawMax": 16,
+        "min": 6,
+        "max": 16,
+        "maxPp": 4,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 7,
+            "max": 56,
+            "dice": "7d8",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 7,
+        "rawMax": 56,
+        "min": 2,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "키메라",
+      "earlier": {
+        "id": "claws",
+        "name": "Claws",
+        "damage": [
+          {
+            "min": 6,
+            "max": 16,
+            "dice": "2d6+4",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 6,
+        "rawMax": 16,
+        "min": 7,
+        "max": 16,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 7,
+            "max": 56,
+            "dice": "7d8",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 7,
+        "rawMax": 56,
+        "min": 2,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "유년 블랙 드래곤",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 6,
+            "max": 16,
+            "dice": "2d6+4",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 6,
+        "rawMax": 16,
+        "min": 6,
+        "max": 16,
+        "maxPp": 4,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "acid breath",
+        "name": "Acid Breath",
+        "damage": [
+          {
+            "min": 11,
+            "max": 88,
+            "dice": "11d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 11,
+        "rawMax": 88,
+        "min": 2,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "유년 블랙 드래곤",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 6,
+            "max": 24,
+            "dice": "2d10+4",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 1,
+            "max": 8,
+            "dice": "1d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 7,
+        "rawMax": 32,
+        "min": 4,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "acid breath",
+        "name": "Acid Breath",
+        "damage": [
+          {
+            "min": 11,
+            "max": 88,
+            "dice": "11d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 11,
+        "rawMax": 88,
+        "min": 2,
+        "max": 19,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "성체 블랙 드래곤",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 8,
+            "max": 22,
+            "dice": "2d8+6",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 8,
+        "rawMax": 22,
+        "min": 8,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 8,
+            "max": 26,
+            "dice": "2d10+6",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 1,
+            "max": 8,
+            "dice": "1d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 9,
+        "rawMax": 34,
+        "min": 6,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "성체 블랙 드래곤",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 8,
+            "max": 18,
+            "dice": "2d6+6",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 8,
+        "rawMax": 18,
+        "min": 8,
+        "max": 18,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "acid breath",
+        "name": "Acid Breath",
+        "damage": [
+          {
+            "min": 12,
+            "max": 96,
+            "dice": "12d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 12,
+        "rawMax": 96,
+        "min": 3,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "성체 블랙 드래곤",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 8,
+            "max": 22,
+            "dice": "2d8+6",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 8,
+        "rawMax": 22,
+        "min": 8,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "acid breath",
+        "name": "Acid Breath",
+        "damage": [
+          {
+            "min": 12,
+            "max": 96,
+            "dice": "12d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 12,
+        "rawMax": 96,
+        "min": 3,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "성체 블랙 드래곤",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 8,
+            "max": 26,
+            "dice": "2d10+6",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 1,
+            "max": 8,
+            "dice": "1d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 9,
+        "rawMax": 34,
+        "min": 6,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "later": {
+        "id": "acid breath",
+        "name": "Acid Breath",
+        "damage": [
+          {
+            "min": 12,
+            "max": 96,
+            "dice": "12d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 12,
+        "rawMax": 96,
+        "min": 3,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "고대 블랙 드래곤",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 10,
+            "max": 24,
+            "dice": "2d8+8",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 24,
+        "min": 10,
+        "max": 24,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 10,
+            "max": 28,
+            "dice": "2d10+8",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 2,
+            "max": 16,
+            "dice": "2d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 12,
+        "rawMax": 44,
+        "min": 7,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "고대 블랙 드래곤",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 10,
+            "max": 20,
+            "dice": "2d6+8",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 20,
+        "min": 10,
+        "max": 20,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "acid breath",
+        "name": "Acid Breath",
+        "damage": [
+          {
+            "min": 15,
+            "max": 120,
+            "dice": "15d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 15,
+        "rawMax": 120,
+        "min": 3,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "고대 블랙 드래곤",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 10,
+            "max": 24,
+            "dice": "2d8+8",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 10,
+        "rawMax": 24,
+        "min": 10,
+        "max": 24,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "acid breath",
+        "name": "Acid Breath",
+        "damage": [
+          {
+            "min": 15,
+            "max": 120,
+            "dice": "15d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 15,
+        "rawMax": 120,
+        "min": 3,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "고대 블랙 드래곤",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 10,
+            "max": 28,
+            "dice": "2d10+8",
+            "kind": "piercing",
+            "name": "Piercing"
+          },
+          {
+            "min": 2,
+            "max": 16,
+            "dice": "2d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 12,
+        "rawMax": 44,
+        "min": 7,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "later": {
+        "id": "acid breath",
+        "name": "Acid Breath",
+        "damage": [
+          {
+            "min": 15,
+            "max": 120,
+            "dice": "15d8",
+            "kind": "acid",
+            "name": "Acid"
+          }
+        ],
+        "type": "poison",
+        "rawMin": 15,
+        "rawMax": 120,
+        "min": 3,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "고대 골드 드래곤",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 12,
+            "max": 26,
+            "dice": "2d8+10",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 12,
+        "rawMax": 26,
+        "min": 12,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 12,
+            "max": 30,
+            "dice": "2d10+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 12,
+        "rawMax": 30,
+        "min": 10,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "고대 골드 드래곤",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 12,
+            "max": 22,
+            "dice": "2d6+10",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 12,
+        "rawMax": 22,
+        "min": 12,
+        "max": 22,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 13,
+            "max": 130,
+            "dice": "13d10",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 13,
+        "rawMax": 130,
+        "min": 3,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "고대 골드 드래곤",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 12,
+            "max": 26,
+            "dice": "2d8+10",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 12,
+        "rawMax": 26,
+        "min": 12,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 13,
+            "max": 130,
+            "dice": "13d10",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 13,
+        "rawMax": 130,
+        "min": 3,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "고대 골드 드래곤",
+      "earlier": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 12,
+            "max": 30,
+            "dice": "2d10+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 12,
+        "rawMax": 30,
+        "min": 10,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "later": {
+        "id": "fire breath",
+        "name": "Fire Breath",
+        "damage": [
+          {
+            "min": 13,
+            "max": 130,
+            "dice": "13d10",
+            "kind": "fire",
+            "name": "Fire"
+          }
+        ],
+        "type": "fire",
+        "rawMin": 13,
+        "rawMax": 130,
+        "min": 3,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "타입이 달라 유지 제안"
+    },
+    {
+      "monster": "타라스크",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 14,
+            "max": 34,
+            "dice": "4d6+10",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 34,
+        "min": 11,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 14,
+            "max": 42,
+            "dice": "4d8+10",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 42,
+        "min": 9,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "타라스크",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 14,
+            "max": 34,
+            "dice": "4d6+10",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 34,
+        "min": 11,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "horns",
+        "name": "Horns",
+        "damage": [
+          {
+            "min": 14,
+            "max": 50,
+            "dice": "4d10+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 50,
+        "min": 7,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "타라스크",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 14,
+            "max": 42,
+            "dice": "4d8+10",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 42,
+        "min": 9,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "horns",
+        "name": "Horns",
+        "damage": [
+          {
+            "min": 14,
+            "max": 50,
+            "dice": "4d10+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 50,
+        "min": 7,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "타라스크",
+      "earlier": {
+        "id": "tail",
+        "name": "Tail",
+        "damage": [
+          {
+            "min": 14,
+            "max": 34,
+            "dice": "4d6+10",
+            "kind": "bludgeoning",
+            "name": "Bludgeoning"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 34,
+        "min": 11,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 1
+      },
+      "later": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 14,
+            "max": 58,
+            "dice": "4d12+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 58,
+        "min": 6,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "타라스크",
+      "earlier": {
+        "id": "claw",
+        "name": "Claw",
+        "damage": [
+          {
+            "min": 14,
+            "max": 42,
+            "dice": "4d8+10",
+            "kind": "slashing",
+            "name": "Slashing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 42,
+        "min": 9,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 3
+      },
+      "later": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 14,
+            "max": 58,
+            "dice": "4d12+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 58,
+        "min": 6,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    },
+    {
+      "monster": "타라스크",
+      "earlier": {
+        "id": "horns",
+        "name": "Horns",
+        "damage": [
+          {
+            "min": 14,
+            "max": 50,
+            "dice": "4d10+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 50,
+        "min": 7,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 5
+      },
+      "later": {
+        "id": "bite",
+        "name": "Bite",
+        "damage": [
+          {
+            "min": 14,
+            "max": 58,
+            "dice": "4d12+10",
+            "kind": "piercing",
+            "name": "Piercing"
+          }
+        ],
+        "type": "normal",
+        "rawMin": 14,
+        "rawMax": 58,
+        "min": 6,
+        "max": 26,
+        "maxPp": 3,
+        "unlockLevel": 8
+      },
+      "kind": "동일 타입 열위: 최소값 상향 제안"
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "source": "live-api",
+  "checkedAt": "2026-11-30T06:42:42.607Z",
+  "requests": [
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/awakened-shrub",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/awakened-tree",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/goblin",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/orc",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/griffon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/harpy",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/kobold",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/owlbear",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/troll",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/treant",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/shambling-mound",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/adult-green-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/earth-elemental",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/gargoyle",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/basilisk",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/rust-monster",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/mimic",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/darkmantle",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/stone-golem",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/magma-mephit",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/young-blue-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/clay-golem",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/iron-golem",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/adult-blue-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/magmin",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/hell-hound",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/red-dragon-wyrmling",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/imp",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/salamander",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/fire-elemental",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/efreeti",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/wyvern",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/steam-mephit",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/young-red-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/adult-red-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/ancient-red-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/hydra",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/sea-hag",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/merrow",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/sahuagin",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/water-elemental",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/aboleth",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/white-dragon-wyrmling",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/winter-wolf",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/air-elemental",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/ice-mephit",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/dragon-turtle",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/kraken",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/skeleton",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/zombie",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/frost-giant",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/remorhaz",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/young-white-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/adult-white-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/shadow",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/specter",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/mummy",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/flesh-golem",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/wight",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/ghost",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/wraith",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/young-black-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/chimera",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/adult-black-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/ancient-black-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/ancient-gold-dragon",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/tarrasque",
+      "status": 200
+    },
+    {
+      "url": "https://www.dnd5eapi.co/api/2014/monsters/lich",
+      "status": 200
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.978&current=temperature_2m%2Cweather_code&timezone=Asia%2FSeoul&temperature_unit=celsius",
+      "status": 200
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=36.9845&longitude=128.3655&current=temperature_2m%2Cweather_code&timezone=Asia%2FSeoul&temperature_unit=celsius",
+      "status": 200
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=33.4996&longitude=126.5312&current=temperature_2m%2Cweather_code&timezone=Asia%2FSeoul&temperature_unit=celsius",
+      "status": 200
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=37.6771&longitude=128.7183&current=temperature_2m%2Cweather_code&timezone=Asia%2FSeoul&temperature_unit=celsius",
+      "status": 200
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=33.3617&longitude=126.5292&current=temperature_2m%2Cweather_code&timezone=Asia%2FSeoul&temperature_unit=celsius",
+      "status": 200
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=35.8562&longitude=129.2248&current=temperature_2m%2Cweather_code&timezone=Asia%2FSeoul&temperature_unit=celsius",
+      "status": 200
+    }
+  ],
+  "dnd": {
+    "received": 68,
+    "failures": [],
+    "validated": true,
+    "approvedChangesOnly": true
+  },
+  "weather": [
+    {
+      "region": "forest",
+      "data": {
+        "label": "맑음",
+        "icon": "☀",
+        "type": "fire",
+        "temperature": 14.1,
+        "time": "15:30"
+      }
+    },
+    {
+      "region": "cave",
+      "data": {
+        "label": "맑음",
+        "icon": "☀",
+        "type": "fire",
+        "temperature": 13.7,
+        "time": "15:30"
+      }
+    },
+    {
+      "region": "sea",
+      "data": {
+        "label": "맑음",
+        "icon": "☀",
+        "type": "fire",
+        "temperature": 18.2,
+        "time": "15:30"
+      }
+    },
+    {
+      "region": "snow",
+      "data": {
+        "label": "맑음",
+        "icon": "☀",
+        "type": "fire",
+        "temperature": 7.6,
+        "time": "15:30"
+      }
+    },
+    {
+      "region": "volcano",
+      "data": {
+        "label": "구름",
+        "icon": "☁",
+        "type": null,
+        "temperature": 4,
+        "time": "15:30"
+      }
+    },
+    {
+      "region": "ruins",
+      "data": {
+        "label": "맑음",
+        "icon": "☀",
+        "type": "fire",
+        "temperature": 16.2,
+        "time": "15:30"
+      }
+    }
+  ]
+}

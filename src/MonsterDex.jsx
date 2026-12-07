@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { gyms, rarities, types } from './game'
 import { MonsterImage, Rarity, Type } from './MonsterUI'
+import { monsterCount } from './srd'
 
 const kindNames = {
   aberration: '기괴체',
@@ -18,16 +19,20 @@ const kindNames = {
 }
 const rankOptions = { all: '전체', ...rarities }
 
-export default function MonsterDex({ dex, seen, starter, registered, bossClears }) {
+export default function MonsterDex({ dex, seen, starter, registered, bossClears, owned = [] }) {
   const [query, setQuery] = useState('')
   const [rank, setRank] = useState('all')
   const [type, setType] = useState('all')
+  const [ownership, setOwnership] = useState('all')
   const search = query.trim().toLowerCase()
   const species = Object.values(dex)
+  const ownedSpecies = new Set(owned.map((monster) => monster.species))
+  const collected = new Set([starter, ...registered, ...bossClears].filter(Boolean)).size
   const matches = species.filter(
     (monster) =>
       (rank === 'all' || monster.rarity === rank) &&
       (type === 'all' || monster.types.includes(type)) &&
+      (ownership === 'all' || ownedSpecies.has(monster.id) === (ownership === 'owned')) &&
       [monster.name, monster.originalName, monster.id].some((name) => name.toLowerCase().includes(search)),
   )
 
@@ -39,6 +44,7 @@ export default function MonsterDex({ dex, seen, starter, registered, bossClears 
           <p>
             발견 {seen.length}종 · 포획 {registered.length}종 · 보스 격파 {bossClears.length}종
           </p>
+          <p>수집률 {Math.round(collected / monsterCount * 1000) / 10}% · {collected}/{monsterCount}종 (시작 동료·포획·보스 격파, 방생 후에도 유지)</p>
         </div>
         <span className="muted" aria-live="polite">
           {matches.length} / {species.length}종
@@ -64,6 +70,14 @@ export default function MonsterDex({ dex, seen, starter, registered, bossClears 
                 {name}
               </option>
             ))}
+          </select>
+        </div>
+        <div className="dex-search-field">
+          <label htmlFor="dex-ownership">보유 여부</label>
+          <select id="dex-ownership" value={ownership} onChange={(event) => setOwnership(event.target.value)}>
+            <option value="all">전체 종</option>
+            <option value="owned">현재 보유한 종</option>
+            <option value="missing">현재 미보유한 종</option>
           </select>
         </div>
       </div>
