@@ -24,7 +24,7 @@ import {
   starters,
 } from './game'
 import { defaultRegion, fetchWeather, regions, weatherInterval } from './weather'
-import { catalogIsFresh, fetchCatalog, monsterCount, readCatalogCache } from './srd'
+import { catalogIsFresh, fetchCatalog, readCatalogCache } from './srd'
 import { backupCorrupt, loadGame, newGame, saveGame, storageKey } from './storage'
 
 const legacyKey = 'dice-wild-v1'
@@ -110,7 +110,6 @@ function App() {
   const region = regions[game.region] ?? regions[defaultRegion]
   const regionWeather = weather?.region === region.id ? weather : null
   const dex = catalog.dex
-  const catalogSize = Object.keys(dex ?? {}).length
 
   useEffect(() => {
     const cache = readCatalogCache()
@@ -786,14 +785,14 @@ function App() {
                   : '주사위를 굴려 동료와 함께 모험하세요.'}
             </p>
           </div>
+        </div>
+        <div className={`battlefield${!inBattle ? ' field-ready' : ''}${isLegendary ? ' legendary-field' : ''}`}>
+          <Monster monster={active} species={species} side="ally" />
           {!inBattle && (
-            <button className="primary" disabled={!active.hp} onClick={explore}>
+            <button className="primary explore-action" disabled={!active.hp} onClick={explore}>
               야생 탐험 →
             </button>
           )}
-        </div>
-        <div className={`battlefield${isLegendary ? ' legendary-field' : ''}`}>
-          <Monster monster={active} species={species} side="ally" />
           {battle && (
             <>
               <span className="battle-die" aria-label={battle.lastRoll ? '주사위 ' + battle.lastRoll : '대전'}>
@@ -839,7 +838,7 @@ function App() {
           </div>
         )}
         {inBattle && (
-          <div className="action-row">
+          <div className="action-row battle-actions">
             {isWild && (
               <>
                 <button disabled={!canCapture} onClick={() => capture(false)}>
@@ -874,18 +873,22 @@ function App() {
     return (
       <main className="start-screen">
         <section className="start-menu" aria-labelledby="start-title">
-          <span className="start-brand" lang="en">⚄ DICE WILD</span>
-          <h1 id="start-title">다이스 <em>와일드</em></h1>
-          <p>주사위를 굴리고, 야생의 동료를 만나세요.</p>
+          <header className="start-heading">
+            <span className="start-brand" lang="en">⚄ DICE WILD</span>
+            <h1 id="start-title">다이스 <em>와일드</em></h1>
+            <p>주사위를 굴리고, 야생의 동료를 만나세요.</p>
+          </header>
           <button className="start-action" onClick={() => setTab('field')}>탐험 시작 <span aria-hidden="true">→</span></button>
-          <nav className="start-links" aria-label="게임 세부 메뉴">
-            {tabs.slice(1).map(([id, icon, name]) => (
-              <button key={id} disabled={!active && !['dex', 'classic'].includes(id)} onClick={() => setTab(id)}>
-                <span aria-hidden="true">{icon}</span>{name}
-              </button>
-            ))}
-          </nav>
-          {!active && <small>첫 동료를 선택하면 팀 관리, 체육관, 상점이 열려요.</small>}
+          <div className="start-secondary">
+            <nav className="start-links" aria-label="게임 세부 메뉴">
+              {tabs.slice(1).map(([id, icon, name]) => (
+                <button key={id} disabled={!active && !['dex', 'classic'].includes(id)} onClick={() => setTab(id)}>
+                  <span aria-hidden="true">{icon}</span>{name}
+                </button>
+              ))}
+            </nav>
+            {!active && <small>첫 동료를 선택하면 팀 관리, 체육관, 상점이 열려요.</small>}
+          </div>
         </section>
       </main>
     )
@@ -935,60 +938,14 @@ function App() {
           </div>
         </div>
       </header>
-      <main>
-        <section className="hero">
-          <div className="hero-inner">
-            <span className="region">
-              <span /> {region.name} 지역
-            </span>
-            <h1>
-              다이스 <em>와일드</em>
-            </h1>
-            <p>주사위를 굴리고, 야생의 동료를 만나세요.</p>
-          </div>
-          <span className="hero-coordinates">♧ &nbsp; {region.name} 캠프</span>
-        </section>
+      <main className="game-main">
         {saveError && <div className="notice" role="alert">
           <p>{saveError} 새로고침하면 저장되지 않은 진행을 잃을 수 있습니다.</p>
           {!loadState.blocked && <button className="weather-retry" onClick={() => setSaveAttempt((n) => n + 1)}>저장 다시 시도</button>}
         </div>}
         <div className="layout">
           {content}
-          <aside className="sidebar">
-            <section className="panel catalog-status">
-              <h2>
-                몬스터 API{' '}
-                <span>
-                  {catalogSize} / {monsterCount}종
-                </span>
-              </h2>
-              <p role="status">
-                {catalog.status === 'live'
-                  ? 'API 상세 응답으로 불러옴'
-                  : catalog.status === 'loading'
-                    ? 'API 연결 확인 중…'
-                    : catalog.status === 'failed'
-                      ? catalogSize
-                        ? 'API 연결 실패 · 저장된 도감 사용 중'
-                        : 'API 연결 실패'
-                      : catalog.status === 'partial'
-                        ? `API 상세 ${catalog.received}종 수신 · 이용 가능 ${catalogSize}종`
-                        : '저장된 도감 사용 중'}
-              </p>
-              {(catalog.message || catalog.failures?.length > 0 || catalog.cacheWarning) && (
-                <details className="source-credit">
-                  <summary>연결 및 캐시 상세</summary>
-                  {catalog.message && <p>{catalog.message}</p>}
-                  {catalog.failures?.map((failure, index) => <p key={index}>{failure.message}</p>)}
-                  {catalog.cacheWarning && <p>{catalog.cacheWarning}</p>}
-                </details>
-              )}
-              {dex && catalog.status !== 'loading' && (
-                <button className="weather-retry" onClick={retryCatalog}>
-                  API 다시 확인
-                </button>
-              )}
-            </section>
+          <aside className="game-details">
             <section className="panel summary">
               <div className="summary-title">
                 <span className="item-icon">♙</span>
