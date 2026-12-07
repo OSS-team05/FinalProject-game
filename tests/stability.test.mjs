@@ -41,6 +41,20 @@ test('normal save roundtrip preserves progress and legacy save', () => {
   assert.deepEqual(loadGame(storage).game, game)
   assert.equal(storage.getItem('dice-wild-v1'), 'legacy-original')
 })
+test('a pre-growth save adds an empty crystal slot and backs up the unchanged source', () => {
+  const storage = memoryStorage()
+  const old = gameWithTeam()
+  delete old.bag.growth
+  const raw = JSON.stringify(old)
+  storage.setItem(storageKey, raw)
+  const loaded = loadGame(storage)
+  assert.equal(loaded.blocked, false)
+  assert.deepEqual(loaded.game, { ...old, bag: { ...old.bag, growth: 0 } })
+  assert.equal(saveGame(loaded.game, raw, storage).error, undefined)
+  const backup = Array.from({ length: storage.length }, (_, index) => storage.key(index))
+    .find((key) => key.startsWith(`${storageKey}-before-growth-item-`))
+  assert.equal(storage.getItem(backup), raw)
+})
 test('normal gym, boss, captured and defeat records remain loadable', () => {
   for (const result of [undefined, 'victory', 'captured', 'defeat', 'fled', 'retreated']) {
     const game = gameWithTeam()

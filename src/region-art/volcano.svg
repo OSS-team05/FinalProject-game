@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420">
+  <defs><linearGradient id="ash" x2="0" y2="1"><stop stop-color="#776985"/><stop offset=".7" stop-color="#e5ae83"/><stop offset="1" stop-color="#864350"/></linearGradient><linearGradient id="lava" x2="0" y2="1"><stop stop-color="#fff2a2"/><stop offset=".6" stop-color="#ff983d"/><stop offset="1" stop-color="#d54443"/></linearGradient></defs>
+  <path fill="url(#ash)" d="M0 0h960v420H0z"/>
+  <path fill="#665264" d="M0 240 91 128l77 40 52-39 75 104 85-86 94 77 143-70 96 49 87-67 160 116v168H0Z"/>
+  <path fill="#433444" d="m0 337 144-67 79 19 95-76 71-38 54-69 39 9 32-8 71 71 89 43 66 51 132-17 88 58v107H0Z"/>
+  <path fill="#61424b" d="m482 115 32-8 71 71 89 43 66 51 132-17 88 58v53l-276-23-183-76Z"/>
+  <path fill="#d7a69a" opacity=".57" d="M445 98c-51-15-70-44-38-57-21-34 21-48 56-32 25-25 65-9 66 17 52-8 80 16 66 39-15 23-62 19-99 33Z"/>
+  <path fill="url(#lava)" d="m470 112 25 1 15 28-7 24 56 64-6 23 41 37-32 22-89 17 39 25 154 29-23 38H485l-55-55 21-46 93-31-29-35 8-22-44-59 8-28Z"/>
+  <path fill="#3a303d" d="m0 358 100-24 140 30 139-26 81 23-26 31 17 28H0Zm960-12-132 7-87 40-94 27h313Z"/>
+</svg>

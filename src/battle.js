@@ -1,4 +1,4 @@
-import { attack, canUseMove, captureThreshold, catchChance, fullPp, gyms, items, makeMonster, maxHp, remainingPp, reward, roll } from './game.js'
+import { attack, canUseMove, captureThreshold, catchChance, fullPp, gyms, items, makeMonster, maxHp, neededXp, remainingPp, reward, roll } from './game.js'
 import { monsterName, partyLimit } from './party.js'
 
 export const basicMove = { id: 'dice-wild-basic', name: '기본 공격', type: 'normal', min: 1, max: 4, unlockLevel: 1 }
@@ -73,7 +73,8 @@ function win(game, dex, captured = false) {
 
 export function canApplyItem(game, dex, key) {
   const player = game.team.find((member) => member.uid === game.active)
-  if (!player || !game.bag[key] || !['heal', 'pp', 'power'].includes(key)) return false
+  if (!player || !game.bag[key] || !['heal', 'pp', 'power', 'growth'].includes(key)) return false
+  if (key === 'growth') return Boolean(player.hp && (!game.battle || game.battle.ended) && Number.isSafeInteger(neededXp(player.level + 1)))
   if (game.battle && !game.battle.ended && (game.battle.phase || !player.hp)) return false
   const species = dex[player.species]
   if (key === 'heal') return player.hp < maxHp(species, player.level)
@@ -83,10 +84,11 @@ export function canApplyItem(game, dex, key) {
 
 export function useItem(game, dex, key) {
   if (!canApplyItem(game, dex, key)) return game
-  const player = { ...game.team.find((member) => member.uid === game.active) }
+  let player = { ...game.team.find((member) => member.uid === game.active) }
   const species = dex[player.species]
   if (key === 'heal') player.hp = Math.min(maxHp(species, player.level), player.hp + 20)
   if (key === 'pp') player.pp = Object.fromEntries(species.moves.map((move) => [move.id, Math.min(move.maxPp, remainingPp(player, move) + 5)]))
+  if (key === 'growth') player = reward(player, neededXp(player.level), species)
   let next = { ...game, team: updateMember(game.team, player),
     bag: { ...game.bag, [key]: game.bag[key] - 1 }, boost: key === 'power' ? 3 : game.boost }
   if (game.battle && !game.battle.ended) {

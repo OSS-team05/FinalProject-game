@@ -1,16 +1,17 @@
 import { useEffect, useRef, useState } from 'react'
 import Classic from './Classic'
 import BattleDie from './BattleDie'
+import BattleControls from './BattleControls'
+import RegionPicker from './RegionPicker'
+import { gymScene, preloadRegionArt, regionArtStyle } from './regionArt'
 import MonsterDex from './MonsterDex'
 import MonsterManagement from './MonsterManagement'
-import { BattleHistory, RegionEncounters } from './AdventureInfo'
+import { BattleLog, RegionEncounters } from './AdventureInfo'
 import { LegendaryEncounter, MonsterImage, Rarity, Type } from './MonsterUI'
-import WeatherPanel from './WeatherPanel'
+import { menuShortcut } from './gameKeys'
 import {
   bosses,
   captureThreshold,
-  catchChance,
-  canUseMove,
   encounterLevel,
   fullPp,
   gyms,
@@ -19,14 +20,13 @@ import {
   marks,
   maxHp,
   pickWild,
-  remainingPp,
   starters,
 } from './game'
-import { defaultRegion, fetchWeather, regions, weatherInterval } from './weather'
-import { catalogIsFresh, fetchCatalog, monsterCount, readCatalogCache } from './srd'
+import { defaultRegion, regions } from './weather'
+import { catalogIsFresh, fetchCatalog, readCatalogCache } from './srd'
 import { backupCorrupt, loadGame, newGame, saveGame, storageKey } from './storage'
-import { availableMoves, basicMove, canApplyItem, captureMonster, playerAttack, retreatBattle, switchMonster, useItem as applyBattleItem } from './battle'
-import { monsterName, partyMembers } from './party'
+import { canApplyItem, captureMonster, playerAttack, retreatBattle, switchMonster, useItem as applyBattleItem } from './battle'
+import './battle-layout.css'
 
 const legacyKey = 'dice-wild-v1'
 const tabs = [
@@ -107,12 +107,12 @@ function App() {
   const [notice, setNotice] = useState('')
   const [rollSequence, setRollSequence] = useState(0)
   const [saveError, setSaveError] = useState('')
-  const [weather, setWeather] = useState(null)
-  const [weatherAttempt, setWeatherAttempt] = useState(0)
+  const [captureAttempt, setCaptureAttempt] = useState(null)
+  const [regionPicker, setRegionPicker] = useState(false)
+  const [travelPhase, setTravelPhase] = useState('')
+  const travel = useRef(null)
   const region = regions[game.region] ?? regions[defaultRegion]
-  const regionWeather = weather?.region === region.id ? weather : null
   const dex = catalog.dex
-  const catalogSize = Object.keys(dex ?? {}).length
 
   useEffect(() => {
     const cache = readCatalogCache()
@@ -149,32 +149,6 @@ function App() {
   }, [retry])
 
   useEffect(() => {
-    const controller = new AbortController()
-    let current = true
-    let refresh
-    const timeout = setTimeout(() => controller.abort(), 8000)
-
-    fetchWeather(region, controller.signal)
-      .then((data) => {
-        if (current) setWeather({ region: region.id, data })
-      })
-      .catch((error) => {
-        if (current) setWeather({ region: region.id, failed: true, message: error.message })
-      })
-      .finally(() => {
-        clearTimeout(timeout)
-        if (current) refresh = setTimeout(() => setWeatherAttempt((attempt) => attempt + 1), weatherInterval)
-      })
-
-    return () => {
-      current = false
-      clearTimeout(timeout)
-      clearTimeout(refresh)
-      controller.abort()
-    }
-  }, [region, weatherAttempt])
-
-  useEffect(() => {
     if (loadState.blocked && loadState.corrupt) {
       setBackupResult(backupCorrupt(storageKey, loadState.raw))
     } else {
@@ -199,6 +173,7 @@ function App() {
   }
 
   const active = game.team.find((monster) => monster.uid === game.active)
+  const started = Boolean(active)
   const battle = game.battle
   const inBattle = Boolean(battle && !battle.ended)
   const species = active && dex?.[active.species]
@@ -206,11 +181,15 @@ function App() {
   const startersReady = starters.filter((id) => dex?.[id])
   const unavailableSave = Boolean(game.team.some((member) => !dex?.[member.species]) || (battle && !foeSpecies))
   const chosenStarter = startersReady.includes(choice) ? choice : startersReady[0]
+  const showBattleLog = tab === 'field' && started && dex && !loadState.blocked && !unavailableSave
   const retryCatalog = () => setRetry((attempt) => attempt + 1)
   const isWild = battle?.gymIndex === null && !battle.bossId
   const isLegendary = foeSpecies?.rarity === 'legendary'
   const isArrival = inBattle && battle.phase === 'arrival'
   const needsSwitch = inBattle && battle.phase === 'switch'
+  const gym = battle?.gymIndex != null ? gyms[battle.gymIndex] : null
+  const backdrop = gym ? gymScene[gym.type] : region.id
+  const captured = battle?.result === 'captured'
   const canCapture = Boolean(
     inBattle &&
     isWild &&
@@ -222,6 +201,51 @@ function App() {
     battle.foe.hp > 0 &&
     battle.foe.hp <= maxHp(foeSpecies, battle.foe.level) * captureThreshold,
   )
+
+  const regionLocked = inBattle || loadState.blocked || Boolean(travelPhase)
+
+  useEffect(() => {
+    function switchTab(event) {
+      if (regionPicker || travelPhase || loadState.blocked) return
+      const next = tabs[menuShortcut(event)]?.[0]
+      if (!next || (!started && !['field', 'dex', 'classic'].includes(next))) return
+      event.preventDefault()
+      setTab(next)
+      setNotice('')
+    }
+    window.addEventListener('keydown', switchTab)
+    return () => window.removeEventListener('keydown', switchTab)
+  }, [started, loadState.blocked, regionPicker, travelPhase])
+
+  function openRegionPicker() {
+    if (!regionLocked && !travel.current) setRegionPicker(true)
+  }
+
+  async function changeRegion(id) {
+    const destination = regions[id]
+    if (!destination || destination.badges > game.badges.length || regionLocked || travel.current || id === region.id) return
+    travel.current = id
+    setTravelPhase('loading')
+    try {
+      await preloadRegionArt(id)
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      if (!reduceMotion) {
+        setTravelPhase('dark')
+        await new Promise((resolve) => setTimeout(resolve, 180))
+      }
+      setGame((previous) => previous.battle && !previous.battle.ended ? previous :
+        { ...previous, region: id, battle: null })
+      setTab('field')
+      setNotice(`${destination.name}에 도착했습니다.`)
+      if (!reduceMotion) {
+        setTravelPhase('reveal')
+        await new Promise((resolve) => setTimeout(resolve, 180))
+      }
+    } finally {
+      travel.current = null
+      setTravelPhase('')
+    }
+  }
 
   function start() {
     const starter = chosenStarter
@@ -239,7 +263,7 @@ function App() {
   }
 
   function beginBattle(target, level, { gymIndex = null, bossId = null } = {}) {
-    if (inBattle || !active?.hp) return
+    if (inBattle || travel.current || !active?.hp) return
     setGame({
       ...game,
       seen: record(game.seen, target.id),
@@ -258,7 +282,7 @@ function App() {
   }
 
   function explore() {
-    const target = pickWild(dex, region.id, game.badges.length, regionWeather?.data?.type)
+    const target = pickWild(dex, region.id, game.badges.length)
     if (!target) {
       setNotice(
         '이 지역에서 사용할 수 있는 몬스터 데이터가 없습니다. 도감을 다시 불러오거나 다른 지역을 선택하세요.',
@@ -297,12 +321,16 @@ function App() {
   }
 
   function capture(boosted) {
+    if (!canCapture || (boosted && !game.bag.capsule)) return
+    setCaptureAttempt(battle.foe.uid)
     setGame((previous) => captureMonster(previous, dex, boosted))
   }
 
   function applyItem(key) {
+    if (!canApplyItem(game, dex, key)) return
     setGame((previous) => applyBattleItem(previous, dex, key))
-    setNotice(`${items[key].name} 사용${inBattle ? ' · 턴을 소비하고 상대가 반격합니다.' : ''}`)
+    setNotice(key === 'growth' ? `${active.nickname || species.name} · 레벨 ${active.level + 1} 달성!` :
+      `${items[key].name} 사용${inBattle ? ' · 턴을 소비하고 상대가 반격합니다.' : ''}`)
   }
 
   function selectMonster(uid) {
@@ -371,6 +399,7 @@ function App() {
         starter={game.starter}
         registered={game.registered}
         bossClears={game.bossClears}
+        owned={game.team}
       />
     )
   else if (!dex || unavailableSave || (!active && !startersReady.length))
@@ -452,7 +481,7 @@ function App() {
         </div>
         <div className="stack">
           {gyms.map((gym, index) => (
-            <article key={gym.name} className="row-card">
+            <article key={gym.name} className="row-card gym-scene" data-region={gymScene[gym.type]} style={regionArtStyle(gymScene[gym.type])}>
               <div className="item-icon">{marks[gym.type]}</div>
               <div>
                 <h3>{gym.name}</h3>
@@ -546,6 +575,7 @@ function App() {
                 <p>
                   {item.description} · {game.bag[key]}개 보유
                 </p>
+                {key === 'growth' && <p>{active.nickname || species.name} · Lv. {active.level} → {active.level + 1}</p>}
               </div>
               <button disabled={game.coins < item.price} onClick={() => buy(key)}>
                 ◈ {item.price} 구매
@@ -567,7 +597,7 @@ function App() {
     )
   else if (isArrival)
     content = (
-      <section className="panel content-panel">
+      <section className="panel content-panel region-arrival" data-region={backdrop} style={regionArtStyle(backdrop)}>
         <LegendaryEncounter
           species={foeSpecies}
           level={battle.foe.level}
@@ -579,8 +609,8 @@ function App() {
     )
   else
     content = (
-      <section className="panel content-panel">
-        <div className="section-title">
+      <section className="panel content-panel field-panel">
+        <div className="section-title field-heading">
           <div>
             <h2>
               {!battle
@@ -601,8 +631,12 @@ function App() {
                   : '주사위를 굴려 동료와 함께 모험하세요.'}
             </p>
           </div>
+          <button type="button" id="weather-region" className="game-command" aria-haspopup="dialog" disabled={regionLocked} onClick={openRegionPicker}>
+            {region.name}{inBattle ? ' · 전투 중' : ' ▾'}
+          </button>
         </div>
-        <div className={`battlefield${!inBattle ? ' field-ready' : ''}${isLegendary ? ' legendary-field' : ''}`}>
+        <div className={`battlefield region-stage${!inBattle ? ' field-ready' : ''}${isLegendary ? ' legendary-field' : ''}`}
+          data-region={backdrop} style={regionArtStyle(backdrop)}>
           <Monster monster={active} species={species} side="ally" />
           {!inBattle && (
             <button className="primary explore-action" disabled={!active.hp} onClick={explore}>
@@ -615,6 +649,12 @@ function App() {
               <Monster monster={battle.foe} species={foeSpecies} side="enemy" />
             </>
           )}
+          {captured && <div className="capture-badge" role="status">
+            <span aria-hidden="true">✦</span> 포획 성공
+            {captureAttempt === battle.foe.uid && <span className="capture-sparkles" aria-hidden="true">
+              <span>✦</span><span>★</span><span>✧</span>
+            </span>}
+          </div>}
         </div>
         {isLegendary && battle.ended && legendOutcomes[battle.result] && (
           <div className="legend-result">
@@ -628,85 +668,15 @@ function App() {
             </div>
           </div>
         )}
-        {inBattle && (
-          <div className="move-grid">
-            {species.moves.map((move) => (
-              <button key={move.id} disabled={needsSwitch || !active.hp || !canUseMove(active, move)} onClick={() => takeTurn(move)}>
-                <strong>{move.name}</strong>
-                <Type type={move.type} />
-                <span>
-                  ⚄ {move.min}–{move.max} ·{' '}
-                  {active.level < move.unlockLevel
-                    ? `Lv. ${move.unlockLevel} 해금`
-                    : `PP ${remainingPp(active, move)}/${move.maxPp}`}
-                </span>
-              </button>
-            ))}
-          </div>
-        )}
-        {inBattle && (
-          <div className="action-row battle-actions">
-            {isWild && (
-              <>
-                <button disabled={!canCapture} onClick={() => capture(false)}>
-                  포획 시도
-                </button>
-                <button disabled={!game.bag.capsule || !canCapture} onClick={() => capture(true)}>
-                  캡슐 사용 ({game.bag.capsule})
-                </button>
-              </>
-            )}
-            <button onClick={retreat}>{isWild ? '후퇴' : '도전 포기'}</button>
-          </div>
-        )}
-        {canCapture && (
-          <p className="capture-odds">
-            포획 확률 {Math.round(catchChance(battle.foe, foeSpecies, false) * 100)}% · 캡슐 사용 시{' '}
-            {Math.round(catchChance(battle.foe, foeSpecies, true) * 100)}%
-          </p>
-        )}
-        {inBattle && !availableMoves(active, species).length && (
-          <div className="action-row">
-            <button disabled={needsSwitch || !active.hp} onClick={() => takeTurn(basicMove)}>
-              기본 공격 · 일반 · ⚄ 1–4 · PP 소모 없음
-            </button>
-          </div>
-        )}
-        {inBattle && <>
-          <p className="muted" role="status">{needsSwitch
-            ? '전투 불능입니다. 생존 동료를 선택하세요. 강제 교체는 턴을 소비하지 않습니다.'
-            : '자발적인 교체와 아이템 사용은 한 턴을 소비하며 상대가 반격합니다.'}</p>
-          <div className="action-row" aria-label="전투 중 몬스터 교체">
-            {partyMembers(game).map((member) => <button key={member.uid}
-              disabled={member.uid === game.active || !member.hp}
-              onClick={() => selectMonster(member.uid)}>
-              {monsterName(member, dex)} · HP {member.hp}{member.uid === game.active ? ' · 출전 중' : member.hp ? ' · 교체' : ' · 전투 불능'}
-            </button>)}
-          </div>
-          <div className="action-row" aria-label="전투 중 아이템">
-            {['heal', 'pp', 'power'].map((key) => <button key={key}
-              disabled={!canApplyItem(game, dex, key)} onClick={() => applyItem(key)}>
-              {items[key].name} ({game.bag[key]})
-            </button>)}
-          </div>
-        </>}
+        {inBattle && <BattleControls game={game} dex={dex} active={active} species={species} foeSpecies={foeSpecies}
+          isWild={isWild} canCapture={canCapture} needsSwitch={needsSwitch}
+          onAttack={takeTurn} onSwitch={selectMonster} onItem={applyItem} onCapture={capture} onRetreat={retreat} />}
         {!inBattle && (
           <div className="action-row">
             <button onClick={rest}>✦ 캠프에서 회복</button>
           </div>
         )}
-        {battle && (
-          <section className="battle-log" aria-label="전투 기록">
-            <div role="status">
-              {battle.log.slice(-6).map((line, index) => <div key={index}>{line}</div>)}
-            </div>
-            {battle.log.length > 6 && <details><summary>현재 전투 전체 기록</summary>
-              {battle.log.map((line, index) => <div key={index}>{line}</div>)}
-            </details>}
-          </section>
-        )}
-        <RegionEncounters dex={dex} region={region} badges={game.badges.length} weatherType={regionWeather?.data?.type} />
-        <BattleHistory history={game.history} dex={dex} />
+        <RegionEncounters dex={dex} region={region} badges={game.badges.length} />
       </section>
     )
 
@@ -736,8 +706,8 @@ function App() {
   }
 
   return (
-    <div className="app">
-      <header className="topbar">
+    <div className="app adventure-shell" data-mode={tab}>
+      <header className="topbar" inert={travelPhase ? '' : undefined}>
         <div className="topbar-inner">
           <button
             className="brand"
@@ -755,11 +725,12 @@ function App() {
             </span>
           </button>
           <nav aria-label="게임 메뉴">
-            {tabs.map(([id, icon, name]) => (
+            {tabs.map(([id, icon, name], index) => (
               <button
                 key={id}
                 className={tab === id ? 'current' : ''}
                 aria-current={tab === id ? 'page' : undefined}
+                aria-keyshortcuts={String(index + 1)}
                 disabled={!active && !['field', 'dex', 'classic'].includes(id)}
                 onClick={() => {
                   setTab(id)
@@ -768,6 +739,7 @@ function App() {
               >
                 <span>{icon}</span>
                 {name}
+                <kbd>{index + 1}</kbd>
               </button>
             ))}
           </nav>
@@ -779,100 +751,14 @@ function App() {
           </div>
         </div>
       </header>
-      <main className="game-main">
+      <main className="game-main" inert={travelPhase ? '' : undefined}>
         {saveError && <div className="notice" role="alert">
           <p>{saveError} 새로고침하면 저장되지 않은 진행을 잃을 수 있습니다.</p>
           {!loadState.blocked && <button className="weather-retry" onClick={() => setSaveAttempt((n) => n + 1)}>저장 다시 시도</button>}
         </div>}
-        <div className="layout">
+        <div className={`layout${showBattleLog ? ' layout-with-log' : ''}`}>
           {content}
-          <aside className="game-details">
-            {active && !loadState.blocked && (
-              <details className="panel play-guide">
-                <summary>게임 방법</summary>
-                <ol>
-                  <li>탐험 화면에서 <strong>야생 탐험</strong>을 누르세요. 지역은 날씨 패널에서 바꿀 수 있습니다.</li>
-                  <li>기술을 선택하면 주사위를 굴리고 PP를 사용합니다. 전투 기록에서 피해와 타입 상성을 확인하세요.</li>
-                  <li>야생 상대의 HP를 45% 이하로 줄이면 포획할 수 있습니다. 전투가 끝나면 캠프에서 HP와 PP를 회복하세요.</li>
-                </ol>
-              </details>
-            )}
-            <section className="panel catalog-status">
-              <h2>
-                몬스터 API{' '}
-                <span>
-                  {catalogSize} / {monsterCount}종
-                </span>
-              </h2>
-              <p role="status">
-                {catalog.status === 'live'
-                  ? 'API 상세 응답으로 불러옴'
-                  : catalog.status === 'loading'
-                    ? 'API 연결 확인 중…'
-                    : catalog.status === 'failed'
-                      ? catalogSize
-                        ? 'API 연결 실패 · 저장된 도감 사용 중'
-                        : 'API 연결 실패'
-                      : catalog.status === 'partial'
-                        ? `API 상세 ${catalog.received}종 수신 · 이용 가능 ${catalogSize}종`
-                        : '저장된 도감 사용 중'}
-              </p>
-              {(catalog.message || catalog.failures?.length > 0 || catalog.cacheWarning) && (
-                <details className="source-credit">
-                  <summary>연결 및 캐시 상세</summary>
-                  {catalog.message && <p>{catalog.message}</p>}
-                  {catalog.failures?.map((failure, index) => <p key={index}>{failure.message}</p>)}
-                  {catalog.cacheWarning && <p>{catalog.cacheWarning}</p>}
-                </details>
-              )}
-              {dex && catalog.status !== 'loading' && (
-                <button className="weather-retry" onClick={retryCatalog}>
-                  API 다시 확인
-                </button>
-              )}
-            </section>
-            <section className="panel summary">
-              <div className="summary-title">
-                <span className="item-icon">♙</span>
-                <h2>내 탐험 기록</h2>
-              </div>
-              <div className="stat">
-                <span>◇ &nbsp; 보유 코인</span>
-                <strong className="coins">{game.coins}</strong>
-              </div>
-              <div className="stat">
-                <span>♙ &nbsp; 동료 몬스터</span>
-                <strong>
-                  {game.team.length}
-                  <small> 마리</small>
-                </strong>
-              </div>
-              <div className="stat">
-                <span>⚑ &nbsp; 체육관 배지</span>
-                <strong>
-                  {game.badges.length}
-                  <small> / 3</small>
-                </strong>
-              </div>
-              <div className="badges">
-                {gyms.map((gym, i) => (
-                  <span key={gym.name} className={i < game.badges.length ? 'earned' : ''} title={gym.badge}>
-                    {marks[gym.type]}
-                  </span>
-                ))}
-              </div>
-            </section>
-            <WeatherPanel
-              region={region}
-              weather={regionWeather}
-              badges={game.badges.length}
-              onRegion={(id) => setGame((previous) => ({ ...previous, region: id }))}
-              onRetry={() => {
-                setWeather(null)
-                setWeatherAttempt((attempt) => attempt + 1)
-              }}
-            />
-          </aside>
+          {showBattleLog && <BattleLog battle={battle} history={game.history} dex={dex} />}
         </div>
         {notice && (
           <div className="notice" role="status">
@@ -908,6 +794,11 @@ function App() {
           </span>
         </footer>
       </main>
+      {regionPicker && <RegionPicker current={region.id} badges={game.badges.length}
+        onChoose={changeRegion} onClose={() => setRegionPicker(false)} />}
+      {travelPhase && <div className={`region-transition ${travelPhase}`} role="status" aria-live="polite">
+        {travelPhase === 'loading' ? '지역 배경을 불러오는 중…' : '지역 이동 중…'}
+      </div>}
     </div>
   )
 }

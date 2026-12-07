@@ -62,6 +62,23 @@ test('items while forced-switching do not revive, consume inventory or skip swit
   assert.equal(playerAttack(game, dex, basicMove.id), game)
   assert.equal(captureMonster(game, dex, true), game)
 })
+
+test('growth crystal raises only the active companion by exactly one level and keeps XP', () => {
+  const game = setup()
+  game.bag.growth = 1
+  const player = game.team[0]
+  player.xp = 7
+  assert.equal(useItem(game, dex, 'growth'), game)
+  game.battle = null
+  const next = useItem(game, dex, 'growth')
+  assert.equal(next.bag.growth, 0)
+  assert.equal(next.team[0].level, player.level + 1)
+  assert.equal(next.team[0].xp, player.xp)
+  assert.equal(next.team[0].hp, player.hp + 4)
+  assert.equal(next.team[1], game.team[1])
+  assert.equal(validateGame(next), '')
+  assert.equal(useItem(next, dex, 'growth'), next)
+})
 test('basic attack only unlocks after available PP is depleted, on both sides', () => {
   Math.random = () => 0
   const game = setup()

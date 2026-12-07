@@ -5,7 +5,7 @@ export const storageKey = 'dice-wild-srd-v2'
 export const newGame = () => ({
   schemaVersion: 3, party: [], history: [],
   starter: null, team: [], active: null, coins: 40,
-  bag: { heal: 2, pp: 1, power: 1, capsule: 3 },
+  bag: { heal: 2, pp: 1, power: 1, capsule: 3, growth: 0 },
   badges: [], boost: 0, battle: null, region: defaultRegion,
   seen: [], registered: [], bossClears: [],
 })
@@ -19,6 +19,9 @@ export function loadGame(storage) {
     const saved = JSON.parse(raw)
     if (!isObject(saved) || !Array.isArray(saved.team)) throw new Error('저장 형식이 올바르지 않습니다.')
     const game = { ...newGame(), ...saved }
+    if (isObject(game.bag) && !Object.hasOwn(game.bag, 'growth')) {
+      game.bag = { ...game.bag, growth: 0 }
+    }
     if (saved.schemaVersion === undefined) {
       // 보유 몬스터는 모두 유지하고 현재 동료를 포함한 최대 6마리만 편성합니다.
       game.party = [...new Set([saved.active, ...saved.team.map((member) => member?.uid)].filter(Boolean))].slice(0, 6)
@@ -60,8 +63,10 @@ export function saveGame(game, expectedRaw, storage) {
     if (current !== null) {
       let previous
       try { previous = JSON.parse(current) } catch { /* 확인 후 새 모험으로 전환하는 경우는 별도 원문 백업을 거칩니다. */ }
-      if (previous && previous.schemaVersion === undefined) {
-        const backup = backupCorrupt(storageKey, current, storage, 'before-team-v3')
+      const backupLabel = previous && (previous.schemaVersion === undefined ? 'before-team-v3' :
+        previous.schemaVersion === 3 && isObject(previous.bag) && !Object.hasOwn(previous.bag, 'growth') ? 'before-growth-item' : '')
+      if (backupLabel) {
+        const backup = backupCorrupt(storageKey, current, storage, backupLabel)
         if (backup.error) return { error: `저장 형식 전환을 중지했습니다. ${backup.error}` }
       }
     }

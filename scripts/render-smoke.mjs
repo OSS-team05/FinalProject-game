@@ -18,6 +18,7 @@ try {
   const {default:Management}=await server.ssrLoadModule('/src/MonsterManagement.jsx')
   const {default:Dex}=await server.ssrLoadModule('/src/MonsterDex.jsx')
   const {default:Classic}=await server.ssrLoadModule('/src/Classic.jsx')
+  const {default:RegionPicker}=await server.ssrLoadModule('/src/RegionPicker.jsx')
   const render=(Component,props={})=>renderToStaticMarkup(React.createElement(Component,props))
   const starter = render(App)
   assert.match(starter, /<h1>첫 동료를 선택하세요<\/h1>/)
@@ -29,19 +30,46 @@ try {
   data.set(storageKey,JSON.stringify(game))
   const adventure = render(App)
   assert.match(adventure, /등장 몬스터 정보/)
-  assert.match(adventure, /<details class="panel play-guide"><summary>게임 방법<\/summary>/)
+  assert.match(adventure, /aria-keyshortcuts="1"/)
+  assert.match(adventure, /aria-keyshortcuts="6"/)
+  assert.doesNotMatch(adventure, /class="panel (?:play-guide|catalog-status|weather-panel)"/)
   assert.match(adventure, /id="weather-region"/)
   assert.doesNotMatch(adventure, /class="hero"/)
   count++
   game.battle={gymIndex:null,bossId:null,stage:0,turn:0,foe:makeMonster(dex.orc,3,'foe'),phase:'switch',log:['test']}
   game.team[0].hp=0;data.set(storageKey,JSON.stringify(game))
-  assert.match(render(App),/강제 교체는 턴을 소비하지 않습니다/);count++
+  const forced = render(App)
+  assert.match(forced,/강제 교체는 턴을 소비하지 않습니다/)
+  assert.match(forced,/Lv\. 3 · HP /)
+  count++
   game.battle.phase=null;game.team[0].hp=10
   game.team[0].pp=Object.fromEntries(dex.goblin.moves.map(m=>[m.id,0]));data.set(storageKey,JSON.stringify(game))
-  assert.match(render(App),/기본 공격 · 일반/);count++
+  const combat=render(App)
+  assert.match(combat,/기본 공격 사용 가능/)
+  assert.match(combat,/id="weather-region"[^>]*disabled/)
+  assert.match(combat, /layout-with-log/)
+  assert.match(combat, /<aside class="panel battle-sidebar"/)
+  count++
+  game.battle = { ...game.battle, result: 'captured', ended: true, log: ['포획 성공'] }
+  data.set(storageKey, JSON.stringify(game))
+  assert.match(render(App), /class="capture-badge"/)
+  count++
+  const regionPicker=render(RegionPicker,{current:'forest',badges:0,onChoose:()=>{},onClose:()=>{}})
+  assert.equal((regionPicker.match(/class="region-option"/g)||[]).length,6)
+  assert.equal((regionPicker.match(/class="region-option" disabled/g)||[]).length,4)
+  assert.match(regionPicker,/data-region="snow"[^>]+snow\.png/)
+  assert.match(regionPicker,/data-region="ruins"[^>]+ruins\.jpg/)
+  assert.match(regionPicker,/class="region-weather"/)
+  assert.match(regionPicker,/등장 확률에 영향 없음/)
+  count++
   const managed=render(Management,{game,dex,setGame:()=>{},onSelect:()=>{}})
   assert.match(managed,/보관함/);assert.match(managed,/방생…/);assert.match(managed,/Goblin/);count++
-  assert.match(render(Dex,{dex,seen:['goblin'],starter:'goblin',registered:[],bossClears:[]}),/수집률/);count++
+  const dexScreen = render(Dex,{dex,seen:['goblin'],starter:'goblin',registered:[],bossClears:[],owned:team})
+  assert.match(dexScreen,/수집률/)
+  assert.match(dexScreen,/id="dex-ownership"/)
+  assert.match(dexScreen,/현재 보유한 종/)
+  assert.match(dexScreen,/현재 미보유한 종/)
+  count++
   assert.equal((render(Classic).match(/class="classic-die"/g)||[]).length,10);count++
   data.set(storageKey,'{broken')
   assert.match(render(App),/저장 데이터 보호 중/);count++

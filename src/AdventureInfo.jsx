@@ -1,4 +1,5 @@
-import { rarities, types } from './game'
+import { useEffect, useRef } from 'react'
+import { rarities } from './game'
 import { roster } from './srdRoster'
 
 const outcomes = { victory: '승리', captured: '포획', defeat: '패배', fled: '상대 도주', retreated: '후퇴' }
@@ -15,12 +16,32 @@ export function BattleHistory({ history, dex }) {
   </details>
 }
 
-export function RegionEncounters({ dex, region, badges, weatherType }) {
+export function BattleLog({ battle, history, dex }) {
+  const feed = useRef(null)
+  const log = battle?.log
+  useEffect(() => {
+    if (feed.current) feed.current.scrollTop = feed.current.scrollHeight
+  }, [log])
+
+  return (
+    <aside className="panel battle-sidebar" aria-label="전투 기록">
+      <h2>전투 기록</h2>
+      {log ? (
+        <div className="battle-feed" role="log" tabIndex={0} ref={feed} aria-label="현재 전투 기록">
+          {log.map((line, index) => <p key={index}>{line}</p>)}
+        </div>
+      ) : <p className="battle-feed-empty">전투를 시작하면 여기에 기록됩니다.</p>}
+      <BattleHistory history={history} dex={dex} />
+    </aside>
+  )
+}
+
+export function RegionEncounters({ dex, region, badges }) {
   const residents = Object.entries(roster).filter(([, entry]) => entry.habitats.includes(region.id))
   return <details className="source-credit">
     <summary>{region.name} 등장 몬스터 정보</summary>
     <p>지역 개방: 배지 {region.badges}개 · 일반/희귀/영웅/전설급 가중치 88/9/2/1 (등장 가능한 등급끼리 추첨).</p>
-    <p>{weatherType ? `현재 날씨: ${types[weatherType]} 타입의 같은 등급 내 등장 가중치 2배.` : '현재 날씨에 따른 등장 가중치 보너스 없음.'} 보스는 체육관 메뉴에서 도전합니다.</p>
+    <p>날씨는 참고 정보이며 등장 확률에 영향을 주지 않습니다. 보스는 체육관 메뉴에서 도전합니다.</p>
     <ul>{residents.map(([id, entry]) => {
       const monster = dex[id]
       if (!monster) return <li key={id}>{entry.translation} · API 데이터 확인 필요</li>
