@@ -601,14 +601,14 @@ function App() {
                   : '주사위를 굴려 동료와 함께 모험하세요.'}
             </p>
           </div>
+        </div>
+        <div className={`battlefield${!inBattle ? ' field-ready' : ''}${isLegendary ? ' legendary-field' : ''}`}>
+          <Monster monster={active} species={species} side="ally" />
           {!inBattle && (
-            <button className="primary" disabled={!active.hp} onClick={explore}>
+            <button className="primary explore-action" disabled={!active.hp} onClick={explore}>
               야생 탐험 →
             </button>
           )}
-        </div>
-        <div className={`battlefield${isLegendary ? ' legendary-field' : ''}`}>
-          <Monster monster={active} species={species} side="ally" />
           {battle && (
             <>
               <BattleDie value={battle.lastRoll} rollSequence={rollSequence} />
@@ -645,7 +645,7 @@ function App() {
           </div>
         )}
         {inBattle && (
-          <div className="action-row">
+          <div className="action-row battle-actions">
             {isWild && (
               <>
                 <button disabled={!canCapture} onClick={() => capture(false)}>
@@ -710,14 +710,41 @@ function App() {
       </section>
     )
 
+  if (tab === 'home' && !loadState.blocked) {
+    return (
+      <main className="start-screen">
+        <section className="start-menu" aria-labelledby="start-title">
+          <header className="start-heading">
+            <span className="start-brand" lang="en">⚄ DICE WILD</span>
+            <h1 id="start-title">다이스 <em>와일드</em></h1>
+            <p>주사위를 굴리고, 야생의 동료를 만나세요.</p>
+          </header>
+          <button className="start-action" onClick={() => setTab('field')}>탐험 시작 <span aria-hidden="true">→</span></button>
+          <div className="start-secondary">
+            <nav className="start-links" aria-label="게임 세부 메뉴">
+              {tabs.slice(1).map(([id, icon, name]) => (
+                <button key={id} disabled={!active && !['dex', 'classic'].includes(id)} onClick={() => setTab(id)}>
+                  <span aria-hidden="true">{icon}</span>{name}
+                </button>
+              ))}
+            </nav>
+            {!active && <small>첫 동료를 선택하면 팀 관리, 체육관, 상점이 열려요.</small>}
+          </div>
+        </section>
+      </main>
+    )
+  }
+
   return (
     <div className="app">
       <header className="topbar">
         <div className="topbar-inner">
           <button
             className="brand"
+            aria-label="시작 화면으로"
+            title="시작 화면으로"
             onClick={() => {
-              setTab('field')
+              setTab('home')
               setNotice('')
             }}
           >
@@ -752,14 +779,14 @@ function App() {
           </div>
         </div>
       </header>
-      <main>
+      <main className="game-main">
         {saveError && <div className="notice" role="alert">
           <p>{saveError} 새로고침하면 저장되지 않은 진행을 잃을 수 있습니다.</p>
           {!loadState.blocked && <button className="weather-retry" onClick={() => setSaveAttempt((n) => n + 1)}>저장 다시 시도</button>}
         </div>}
         <div className="layout">
           {content}
-          <aside className="sidebar">
+          <aside className="game-details">
             {active && !loadState.blocked && (
               <details className="panel play-guide">
                 <summary>게임 방법</summary>
