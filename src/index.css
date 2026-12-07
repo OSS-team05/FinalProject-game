@@ -1241,7 +1241,7 @@ main.start-screen {
   display: grid;
   justify-items: center;
   --start-art: url('./start-party-dice.jpg');
-  background: linear-gradient(90deg, #09130df5, #101912b8 31%, transparent 62%), var(--start-art) center / cover;
+  background: var(--start-art) center / cover;
 }
 .start-menu {
   width: min(100%, 500px);
@@ -1269,6 +1269,7 @@ main.start-screen {
   border: 0;
   border-radius: 8px;
   background: var(--mint);
+  box-shadow: 0 4px 12px #0006, 0 10px 34px 5px #0007;
   color: #162219;
   font-size: 20px;
   font-weight: 800;
