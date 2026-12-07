@@ -43,8 +43,10 @@ export default function Classic() {
 
   return (
     <section className="panel classic">
-      <h2>클래식 Tenzies</h2>
-      <p>같은 눈을 고정하고 나머지를 굴려, 주사위 10개를 같은 눈으로 맞추세요.</p>
+      <header className="classic-heading">
+        <h2>클래식 Tenzies</h2>
+        <p>같은 눈을 고정하고 나머지를 굴려, 주사위 10개를 같은 눈으로 맞추세요.</p>
+      </header>
       <div className="classic-dice">
         {dice.map((die, index) => (
           <Die key={index} value={die.value} clicked={die.held} clickfn={() => hold(index)} />
