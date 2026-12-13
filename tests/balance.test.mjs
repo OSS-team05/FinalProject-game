@@ -2,7 +2,11 @@ import test, { afterEach } from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import { applyMoveBalance, balanceVersion } from '../src/balanceRules.js'
-import { attack } from '../src/game.js'
+import { applyCombatBalance } from '../src/combatBalance.js'
+import { attack, pickWeatherWild, pickWild } from '../src/game.js'
+import { weatherEncounterType } from '../src/weather.js'
+import { moveDisplayName } from '../src/moveNames.js'
+import { withSpeciesMoves } from '../src/speciesMoves.js'
 import { fetchCatalog, readCatalogCache } from '../src/srd.js'
 import { validCatalogMonster } from '../src/validation.js'
 
@@ -43,6 +47,73 @@ test('all 68 species can damage every opposing species using at least one move; 
   assert.equal(attack({ type:'lightning', min:4, max:4 }, ['ground']).damage, 0)
   for (const [type, target] of [['normal','stone'],['poison','undead'],['ground','wind']]) {
     assert.equal(attack({ type, min:4, max:4 }, [target]).damage, 2)
+  }
+})
+test('each catalog move has a Korean gameplay name and retains its original SRD name', () => {
+  for (const monster of Object.values(dex)) {
+    monster.moves.forEach((move, index) => {
+      assert.match(moveDisplayName(move), /[가-힣]/, `${monster.id} / ${move.name}`)
+      assert.equal(move.name, before[monster.id].moves[index].name)
+    })
+  }
+  const slam = dex['flesh-golem'].moves[0]
+  assert.equal(slam.damage[0].dice, '2d8+4')
+  assert.equal(moveDisplayName({ name: 'Future SRD action', type: 'normal' }), 'Future SRD action')
+})
+test('combat catalog keeps source data and adds coverage within the rarity and four-move limits', () => {
+  const source = structuredClone(dex)
+  const expanded = withSpeciesMoves(dex)
+  assert.deepEqual(dex, source)
+  const minimums = { common: 1, rare: 2, heroic: 3, legendary: 4, boss: 4 }
+  for (const monster of Object.values(expanded)) {
+    assert.ok(monster.moves.length >= minimums[monster.rarity] && monster.moves.length <= 4, monster.id)
+    assert.equal(new Set(monster.moves.map((move) => move.id)).size, monster.moves.length, monster.id)
+    assert.equal(new Set(monster.moves.map(moveDisplayName)).size, monster.moves.length, monster.id)
+    assert.ok(monster.moves.some((move) => move.unlockLevel === 1), monster.id)
+    assert.ok(monster.types.every((type) => monster.moves.some((move) => move.type === type)), monster.id)
+    for (const move of monster.moves) assert.match(moveDisplayName(move), /[가-힣]/, monster.id)
+    for (const opponent of Object.values(expanded)) {
+      assert.ok(monster.moves.some((move) => attack({ ...move, min: move.max }, opponent.types).damage > 0),
+        `${monster.id} -> ${opponent.id}`)
+    }
+  }
+  assert.deepEqual(expanded['flesh-golem'].moves.map((move) => move.type), ['normal', 'lightning', 'stone'])
+  assert.equal(expanded['dragon-turtle'].moves.filter((move) => move.type === 'normal').length, 2)
+})
+test('combat bonuses apply to every learned move without changing the source data', () => {
+  const expanded = withSpeciesMoves(dex)
+  const original = structuredClone(expanded)
+  const tuned = applyCombatBalance(expanded)
+  for (const [id, monster] of Object.entries(original)) {
+    const increase = ['heroic', 'legendary', 'boss'].includes(monster.rarity) ? 2 : 0
+    assert.deepEqual(tuned[id].moves, monster.moves.map(move => ({
+      ...move, max: move.max + increase, maxPp: move.maxPp + 1,
+    })))
+  }
+  assert.deepEqual(expanded, original)
+  assert.equal(applyCombatBalance(null), null)
+})
+test('weather has a 30 percent bonus pool without bypassing monster badges or boss encounters', () => {
+  const original = Math.random
+  try {
+    Math.random = () => 0.3
+    assert.equal(pickWeatherWild(dex, 2, 'lightning'), null)
+    Math.random = () => 0.299
+    assert.equal(pickWeatherWild(dex, 0, 'lightning'), null)
+    assert.equal(pickWeatherWild(dex, 3, 'light'), null)
+    assert.equal(pickWeatherWild(dex, 2, weatherEncounterType({ label: '뇌우' })).types.includes('lightning'), true)
+    assert.equal(pickWeatherWild(dex, 2, weatherEncounterType({ label: '눈' })).types.includes('ice'), true)
+    assert.equal(pickWeatherWild(dex, 2, weatherEncounterType({ label: '비' })).types.includes('water'), true)
+    assert.equal(pickWeatherWild(dex, 2, weatherEncounterType({ label: '맑음' })), null)
+    assert.equal(pickWeatherWild(dex, 2, weatherEncounterType({ label: '맑음', code: 0, isDay: true })).types.includes('fire'), true)
+    assert.equal(pickWeatherWild(dex, 2, weatherEncounterType({ label: '구름', windSpeed: 30 })).types.includes('wind'), true)
+    assert.equal(weatherEncounterType({ label: '맑음', code: 0, isDay: false, windSpeed: 29.9 }), null)
+    assert.equal(weatherEncounterType({ label: '맑음', code: 0, isDay: true, windSpeed: 30 }), 'wind')
+    assert.equal(weatherEncounterType({ label: '비', windSpeed: 50 }), 'water')
+    assert.equal(pickWeatherWild(dex, 2, weatherEncounterType(null)), null)
+    assert.equal(pickWild(dex, 'forest', 2).habitats.includes('forest'), true)
+  } finally {
+    Math.random = original
   }
 })
 test('old complete cache uses new ranges immediately, then backs up original before replacement', async () => {

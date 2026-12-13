@@ -139,7 +139,7 @@ export default function MonsterDex({ dex, seen, starter, registered, bossClears,
                       <span className={caught || cleared ? 'dex-registered' : 'muted'}>{status}</span>
                     </div>
                     <details>
-                      <summary>원본 정보와 기술</summary>
+                      <summary>상세 정보와 기술</summary>
                       <p>
                         {kindNames[monster.kind] ?? monster.kind} · 원본 HP {monster.rawHp}
                       </p>
@@ -147,7 +147,6 @@ export default function MonsterDex({ dex, seen, starter, registered, bossClears,
                         {monster.moves.map((move) => (
                           <li key={move.id}>
                             <strong>{moveDisplayName(move)}</strong> <Type type={move.type} />
-                            <p>{move.damage.map((part) => `${part.dice} ${part.name}`).join(' + ')}</p>
                             <p>
                               ⚄ {move.min}–{move.max} · PP {move.maxPp} · Lv. {move.unlockLevel}
                             </p>

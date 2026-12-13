@@ -1,5 +1,9 @@
+import { types, weatherEncounterChance } from './game'
+import { weatherEncounterType } from './weather'
+
 export default function WeatherPanel({ region, weather }) {
   const forecast = weather?.data
+  const type = weatherEncounterType(forecast)
 
   return (
     <aside className="region-weather">
@@ -16,6 +20,8 @@ export default function WeatherPanel({ region, weather }) {
               <span className="temperature">{forecast.temperature} °C</span>
             </div>
             <p className="weather-time">한국시간 {forecast.time} 기준</p>
+            {forecast.windSpeed != null && <p className="weather-time">풍속 {forecast.windSpeed} km/h</p>}
+            {type && <p className="key-guide">등장 조건을 충족한 {types[type]} 몬스터와 {weatherEncounterChance * 100}% 확률로 조우 가능</p>}
           </>
         ) : (
           <>
@@ -24,7 +30,6 @@ export default function WeatherPanel({ region, weather }) {
           </>
         )}
       </div>
-      <p className="key-guide">참고용 · 등장 확률에 영향 없음</p>
       <p className="weather-credit">
         날씨 데이터 <a href="https://open-meteo.com/">Open-Meteo</a> ·{' '}
         <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>

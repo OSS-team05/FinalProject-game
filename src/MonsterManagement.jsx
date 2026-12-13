@@ -37,7 +37,6 @@ function Member({ monster, game, dex, setGame, onSelect }) {
         <ul className="dex-moves">{species.moves.map((move) => <li key={move.id}>
           <strong>{moveDisplayName(move)}</strong> <Type type={move.type} />
           <p>⚄ {move.min}–{move.max} · PP {remainingPp(monster, move)}/{move.maxPp} · Lv. {move.unlockLevel}{monster.level < move.unlockLevel && ' 해금 예정'}</p>
-          <p>원본: {move.damage.map((part) => `${part.dice} ${part.name}`).join(' + ')}</p>
         </li>)}</ul>
       </details>
     </div>

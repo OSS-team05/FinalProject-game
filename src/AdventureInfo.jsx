@@ -41,7 +41,7 @@ export function RegionEncounters({ dex, region, badges }) {
   return <details className="source-credit">
     <summary>{region.name} 등장 몬스터 정보</summary>
     <p>지역 개방: 배지 {region.badges}개 · 일반/희귀/영웅/전설급 가중치 88/9/2/1 (등장 가능한 등급끼리 추첨).</p>
-    <p>날씨는 참고 정보이며 등장 확률에 영향을 주지 않습니다. 보스는 체육관 메뉴에서 도전합니다.</p>
+    <p>보스는 체육관 메뉴에서 도전합니다.</p>
     <ul>{residents.map(([id, entry]) => {
       const monster = dex[id]
       if (!monster) return <li key={id}>{entry.translation} · API 데이터 확인 필요</li>

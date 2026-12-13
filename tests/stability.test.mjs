@@ -196,11 +196,19 @@ test('unreadable cache is never overwritten even when network succeeds', async (
 })
 test('weather success keeps 15 minute cache', async () => {
   let calls = 0
-  globalThis.fetch = async () => { calls++; return response({ current: {
-    weather_code: 61, temperature_2m: 10, time: '2026-11-30T12:00',
-  } }) }
+  globalThis.fetch = async (url) => {
+    calls++
+    assert.equal(new URL(url).searchParams.get('wind_speed_unit'), 'kmh')
+    assert.match(new URL(url).searchParams.get('current'), /is_day,wind_speed_10m/)
+    return response({ current: {
+      weather_code: 61, temperature_2m: 10, time: '2026-11-30T12:00', wind_speed_10m: 31, is_day: 1,
+    } })
+  }
   const region = { id: 'mock-cache', latitude: 0, longitude: 0 }
-  assert.equal((await fetchWeather(region)).type, 'water')
+  const weather = await fetchWeather(region)
+  assert.equal(weather.type, 'water')
+  assert.equal(weather.windSpeed, 31)
+  assert.equal(weather.isDay, true)
   await fetchWeather(region)
   assert.equal(calls, 1)
 })
