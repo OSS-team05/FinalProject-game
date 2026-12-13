@@ -21,17 +21,33 @@ const weatherGroups = [
 ]
 const cache = new Map()
 
-export async function fetchWeather(region, signal) {
+const encounterTypes = { 비: 'water', 눈: 'ice', 뇌우: 'lightning' }
+const strongWindKmh = 30
+
+export function getCachedWeather(region) {
   const cached = cache.get(region.id)
-  if (cached && Date.now() - cached.fetchedAt < weatherInterval) return cached.weather
+  return cached && Date.now() - cached.fetchedAt < weatherInterval ? cached.weather : null
+}
+
+export function weatherEncounterType(weather) {
+  if (!weather) return null
+  if (encounterTypes[weather.label]) return encounterTypes[weather.label]
+  if (weather.windSpeed >= strongWindKmh) return 'wind'
+  return weather.code === 0 && weather.isDay ? 'fire' : null
+}
+
+export async function fetchWeather(region, signal) {
+  const cached = getCachedWeather(region)
+  if (cached) return cached
 
   const url = new URL('https://api.open-meteo.com/v1/forecast')
   url.search = new URLSearchParams({
     latitude: region.latitude,
     longitude: region.longitude,
-    current: 'temperature_2m,weather_code',
+    current: 'temperature_2m,weather_code,is_day,wind_speed_10m',
     timezone: 'Asia/Seoul',
     temperature_unit: 'celsius',
+    wind_speed_unit: 'kmh',
   })
   const data = await requestJson(url, { signal, service: 'Open-Meteo', target: region.id })
   const current = data?.current
@@ -48,6 +64,9 @@ export async function fetchWeather(region, signal) {
     label: condition?.label ?? '날씨 미분류',
     icon: condition?.icon ?? '☁',
     type: condition?.type ?? null,
+    code: current.weather_code,
+    isDay: current.is_day === 1,
+    windSpeed: Number.isFinite(current.wind_speed_10m) && current.wind_speed_10m >= 0 ? current.wind_speed_10m : null,
     temperature: current.temperature_2m,
     time: current.time.slice(11),
   }
