@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import { applyMoveBalance, balanceVersion } from '../src/balanceRules.js'
 import { attack } from '../src/game.js'
+import { applyCombatBalance } from '../src/combatBalance.js'
 import { fetchCatalog, readCatalogCache } from '../src/srd.js'
 import { validCatalogMonster } from '../src/validation.js'
 
@@ -62,4 +63,17 @@ test('old complete cache uses new ranges immediately, then backs up original bef
   assert.equal(JSON.parse(localStorage.getItem(key)).balanceVersion,balanceVersion)
   assert.ok(Array.from({length:localStorage.length},(_,i)=>localStorage.key(i)).some(k=>k.includes('before-balance-v1')&&localStorage.getItem(k)===raw))
   assert.deepEqual(catalog.dex.owlbear,dex.owlbear)
+})
+
+test('combat bonuses add one PP to every move and two maximum damage from heroic upward', () => {
+  const original = structuredClone(dex)
+  const tuned = applyCombatBalance(dex)
+  for (const [id, monster] of Object.entries(original)) {
+    const increase = ['heroic', 'legendary', 'boss'].includes(monster.rarity) ? 2 : 0
+    assert.deepEqual(tuned[id].moves, monster.moves.map(move => ({
+      ...move, max: move.max + increase, maxPp: move.maxPp + 1,
+    })))
+  }
+  assert.deepEqual(dex, original)
+  assert.equal(applyCombatBalance(null), null)
 })
