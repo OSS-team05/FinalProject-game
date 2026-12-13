@@ -1,0 +1,81 @@
+const translatedNames = {
+  'acid breath': '산성 안개',
+  beak: '뾰족부리 급습',
+  bite: '턱으로 덮치기',
+  claw: '날발톱 가르기',
+  claws: '교차 발톱',
+  club: '곤봉 후려치기',
+  'cold breath': '냉기 분사',
+  crush: '무게 압박',
+  dagger: '단검 급습',
+  'disrupt life (costs 3 actions)': '생기 절단',
+  'fire breath': '불길 분사',
+  'frost breath': '서리 내뿜기',
+  greataxe: '큰도끼 내리찍기',
+  harpoon: '작살 직격',
+  horns: '뿔돌진',
+  'hurl flame': '화염구 투척',
+  'ink cloud (costs 3 actions)': '독먹물 분사',
+  javelin: '날창 투척',
+  'life drain': '생기 삼키기',
+  'lightning breath': '전류 숨결',
+  'lightning storm': '천둥 낙하',
+  longbow: '장궁 저격',
+  longsword: '장검 난도',
+  'paralyzing touch': '동결 손길',
+  'poison breath': '맹독 분무',
+  pseudopod: '점액 팔치기',
+  'psychic drain (costs 2 actions)': '정신 삼키기',
+  rake: '가지 휘치기',
+  rock: '돌덩이 직격',
+  'rotting fist': '부식 장타',
+  scimitar: '곡날 가르기',
+  shortbow: '단궁 속사',
+  shortsword: '짧은 칼 가르기',
+  slam: '묵직한 내리치기',
+  sling: '돌팔매 발사',
+  spear: '창끝 돌진',
+  'steam breath': '열증기 분출',
+  'sting (bite in beast form)': '꼬리침 돌격',
+  stinger: '가시침 속공',
+  'strength drain': '기운 삼키기',
+  sword: '칼날 후리기',
+  tail: '꼬리 후리기',
+  tentacle: '촉수 난타',
+  touch: '잿불 손짓',
+  whelm: '격류 들이붓기',
+  'withering touch': '부식 손길',
+}
+
+const typedNames = {
+  bite: {
+    fire: '타오르는 송곳니',
+    ice: '얼어붙은 송곳니',
+    lightning: '전격 송곳니',
+    poison: '독니 덮치기',
+    stone: '돌턱 덮치기',
+  },
+  claws: {
+    fire: '화염 발톱',
+    ice: '빙결 발톱',
+    stone: '돌날 긁기',
+  },
+  rock: { leaf: '뿌리바위 직격' },
+  scimitar: { fire: '작열 곡날' },
+  slam: {
+    ground: '땅울림',
+    leaf: '뿌리 내리찍기',
+    water: '물벽 충돌',
+    wind: '회오리 내리찍기',
+  },
+  spear: { fire: '화창 돌진' },
+  tail: { fire: '화염 꼬리 강타' },
+  tentacle: { poison: '맹독 촉수 강타' },
+}
+
+export function moveDisplayName(move) {
+  const key = move.name.trim().toLowerCase()
+  const variants = Object.hasOwn(typedNames, key) ? typedNames[key] : null
+  if (variants && Object.hasOwn(variants, move.type)) return variants[move.type]
+  return Object.hasOwn(translatedNames, key) ? translatedNames[key] : move.name
+}

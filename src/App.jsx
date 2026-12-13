@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { withSpeciesMoves } from './speciesMoves'
 import { applyCombatBalance } from './combatBalance'
 import Classic from './Classic'
 import BattleDie from './BattleDie'
@@ -113,7 +114,7 @@ function App() {
   const [travelPhase, setTravelPhase] = useState('')
   const travel = useRef(null)
   const region = regions[game.region] ?? regions[defaultRegion]
-  const dex = useMemo(() => applyCombatBalance(catalog.dex), [catalog.dex])
+  const dex = useMemo(() => applyCombatBalance(withSpeciesMoves(catalog.dex)), [catalog.dex])
 
   useEffect(() => {
     const cache = readCatalogCache()

@@ -3,6 +3,7 @@ import { availableMoves, basicMove, canApplyItem } from './battle'
 import { canUseMove, catchChance, items, remainingPp } from './game'
 import { handleGameGridKeys } from './gameKeys'
 import { Type } from './MonsterUI'
+import { moveDisplayName } from './moveNames'
 import { monsterName, partyMembers } from './party'
 
 export default function BattleControls({ game, dex, active, species, foeSpecies, isWild, canCapture,
@@ -60,7 +61,7 @@ export default function BattleControls({ game, dex, active, species, foeSpecies,
             </button>}
             {species.moves.map((move) => (
               <button type="button" className="game-command" key={move.id} disabled={!canUseMove(active, move)} onClick={() => onAttack(move)}>
-                <strong>{move.name}</strong> <Type type={move.type} />
+                <strong>{moveDisplayName(move)}</strong> <Type type={move.type} />
                 <small>⚄ {move.min}–{move.max} · {active.level < move.unlockLevel ? `Lv. ${move.unlockLevel} 해금` : `PP ${remainingPp(active, move)}/${move.maxPp}`}</small>
               </button>
             ))}

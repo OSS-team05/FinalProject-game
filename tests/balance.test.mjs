@@ -3,6 +3,8 @@ import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import { applyMoveBalance, balanceVersion } from '../src/balanceRules.js'
 import { attack } from '../src/game.js'
+import { moveDisplayName } from '../src/moveNames.js'
+import { withSpeciesMoves } from '../src/speciesMoves.js'
 import { applyCombatBalance } from '../src/combatBalance.js'
 import { fetchCatalog, readCatalogCache } from '../src/srd.js'
 import { validCatalogMonster } from '../src/validation.js'
@@ -76,4 +78,18 @@ test('combat bonuses add one PP to every move and two maximum damage from heroic
   }
   assert.deepEqual(dex, original)
   assert.equal(applyCombatBalance(null), null)
+})
+test('every monster gets Korean move labels and coverage for its own types', () => {
+  const minimums = { common: 1, rare: 2, heroic: 3, legendary: 4, boss: 4 }
+  const expanded = withSpeciesMoves(dex)
+  const names = new Set()
+  for (const monster of Object.values(expanded)) {
+    assert.ok(monster.moves.length >= minimums[monster.rarity] && monster.moves.length <= 4, monster.id)
+    assert.ok(monster.types.every(type => monster.moves.some(move => move.type === type)), monster.id)
+    for (const move of monster.moves) {
+      assert.match(moveDisplayName(move), /[가-힣]/, monster.id)
+      names.add(moveDisplayName(move))
+    }
+  }
+  assert.equal(names.size, 95)
 })
