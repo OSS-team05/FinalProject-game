@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { gyms, rarities, types } from './game'
 import { MonsterImage, Rarity, Type } from './MonsterUI'
+import { moveDisplayName } from './moveNames'
 import { monsterCount } from './srd'
 
 const kindNames = {
@@ -145,7 +146,7 @@ export default function MonsterDex({ dex, seen, starter, registered, bossClears,
                       <ul className="dex-moves">
                         {monster.moves.map((move) => (
                           <li key={move.id}>
-                            <strong>{move.name}</strong> <Type type={move.type} />
+                            <strong>{moveDisplayName(move)}</strong> <Type type={move.type} />
                             <p>{move.damage.map((part) => `${part.dice} ${part.name}`).join(' + ')}</p>
                             <p>
                               ⚄ {move.min}–{move.max} · PP {move.maxPp} · Lv. {move.unlockLevel}

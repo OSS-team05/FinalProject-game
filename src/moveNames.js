@@ -1,0 +1,81 @@
+const translatedNames = {
+  'acid breath': '오물폭파',
+  beak: '회전부리치기',
+  bite: '깨물기',
+  claw: '드래곤클로우',
+  claws: '마구할큄',
+  club: '뼈다귀때리기',
+  'cold breath': '냉동광선',
+  crush: '마구밟기',
+  dagger: '마구찌름',
+  'disrupt life (costs 3 actions)': '이차원돌격',
+  'fire breath': '불꽃세례탄',
+  'frost breath': '얼음바람',
+  greataxe: '거력',
+  harpoon: '물결파동',
+  horns: '메가뿔',
+  'hurl flame': '화염구',
+  'ink cloud (costs 3 actions)': '왕트림',
+  javelin: '뼈부메랑',
+  'life drain': '기가흡수',
+  'lightning breath': '십만볼트',
+  'lightning storm': '낙뢰',
+  longbow: '시그널광선',
+  longsword: '가위십자',
+  'paralyzing touch': '눈폭풍',
+  'poison breath': '먼지슈트',
+  pseudopod: '힘차게치기',
+  'psychic drain (costs 2 actions)': '꿈삼키기',
+  rake: '덩굴회초리',
+  rock: '돌샤워',
+  'rotting fist': '암흑타격',
+  scimitar: '베어갈기',
+  shortbow: '기관포',
+  shortsword: '연속가르기',
+  slam: '마구치기',
+  sling: '돌떨어뜨리기',
+  spear: '뿔찌름',
+  'steam breath': '불꽃회오리',
+  'sting (bite in beast form)': '더블바늘',
+  stinger: '바늘탄',
+  'strength drain': '메가흡수',
+  sword: '신성한칼',
+  tail: '강철꼬리',
+  tentacle: '파워채찍',
+  touch: '불꽃주먹',
+  whelm: '물결타기',
+  'withering touch': '되갚음',
+}
+
+const typedNames = {
+  bite: {
+    fire: '불꽃송곳니',
+    ice: '얼음송곳니',
+    lightning: '와일드번개',
+    poison: '독송곳니',
+    stone: '암석봉쇄',
+  },
+  claws: {
+    fire: '화염차',
+    ice: '고드름바늘',
+    stone: '파워보석',
+  },
+  rock: { leaf: '나무망치' },
+  scimitar: { fire: '플레어돌진' },
+  slam: {
+    ground: '대지의기운',
+    leaf: '씨앗폭탄',
+    water: '폭포타기',
+    wind: '공기가르기',
+  },
+  spear: { fire: '십자화염' },
+  tail: { fire: '불꽃발차기' },
+  tentacle: { poison: '독충격' },
+}
+
+export function moveDisplayName(move) {
+  const key = move.name.trim().toLowerCase()
+  const variants = Object.hasOwn(typedNames, key) ? typedNames[key] : null
+  if (variants && Object.hasOwn(variants, move.type)) return variants[move.type]
+  return Object.hasOwn(translatedNames, key) ? translatedNames[key] : move.name
+}

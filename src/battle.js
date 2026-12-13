@@ -1,4 +1,5 @@
 import { attack, canUseMove, captureThreshold, catchChance, fullPp, gyms, items, makeMonster, maxHp, neededXp, remainingPp, reward, roll } from './game.js'
+import { moveDisplayName } from './moveNames.js'
 import { monsterName, partyLimit } from './party.js'
 
 export const basicMove = { id: 'dice-wild-basic', name: '기본 공격', type: 'normal', min: 1, max: 4, unlockLevel: 1 }
@@ -7,7 +8,7 @@ const record = (list, id) => list.includes(id) ? list : [...list, id]
 const updateMember = (team, monster) => team.map((member) => member.uid === monster.uid ? monster : member)
 export const effectLabel = (multiplier) => multiplier === 0 ? '효과 없음' : multiplier > 1 ? '효과가 굉장함' : multiplier < 1 ? '효과가 약함' : '보통 효과'
 export function describeAttack(name, move, result) {
-  return `${name} · ${move.name} · ⚄ ${result.value}${result.boost ? ' +' + result.boost : ''} × ${result.multiplier} → 피해 ${result.damage} · ${effectLabel(result.multiplier)}`
+  return `${name} · ${moveDisplayName(move)} · ⚄ ${result.value}${result.boost ? ' +' + result.boost : ''} × ${result.multiplier} → 피해 ${result.damage} · ${effectLabel(result.multiplier)}`
 }
 
 function consumePp(monster, move) {
@@ -55,7 +56,7 @@ function win(game, dex, captured = false) {
   const grown = reward(player, xp, species)
   const log = [...battle.log, `경험치 +${xp}${grown.level > player.level ? ` · 레벨 ${grown.level} 달성!` : ''}`]
   species.moves.filter((move) => move.unlockLevel > player.level && move.unlockLevel <= grown.level)
-    .forEach((move) => log.push(`기술 해금 · ${move.name}`))
+    .forEach((move) => log.push(`기술 해금 · ${moveDisplayName(move)}`))
   const team = updateMember(game.team, grown)
   if (gym && battle.stage + 1 < gym.foes.length) {
     const target = dex[gym.foes[battle.stage + 1]]
