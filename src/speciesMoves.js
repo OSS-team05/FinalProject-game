@@ -1,3 +1,5 @@
+import moveNames from './speciesMoveNames.json' with { type: 'json' }
+
 const moveLimit = 4
 const tiers = {
   common: { minimum: 1, min: 2, max: 6, pp: 7 },
@@ -7,118 +9,7 @@ const tiers = {
   boss: { minimum: 4, min: 6, max: 15, pp: 3 },
 }
 
-const names = {
-  "normal": [
-    "온몸 돌격",
-    "연쇄 돌격",
-    "돌진 박치기"
-  ],
-  "leaf": [
-    "가시넝쿨 후리기",
-    "뿌리 솟구치기"
-  ],
-  "fire": [
-    "잿불 사격",
-    "불기둥 분출"
-  ],
-  "water": [
-    "물탄 발사",
-    "파도 벽치기"
-  ],
-  "stone": [
-    "바윗덩이 밀치기",
-    "바위 파편탄"
-  ],
-  "ground": [
-    "진동 내리찍기",
-    "지각 가르기"
-  ],
-  "ice": [
-    "서리 파편",
-    "빙판 낙하"
-  ],
-  "lightning": [
-    "충전 전격",
-    "뇌광 낙하"
-  ],
-  "undead": [
-    "혼령 발톱",
-    "망혼 분쇄"
-  ],
-  "dark": [
-    "검은 장막 돌진",
-    "그늘 파동"
-  ],
-  "wind": [
-    "바람날개",
-    "강풍 급습"
-  ],
-  "poison": [
-    "독바늘 돌격",
-    "독액 낙하"
-  ],
-  "light": [
-    "금빛 광선",
-    "광휘 파동"
-  ]
-}
-
-const signatureNames = {
-  "griffon": {
-    "wind": "강풍 급습"
-  },
-  "flesh-golem": {
-    "stone": "암석 주먹"
-  },
-  "stone-golem": {
-    "stone": "석추 강타"
-  },
-  "iron-golem": {
-    "stone": "철암 박치기"
-  },
-  "mimic": {
-    "dark": "암영 턱덫"
-  },
-  "hell-hound": {
-    "dark": "밤그늘 이빨"
-  },
-  "wyvern": {
-    "poison": "독침 낙하"
-  },
-  "sahuagin": {
-    "water": "물결 창끝"
-  },
-  "merrow": {
-    "water": "격류 작살"
-  },
-  "aboleth": {
-    "water": "압축 물결"
-  },
-  "dragon-turtle": {
-    "water": "거센 해류"
-  },
-  "kraken": {
-    "water": "심해 물기둥"
-  },
-  "frost-giant": {
-    "ice": "빙판 낙하"
-  },
-  "skeleton": {
-    "undead": "혼백 화살"
-  },
-  "zombie": {
-    "undead": "망자 강권"
-  },
-  "mummy": {
-    "undead": "망자 붕대 후리기"
-  },
-  "lich": {
-    "undead": "망혼 분쇄"
-  },
-  "tarrasque": {
-    "ground": "지각 가르기"
-  }
-}
+const { names, signatureNames } = moveNames
 
 const strength = (move) => move.min + move.max
 

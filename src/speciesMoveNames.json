@@ -1,0 +1,113 @@
+{
+  "names": {
+    "normal": [
+      "짓누르기",
+      "이판사판돌격",
+      "머리박치기"
+    ],
+    "leaf": [
+      "리프칼날",
+      "잎날베기"
+    ],
+    "fire": [
+      "화염분사",
+      "큰대자불"
+    ],
+    "water": [
+      "물줄기포",
+      "아쿠아꼬리"
+    ],
+    "stone": [
+      "다이아폭풍",
+      "은밀바위"
+    ],
+    "ground": [
+      "십만마력격",
+      "절벽의검"
+    ],
+    "ice": [
+      "고드름떨어뜨리기",
+      "얼음덩이"
+    ],
+    "lightning": [
+      "방전격",
+      "전기충격"
+    ],
+    "undead": [
+      "섀도클로",
+      "섀도잠수"
+    ],
+    "dark": [
+      "급습",
+      "악의물결"
+    ],
+    "wind": [
+      "날개때리기",
+      "공중비행"
+    ],
+    "poison": [
+      "십자독",
+      "오물파도"
+    ],
+    "light": [
+      "파괴빔",
+      "플래시포"
+    ]
+  },
+  "signatureNames": {
+    "griffon": {
+      "wind": "공중비행"
+    },
+    "flesh-golem": {
+      "stone": "바위난사"
+    },
+    "stone-golem": {
+      "stone": "돌날"
+    },
+    "iron-golem": {
+      "stone": "운석빔"
+    },
+    "mimic": {
+      "dark": "물어부수기"
+    },
+    "hell-hound": {
+      "dark": "지옥찌름"
+    },
+    "wyvern": {
+      "poison": "독찌름"
+    },
+    "sahuagin": {
+      "water": "물제트"
+    },
+    "merrow": {
+      "water": "아쿠아깨기"
+    },
+    "aboleth": {
+      "water": "근원파동"
+    },
+    "dragon-turtle": {
+      "water": "수압펌프"
+    },
+    "kraken": {
+      "water": "해수분출"
+    },
+    "frost-giant": {
+      "ice": "고드름떨어뜨리기"
+    },
+    "skeleton": {
+      "undead": "섀도탄"
+    },
+    "zombie": {
+      "undead": "섀도주먹"
+    },
+    "mummy": {
+      "undead": "섀도뼈"
+    },
+    "lich": {
+      "undead": "섀도잠수"
+    },
+    "tarrasque": {
+      "ground": "절벽의검"
+    }
+  }
+}
