@@ -82,10 +82,7 @@ export const maxHp = (species, level) => species.hp + (level - 1) * 4
 export const neededXp = (level) => level * 12
 export const encounterLevel = (species, badges) => roll(1, 2) + badges * 2 + difficulty[species.rarity]
 
-export function pickWild(dex, region, badges) {
-  const unlocked = Object.values(dex).filter(
-    (species) => species.rarity !== 'boss' && species.unlockBadges <= badges && species.habitats.includes(region),
-  )
+function pickByRarity(unlocked) {
   const rarityTickets = Object.entries(rarityWeights).flatMap(([rarity, weight]) =>
     unlocked.some((monster) => monster.rarity === rarity) ? Array(weight).fill(rarity) : [],
   )
@@ -93,6 +90,22 @@ export function pickWild(dex, region, badges) {
   const rarity = rarityTickets[roll(0, rarityTickets.length - 1)]
   const speciesTickets = unlocked.filter((species) => species.rarity === rarity)
   return speciesTickets[roll(0, speciesTickets.length - 1)]
+}
+
+export function pickWild(dex, region, badges) {
+  return pickByRarity(Object.values(dex).filter(
+    (species) => species.rarity !== 'boss' && species.unlockBadges <= badges && species.habitats.includes(region),
+  ))
+}
+
+export const weatherEncounterChance = 0.3
+
+export function pickWeatherWild(dex, badges, type) {
+  if (!type) return null
+  const candidates = Object.values(dex).filter(
+    (species) => species.rarity !== 'boss' && species.unlockBadges <= badges && species.types.includes(type),
+  )
+  return candidates.length && Math.random() < weatherEncounterChance ? pickByRarity(candidates) : null
 }
 
 export function fullPp(species) {

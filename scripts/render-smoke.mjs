@@ -60,15 +60,18 @@ try {
   assert.match(regionPicker,/data-region="snow"[^>]+snow\.png/)
   assert.match(regionPicker,/data-region="ruins"[^>]+ruins\.jpg/)
   assert.match(regionPicker,/class="region-weather"/)
-  assert.match(regionPicker,/등장 확률에 영향 없음/)
+  assert.match(regionPicker,/Open-Meteo/)
+  assert.doesNotMatch(regionPicker,/등장 확률에 영향 없음/)
   count++
   const managed=render(Management,{game,dex,setGame:()=>{},onSelect:()=>{}})
   assert.match(managed,/보관함/);assert.match(managed,/방생…/);assert.match(managed,/Goblin/);count++
+  assert.doesNotMatch(managed,/원본: /)
   const dexScreen = render(Dex,{dex,seen:['goblin'],starter:'goblin',registered:[],bossClears:[],owned:team})
   assert.match(dexScreen,/수집률/)
   assert.match(dexScreen,/id="dex-ownership"/)
   assert.match(dexScreen,/현재 보유한 종/)
   assert.match(dexScreen,/현재 미보유한 종/)
+  assert.doesNotMatch(dexScreen,/원본: |원본 기록: /)
   count++
   assert.equal((render(Classic).match(/class="classic-die"/g)||[]).length,10);count++
   data.set(storageKey,'{broken')

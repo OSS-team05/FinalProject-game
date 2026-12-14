@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { withSpeciesMoves } from './speciesMoves'
 import { applyCombatBalance } from './combatBalance'
 import Classic from './Classic'
 import BattleDie from './BattleDie'
@@ -21,9 +22,10 @@ import {
   marks,
   maxHp,
   pickWild,
+  pickWeatherWild,
   starters,
 } from './game'
-import { defaultRegion, regions } from './weather'
+import { defaultRegion, fetchWeather, getCachedWeather, regions, weatherEncounterType, weatherInterval } from './weather'
 import { catalogIsFresh, fetchCatalog, readCatalogCache } from './srd'
 import { backupCorrupt, loadGame, newGame, saveGame, storageKey } from './storage'
 import { canApplyItem, captureMonster, playerAttack, retreatBattle, switchMonster, useItem as applyBattleItem } from './battle'
@@ -113,7 +115,21 @@ function App() {
   const [travelPhase, setTravelPhase] = useState('')
   const travel = useRef(null)
   const region = regions[game.region] ?? regions[defaultRegion]
-  const dex = useMemo(() => applyCombatBalance(catalog.dex), [catalog.dex])
+  const dex = useMemo(() => applyCombatBalance(withSpeciesMoves(catalog.dex)), [catalog.dex])
+  const starterId = game.starter
+
+  useEffect(() => {
+    if (!starterId || tab !== 'field' || loadState.blocked) return
+    const controller = new AbortController()
+    const refresh = () => fetchWeather(region, AbortSignal.any([controller.signal, AbortSignal.timeout(8000)]))
+      .catch(() => { /* Unavailable weather leaves the regional encounters active. */ })
+    refresh()
+    const interval = setInterval(refresh, weatherInterval)
+    return () => {
+      clearInterval(interval)
+      controller.abort()
+    }
+  }, [starterId, tab, region, loadState.blocked])
 
   useEffect(() => {
     const cache = readCatalogCache()
@@ -263,7 +279,7 @@ function App() {
     setNotice(`첫 동료와 함께 ${region.name}을 탐험해 보세요.`)
   }
 
-  function beginBattle(target, level, { gymIndex = null, bossId = null } = {}) {
+  function beginBattle(target, level, { gymIndex = null, bossId = null, weatherLabel = null } = {}) {
     if (inBattle || travel.current || !active?.hp) return
     setGame({
       ...game,
@@ -275,7 +291,7 @@ function App() {
         turn: 0,
         foe: makeMonster(target, level),
         phase: target.rarity === 'legendary' ? 'arrival' : null,
-        log: [`${target.name} 등장!`],
+        log: [weatherLabel ? `날씨 조우 (${weatherLabel}) · ${target.name} 등장!` : `${target.name} 등장!`],
       },
     })
     setNotice('')
@@ -283,14 +299,19 @@ function App() {
   }
 
   function explore() {
-    const target = pickWild(dex, region.id, game.badges.length)
+    const weather = getCachedWeather(region)
+    if (!weather) fetchWeather(region, AbortSignal.timeout(8000)).catch(() => {})
+    const weatherType = weatherEncounterType(weather)
+    const visitor = pickWeatherWild(dex, game.badges.length, weatherType)
+    const target = visitor ?? pickWild(dex, region.id, game.badges.length)
     if (!target) {
       setNotice(
         '이 지역에서 사용할 수 있는 몬스터 데이터가 없습니다. 도감을 다시 불러오거나 다른 지역을 선택하세요.',
       )
       return
     }
-    beginBattle(target, encounterLevel(target, game.badges.length))
+    const weatherLabel = visitor ? (weatherType === 'wind' ? '강풍' : weather.label) : null
+    beginBattle(target, encounterLevel(target, game.badges.length), { weatherLabel })
   }
 
   function challengeGym(gymIndex) {
