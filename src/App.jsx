@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { applyCombatBalance } from './combatBalance'
 import Classic from './Classic'
 import BattleDie from './BattleDie'
 import BattleControls from './BattleControls'
@@ -112,7 +113,7 @@ function App() {
   const [travelPhase, setTravelPhase] = useState('')
   const travel = useRef(null)
   const region = regions[game.region] ?? regions[defaultRegion]
-  const dex = catalog.dex
+  const dex = useMemo(() => applyCombatBalance(catalog.dex), [catalog.dex])
 
   useEffect(() => {
     const cache = readCatalogCache()
