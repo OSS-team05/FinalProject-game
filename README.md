@@ -78,6 +78,13 @@ node scripts/analyze-balance.mjs
 
 100종 이상·8지역·8체육관·챔피언·추가 아이템·업적·통계·클래식 최고 기록 저장·저장 내보내기/가져오기는 `reports/expansion-design.html`에 설계만 작성했으며 구현하지 않았습니다.
 
+##VERCEL 배포
+https://final-project-game.vercel.app/
+
+##팀원별 담당기능
+신은우(6heang-maker): 게임 로직과 API, 저장 검증·백업, 전투·탐험·성장, 몬스터 픽셀 아트 작업.
+송지민(22400383-arch): 시작 메뉴, 배경 이미지, 제목·레이아웃, 클래식 화면 헤더 개발, 전투 수치와 픽셀 아트 PR 병합.
+
 ## 출처와 라이선스
 
 몬스터 API의 원본 이름, 분류, HP, CR, 공격과 피해 주사위를 사용했습니다. 한국어 이름을 추가하고 HP, 공격 범위, PP, 상성과 등장 규칙을 다이스 와일드에 맞게 구성했습니다. [D&D 5e SRD API 문서](https://docs.dnd5eapi.co/) · [5e SRD API 소스](https://github.com/5e-bits/5e-srd-api)
